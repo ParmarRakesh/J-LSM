@@ -1,0 +1,13 @@
+# Versions were not pinned; the notebooks were run on Google Colab (2026 runtime).
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+lightgbm
+xgboost
+numba
+torch
+matplotlib
+ipython
+jupyter

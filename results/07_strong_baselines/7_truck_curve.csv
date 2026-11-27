@@ -1,0 +1,51 @@
+detector,level,fresh_false_alarms,caught,total,injected_false_alarms,BAM flood,Request flood,duplicate BAM,forged data packet,single Abort,single RTS
+Autoencoder (J1939DB-IDS style),0,0,16,36,0,3/3,3/3,0/10,0/10,5/5,5/5
+Autoencoder (J1939DB-IDS style),1,1,22,36,2,3/3,3/3,5/10,1/10,5/5,5/5
+Autoencoder (J1939DB-IDS style),2,2,22,36,4,3/3,3/3,5/10,1/10,5/5,5/5
+Autoencoder (J1939DB-IDS style),3,3,22,36,4,3/3,3/3,5/10,1/10,5/5,5/5
+Autoencoder (J1939DB-IDS style),5,5,24,36,6,3/3,3/3,6/10,2/10,5/5,5/5
+Autoencoder (J1939DB-IDS style),10,10,24,36,14,3/3,3/3,6/10,2/10,5/5,5/5
+Autoencoder (J1939DB-IDS style),20,20,24,36,20,3/3,3/3,6/10,2/10,5/5,5/5
+Autoencoder (J1939DB-IDS style),50,50,28,36,56,3/3,3/3,7/10,5/10,5/5,5/5
+Autoencoder (J1939DB-IDS style),100,100,28,36,105,3/3,3/3,7/10,5/10,5/5,5/5
+Autoencoder (J1939DB-IDS style),200,200,28,36,206,3/3,3/3,7/10,5/10,5/5,5/5
+Autoencoder + session features,0,0,22,36,0,3/3,3/3,5/10,1/10,5/5,5/5
+Autoencoder + session features,1,1,35,36,1,3/3,3/3,9/10,10/10,5/5,5/5
+Autoencoder + session features,2,2,36,36,4,3/3,3/3,10/10,10/10,5/5,5/5
+Autoencoder + session features,3,3,36,36,6,3/3,3/3,10/10,10/10,5/5,5/5
+Autoencoder + session features,5,5,36,36,18,3/3,3/3,10/10,10/10,5/5,5/5
+Autoencoder + session features,10,10,36,36,23,3/3,3/3,10/10,10/10,5/5,5/5
+Autoencoder + session features,20,20,36,36,28,3/3,3/3,10/10,10/10,5/5,5/5
+Autoencoder + session features,50,50,36,36,55,3/3,3/3,10/10,10/10,5/5,5/5
+Autoencoder + session features,100,100,36,36,100,3/3,3/3,10/10,10/10,5/5,5/5
+Autoencoder + session features,200,200,36,36,207,3/3,3/3,10/10,10/10,5/5,5/5
+LSTM next-frame (DeepLog style),0,0,11,36,0,0/3,2/3,0/10,0/10,4/5,5/5
+LSTM next-frame (DeepLog style),1,1,13,36,1,0/3,3/3,0/10,0/10,5/5,5/5
+LSTM next-frame (DeepLog style),2,2,13,36,2,0/3,3/3,0/10,0/10,5/5,5/5
+LSTM next-frame (DeepLog style),3,3,13,36,3,0/3,3/3,0/10,0/10,5/5,5/5
+LSTM next-frame (DeepLog style),5,5,13,36,5,0/3,3/3,0/10,0/10,5/5,5/5
+LSTM next-frame (DeepLog style),10,10,13,36,10,0/3,3/3,0/10,0/10,5/5,5/5
+LSTM next-frame (DeepLog style),20,20,13,36,21,0/3,3/3,0/10,0/10,5/5,5/5
+LSTM next-frame (DeepLog style),50,50,14,36,47,1/3,3/3,0/10,0/10,5/5,5/5
+LSTM next-frame (DeepLog style),100,100,16,36,96,3/3,3/3,0/10,0/10,5/5,5/5
+LSTM next-frame (DeepLog style),200,200,16,36,195,3/3,3/3,0/10,0/10,5/5,5/5
+LSTM + session features,0,0,11,36,0,0/3,3/3,0/10,0/10,4/5,4/5
+LSTM + session features,1,1,11,36,1,0/3,3/3,0/10,0/10,4/5,4/5
+LSTM + session features,2,2,11,36,2,0/3,3/3,0/10,0/10,4/5,4/5
+LSTM + session features,3,3,11,36,3,0/3,3/3,0/10,0/10,4/5,4/5
+LSTM + session features,5,5,11,36,5,0/3,3/3,0/10,0/10,4/5,4/5
+LSTM + session features,10,10,13,36,11,0/3,3/3,0/10,0/10,5/5,5/5
+LSTM + session features,20,20,13,36,17,0/3,3/3,0/10,0/10,5/5,5/5
+LSTM + session features,50,50,14,36,46,1/3,3/3,0/10,0/10,5/5,5/5
+LSTM + session features,100,100,16,36,96,3/3,3/3,0/10,0/10,5/5,5/5
+LSTM + session features,200,200,16,36,195,3/3,3/3,0/10,0/10,5/5,5/5
+Isolation Forest,0,0,0,36,0,0/3,0/3,0/10,0/10,0/5,0/5
+Isolation Forest,1,0,0,36,0,0/3,0/3,0/10,0/10,0/5,0/5
+Isolation Forest,2,0,0,36,0,0/3,0/3,0/10,0/10,0/5,0/5
+Isolation Forest,3,0,0,36,0,0/3,0/3,0/10,0/10,0/5,0/5
+Isolation Forest,5,0,0,36,0,0/3,0/3,0/10,0/10,0/5,0/5
+Isolation Forest,10,0,0,36,0,0/3,0/3,0/10,0/10,0/5,0/5
+Isolation Forest,20,0,0,36,0,0/3,0/3,0/10,0/10,0/5,0/5
+Isolation Forest,50,45,0,36,45,0/3,0/3,0/10,0/10,0/5,0/5
+Isolation Forest,100,45,0,36,45,0/3,0/3,0/10,0/10,0/5,0/5
+Isolation Forest,200,119,0,36,119,0/3,0/3,0/10,0/10,0/5,0/5

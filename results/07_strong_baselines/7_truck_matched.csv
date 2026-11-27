@@ -1,0 +1,6 @@
+detector,jlsm_fresh_false_alarms,fresh_false_alarms,caught,total,injected_false_alarms,BAM flood,Request flood,duplicate BAM,forged data packet,single Abort,single RTS
+Autoencoder (J1939DB-IDS style),4,4,24,36,5,3/3,3/3,6/10,2/10,5/5,5/5
+Autoencoder + session features,4,4,36,36,13,3/3,3/3,10/10,10/10,5/5,5/5
+LSTM next-frame (DeepLog style),4,4,13,36,4,0/3,3/3,0/10,0/10,5/5,5/5
+LSTM + session features,4,4,11,36,4,0/3,3/3,0/10,0/10,4/5,4/5
+Isolation Forest,4,0,0,36,0,0/3,0/3,0/10,0/10,0/5,0/5

@@ -1,0 +1,10 @@
+detector,"few-frame episodes, worst fold","few-frame episodes, mean","floods, worst fold",benign false alarms (72 min),false alarms in attack files,alarm precision in attack files
+J-LSM (v3),21 / 21,21.0,8 / 8,3,87,0.664
+hand-written checker,21 / 21,21.0,8 / 8,1,80,0.644
+Autoencoder (J1939DB-IDS style),0 / 21,8.0,4 / 8,15,1363,0.134
+Autoencoder + session features,12 / 21,16.0,8 / 8,12,1749,0.098
+LSTM next-frame (DeepLog style),0 / 21,0.0,0 / 8,4,56,0.188
+LSTM + session features,11 / 21,13.6,7 / 8,10,172,0.421
+k-sequence of identifiers,14 / 21,14.0,7 / 8,5,59,0.839
+Interval bounds per identifier,0 / 21,4.0,0 / 8,1,26,0.675
+Isolation Forest,0 / 21,1.8,3 / 8,4,14,0.945

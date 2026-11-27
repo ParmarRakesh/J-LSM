@@ -1,0 +1,51 @@
+detector,level,fresh_false_alarms,caught,injected_false_alarms
+Autoencoder (J1939DB-IDS style),0,0,16,0
+Autoencoder (J1939DB-IDS style),1,1,22,2
+Autoencoder (J1939DB-IDS style),2,2,22,4
+Autoencoder (J1939DB-IDS style),3,3,22,4
+Autoencoder (J1939DB-IDS style),5,5,24,6
+Autoencoder (J1939DB-IDS style),10,10,24,14
+Autoencoder (J1939DB-IDS style),20,20,24,20
+Autoencoder (J1939DB-IDS style),50,50,28,56
+Autoencoder (J1939DB-IDS style),100,100,28,105
+Autoencoder (J1939DB-IDS style),200,200,28,206
+Autoencoder + session features,0,0,22,0
+Autoencoder + session features,1,1,35,1
+Autoencoder + session features,2,2,36,4
+Autoencoder + session features,3,3,36,6
+Autoencoder + session features,5,5,36,18
+Autoencoder + session features,10,10,36,23
+Autoencoder + session features,20,20,36,28
+Autoencoder + session features,50,50,36,55
+Autoencoder + session features,100,100,36,100
+Autoencoder + session features,200,200,36,207
+LSTM next-frame (DeepLog style),0,0,11,0
+LSTM next-frame (DeepLog style),1,1,13,1
+LSTM next-frame (DeepLog style),2,2,13,2
+LSTM next-frame (DeepLog style),3,3,13,3
+LSTM next-frame (DeepLog style),5,5,13,5
+LSTM next-frame (DeepLog style),10,10,13,10
+LSTM next-frame (DeepLog style),20,20,13,21
+LSTM next-frame (DeepLog style),50,50,14,47
+LSTM next-frame (DeepLog style),100,100,16,96
+LSTM next-frame (DeepLog style),200,200,16,195
+LSTM + session features,0,0,11,0
+LSTM + session features,1,1,11,1
+LSTM + session features,2,2,11,2
+LSTM + session features,3,3,11,3
+LSTM + session features,5,5,11,5
+LSTM + session features,10,10,13,11
+LSTM + session features,20,20,13,17
+LSTM + session features,50,50,14,46
+LSTM + session features,100,100,16,96
+LSTM + session features,200,200,16,195
+Isolation Forest,0,0,0,0
+Isolation Forest,1,0,0,0
+Isolation Forest,2,0,0,0
+Isolation Forest,3,0,0,0
+Isolation Forest,5,0,0,0
+Isolation Forest,10,0,0,0
+Isolation Forest,20,0,0,0
+Isolation Forest,50,45,0,45
+Isolation Forest,100,45,0,45
+Isolation Forest,200,119,0,119

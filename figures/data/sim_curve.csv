@@ -1,0 +1,51 @@
+detector,level,benign_false_alarms,few_frame_mean,floods_mean
+Autoencoder (J1939DB-IDS style),0,0,1.2,7.2
+Autoencoder (J1939DB-IDS style),1,5,6.0,7.4
+Autoencoder (J1939DB-IDS style),2,10,7.4,8.0
+Autoencoder (J1939DB-IDS style),3,15,8.8,8.0
+Autoencoder (J1939DB-IDS style),5,25,10.8,8.0
+Autoencoder (J1939DB-IDS style),10,50,18.6,8.0
+Autoencoder (J1939DB-IDS style),20,100,21.0,8.0
+Autoencoder (J1939DB-IDS style),50,250,21.0,8.0
+Autoencoder (J1939DB-IDS style),100,500,21.0,8.0
+Autoencoder (J1939DB-IDS style),200,931,21.0,8.0
+Autoencoder + session features,0,0,16.0,8.0
+Autoencoder + session features,1,5,17.0,8.0
+Autoencoder + session features,2,10,17.0,8.0
+Autoencoder + session features,3,15,17.0,8.0
+Autoencoder + session features,5,25,17.0,8.0
+Autoencoder + session features,10,50,17.0,8.0
+Autoencoder + session features,20,100,17.2,8.0
+Autoencoder + session features,50,250,21.0,8.0
+Autoencoder + session features,100,500,21.0,8.0
+Autoencoder + session features,200,931,21.0,8.0
+LSTM next-frame (DeepLog style),0,0,0.0,0.2
+LSTM next-frame (DeepLog style),1,5,0.0,0.4
+LSTM next-frame (DeepLog style),2,10,0.0,0.4
+LSTM next-frame (DeepLog style),3,15,0.0,0.4
+LSTM next-frame (DeepLog style),5,25,0.0,0.4
+LSTM next-frame (DeepLog style),10,50,0.0,0.4
+LSTM next-frame (DeepLog style),20,99,0.0,0.6
+LSTM next-frame (DeepLog style),50,250,17.0,7.0
+LSTM next-frame (DeepLog style),100,500,17.0,7.0
+LSTM next-frame (DeepLog style),200,931,21.0,8.0
+LSTM + session features,0,0,12.4,6.8
+LSTM + session features,1,5,13.8,7.0
+LSTM + session features,2,10,13.8,7.0
+LSTM + session features,3,15,13.8,7.0
+LSTM + session features,5,25,13.8,7.0
+LSTM + session features,10,50,13.8,7.0
+LSTM + session features,20,100,15.8,7.0
+LSTM + session features,50,250,17.0,8.0
+LSTM + session features,100,499,17.0,8.0
+LSTM + session features,200,931,21.0,8.0
+Isolation Forest,0,0,5.8,4.4
+Isolation Forest,1,2,7.2,4.6
+Isolation Forest,2,2,7.2,4.6
+Isolation Forest,3,7,9.4,5.0
+Isolation Forest,5,7,9.4,5.0
+Isolation Forest,10,7,9.4,5.0
+Isolation Forest,20,98,15.4,6.0
+Isolation Forest,50,220,16.8,8.0
+Isolation Forest,100,500,21.0,8.0
+Isolation Forest,200,931,21.0,8.0

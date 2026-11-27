@@ -1,0 +1,23 @@
+\documentclass[border=4pt]{standalone}
+\usepackage{tikz}\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage{mathptmx}
+\begin{document}
+\begin{tikzpicture}[font=\small, >=Stealth, node distance=4mm,
+  box/.style={draw, rounded corners=2pt, align=center, minimum height=9mm, inner sep=3pt},
+  data/.style={draw, align=center, minimum height=8mm, inner sep=3pt, fill=black!6}]
+\node[data] (ben) {Benign traffic\\of the vehicle};
+\node[box, right=of ben] (par) {Session parser\\(frame layout only)};
+\node[box, right=of par, text width=3.3cm] (desc) {Frame description:\\kind, session open, previous kind,\\field consistency; rates and gaps};
+\node[box, right=of desc, text width=3.0cm] (cal) {Rotating-block\\calibration under a\\false-alarm budget};
+\node[box, right=of cal, text width=3.0cm, fill=black!12] (mod) {Model: state allowlist\\at the chosen level and\\envelopes with slacks};
+\draw[->] (ben) -- (par); \draw[->] (par) -- (desc); \draw[->] (desc) -- (cal); \draw[->] (cal) -- (mod);
+\node[data, below=17mm of ben] (live) {Live frame};
+\node[box, right=of live] (par2) {Session parser};
+\node[box, right=of par2, text width=3.3cm] (chk) {State in allowlist?\\Rates and gaps inside\\envelopes?};
+\node[box, right=of chk, text width=3.0cm] (al) {Alarm (flagged frames\\less than 1~s apart\\form one alarm)};
+\draw[->] (live) -- (par2); \draw[->] (par2) -- (chk); \draw[->] (chk) -- node[above] {no} (al);
+\draw[->] (mod.south) -- ++(0,-0.45) -| (chk.north);
+\node[anchor=west, font=\small\itshape] at ($(ben.north west)+(0,0.3)$) {Learning (offline, benign traffic only)};
+\node[anchor=west, font=\small\itshape] at ($(live.west |- chk.south)+(0,-0.3)$) {Detection (per frame, constant time)};
+\end{tikzpicture}
+\end{document}

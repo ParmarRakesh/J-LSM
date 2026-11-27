@@ -1,0 +1,26 @@
+detector,fold,jlsm_benign_false_alarms,stealthy,stealthy_total,flood,flood_total,benign_false_alarms,attack_file_alarms,attack_file_false_alarms
+Autoencoder (J1939DB-IDS style),0,1,0,21,5,8,1,179,22
+Autoencoder + session features,0,1,17,21,8,8,1,509,478
+LSTM next-frame (DeepLog style),0,1,0,21,0,8,1,15,12
+LSTM + session features,0,1,17,21,7,8,1,56,32
+Isolation Forest,0,1,4,21,4,8,0,94,2
+Autoencoder (J1939DB-IDS style),1,0,0,21,7,8,0,162,16
+Autoencoder + session features,1,0,16,21,8,8,0,44,12
+LSTM next-frame (DeepLog style),1,0,0,21,0,8,0,14,12
+LSTM + session features,1,0,11,21,7,8,0,56,32
+Isolation Forest,1,0,0,21,4,8,0,11,2
+Autoencoder (J1939DB-IDS style),2,0,0,21,8,8,0,368,284
+Autoencoder + session features,2,0,17,21,8,8,0,486,456
+LSTM next-frame (DeepLog style),2,0,0,21,0,8,0,13,10
+LSTM + session features,2,0,11,21,7,8,0,59,34
+Isolation Forest,2,0,6,21,5,8,0,97,4
+Autoencoder (J1939DB-IDS style),3,0,3,21,8,8,0,550,467
+Autoencoder + session features,3,0,17,21,8,8,0,450,416
+LSTM next-frame (DeepLog style),3,0,0,21,1,8,0,17,13
+LSTM + session features,3,0,17,21,7,8,0,61,36
+Isolation Forest,3,0,15,21,5,8,0,58,4
+Autoencoder (J1939DB-IDS style),4,2,8,21,8,8,2,510,475
+Autoencoder + session features,4,2,17,21,8,8,2,398,365
+LSTM next-frame (DeepLog style),4,2,0,21,0,8,2,39,19
+LSTM + session features,4,2,12,21,7,8,2,62,36
+Isolation Forest,4,2,5,21,4,8,1,89,4
