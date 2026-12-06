@@ -1,0 +1,325 @@
+detector,episode,type,start_s,caught
+J-LSM (v3),1,single Abort,1606223158.1945834,True
+J-LSM (v3),2,duplicate BAM,1606231038.9209163,True
+J-LSM (v3),3,single Abort,1606238918.8030164,True
+J-LSM (v3),4,forged data packet,1606247069.019263,True
+J-LSM (v3),5,forged data packet,1606260279.5374677,True
+J-LSM (v3),6,single RTS,1606262559.7156658,True
+J-LSM (v3),7,BAM flood,1606270440.0198822,True
+J-LSM (v3),8,forged data packet,1606325554.8341906,True
+J-LSM (v3),9,single Abort,1606286200.6283152,True
+J-LSM (v3),10,Request flood,1606294080.9325318,True
+J-LSM (v3),11,duplicate BAM,1606325554.8341906,True
+J-LSM (v3),12,single RTS,1606309841.5409646,True
+J-LSM (v3),13,single RTS,1606317721.8451812,True
+J-LSM (v3),14,BAM flood,1606325602.1493976,True
+J-LSM (v3),15,duplicate BAM,1606333784.276654,True
+J-LSM (v3),16,forged data packet,1606402072.1524901,True
+J-LSM (v3),17,single RTS,1606349243.062047,True
+J-LSM (v3),18,single Abort,1606357123.3662634,True
+J-LSM (v3),19,single Abort,1606365003.67048,True
+J-LSM (v3),20,forged data packet,1606402072.1524901,True
+J-LSM (v3),21,Request flood,1606380764.2789128,True
+J-LSM (v3),22,duplicate BAM,1606402072.1524901,True
+J-LSM (v3),23,forged data packet,1606402072.1524901,True
+J-LSM (v3),24,forged data packet,1606404405.4006667,True
+J-LSM (v3),25,duplicate BAM,1606482709.9504833,True
+J-LSM (v3),26,duplicate BAM,1606482709.9504833,True
+J-LSM (v3),27,Request flood,1606428046.1042116,True
+J-LSM (v3),28,duplicate BAM,1606482709.9504833,True
+J-LSM (v3),29,single RTS,1606443806.7126446,True
+J-LSM (v3),30,duplicate BAM,1606482709.9504833,True
+J-LSM (v3),31,duplicate BAM,1606482709.9504833,True
+J-LSM (v3),32,BAM flood,1606467447.625294,True
+J-LSM (v3),33,forged data packet,1606482709.9504833,True
+J-LSM (v3),34,forged data packet,1606483208.605208,True
+J-LSM (v3),35,duplicate BAM,1606491088.9502027,True
+J-LSM (v3),36,forged data packet,1606498969.2827315,True
+hand-written checker,1,single Abort,1606223158.1945834,True
+hand-written checker,2,duplicate BAM,1606231038.9209163,True
+hand-written checker,3,single Abort,1606238918.8030164,True
+hand-written checker,4,forged data packet,1606247069.019263,True
+hand-written checker,5,forged data packet,1606260279.5374677,True
+hand-written checker,6,single RTS,1606262559.7156658,False
+hand-written checker,7,BAM flood,1606270440.0198822,True
+hand-written checker,8,forged data packet,1606325554.8341906,True
+hand-written checker,9,single Abort,1606286200.6283152,True
+hand-written checker,10,Request flood,1606294080.9325318,True
+hand-written checker,11,duplicate BAM,1606325554.8341906,True
+hand-written checker,12,single RTS,1606309841.5409646,False
+hand-written checker,13,single RTS,1606317721.8451812,False
+hand-written checker,14,BAM flood,1606325602.1493976,True
+hand-written checker,15,duplicate BAM,1606333784.276654,True
+hand-written checker,16,forged data packet,1606402072.1524901,True
+hand-written checker,17,single RTS,1606349243.062047,False
+hand-written checker,18,single Abort,1606357123.3662634,True
+hand-written checker,19,single Abort,1606365003.67048,True
+hand-written checker,20,forged data packet,1606402072.1524901,True
+hand-written checker,21,Request flood,1606380764.2789128,True
+hand-written checker,22,duplicate BAM,1606402072.1524901,True
+hand-written checker,23,forged data packet,1606402072.1524901,True
+hand-written checker,24,forged data packet,1606404405.4006667,True
+hand-written checker,25,duplicate BAM,1606482709.9504833,True
+hand-written checker,26,duplicate BAM,1606482709.9504833,True
+hand-written checker,27,Request flood,1606428046.1042116,True
+hand-written checker,28,duplicate BAM,1606482709.9504833,True
+hand-written checker,29,single RTS,1606443806.7126446,False
+hand-written checker,30,duplicate BAM,1606482709.9504833,True
+hand-written checker,31,duplicate BAM,1606482709.9504833,True
+hand-written checker,32,BAM flood,1606467447.625294,True
+hand-written checker,33,forged data packet,1606482709.9504833,True
+hand-written checker,34,forged data packet,1606483208.605208,True
+hand-written checker,35,duplicate BAM,1606491088.9502027,True
+hand-written checker,36,forged data packet,1606498969.2827315,True
+Autoencoder (J1939DB-IDS style),1,single Abort,1606223158.1945834,True
+Autoencoder (J1939DB-IDS style),2,duplicate BAM,1606231038.9209163,False
+Autoencoder (J1939DB-IDS style),3,single Abort,1606238918.8030164,True
+Autoencoder (J1939DB-IDS style),4,forged data packet,1606247069.019263,False
+Autoencoder (J1939DB-IDS style),5,forged data packet,1606260279.5374677,False
+Autoencoder (J1939DB-IDS style),6,single RTS,1606262559.7156658,True
+Autoencoder (J1939DB-IDS style),7,BAM flood,1606270440.0198822,True
+Autoencoder (J1939DB-IDS style),8,forged data packet,1606325554.8341906,True
+Autoencoder (J1939DB-IDS style),9,single Abort,1606286200.6283152,True
+Autoencoder (J1939DB-IDS style),10,Request flood,1606294080.9325318,True
+Autoencoder (J1939DB-IDS style),11,duplicate BAM,1606325554.8341906,True
+Autoencoder (J1939DB-IDS style),12,single RTS,1606309841.5409646,True
+Autoencoder (J1939DB-IDS style),13,single RTS,1606317721.8451812,True
+Autoencoder (J1939DB-IDS style),14,BAM flood,1606325602.1493976,True
+Autoencoder (J1939DB-IDS style),15,duplicate BAM,1606333784.276654,False
+Autoencoder (J1939DB-IDS style),16,forged data packet,1606402072.1524901,False
+Autoencoder (J1939DB-IDS style),17,single RTS,1606349243.062047,True
+Autoencoder (J1939DB-IDS style),18,single Abort,1606357123.3662634,True
+Autoencoder (J1939DB-IDS style),19,single Abort,1606365003.67048,True
+Autoencoder (J1939DB-IDS style),20,forged data packet,1606402072.1524901,False
+Autoencoder (J1939DB-IDS style),21,Request flood,1606380764.2789128,True
+Autoencoder (J1939DB-IDS style),22,duplicate BAM,1606402072.1524901,False
+Autoencoder (J1939DB-IDS style),23,forged data packet,1606402072.1524901,False
+Autoencoder (J1939DB-IDS style),24,forged data packet,1606404405.4006667,False
+Autoencoder (J1939DB-IDS style),25,duplicate BAM,1606482709.9504833,True
+Autoencoder (J1939DB-IDS style),26,duplicate BAM,1606482709.9504833,True
+Autoencoder (J1939DB-IDS style),27,Request flood,1606428046.1042116,True
+Autoencoder (J1939DB-IDS style),28,duplicate BAM,1606482709.9504833,True
+Autoencoder (J1939DB-IDS style),29,single RTS,1606443806.7126446,True
+Autoencoder (J1939DB-IDS style),30,duplicate BAM,1606482709.9504833,True
+Autoencoder (J1939DB-IDS style),31,duplicate BAM,1606482709.9504833,True
+Autoencoder (J1939DB-IDS style),32,BAM flood,1606467447.625294,True
+Autoencoder (J1939DB-IDS style),33,forged data packet,1606482709.9504833,True
+Autoencoder (J1939DB-IDS style),34,forged data packet,1606483208.605208,False
+Autoencoder (J1939DB-IDS style),35,duplicate BAM,1606491088.9502027,False
+Autoencoder (J1939DB-IDS style),36,forged data packet,1606498969.2827315,False
+Autoencoder + session features,1,single Abort,1606223158.1945834,True
+Autoencoder + session features,2,duplicate BAM,1606231038.9209163,False
+Autoencoder + session features,3,single Abort,1606238918.8030164,True
+Autoencoder + session features,4,forged data packet,1606247069.019263,False
+Autoencoder + session features,5,forged data packet,1606260279.5374677,False
+Autoencoder + session features,6,single RTS,1606262559.7156658,True
+Autoencoder + session features,7,BAM flood,1606270440.0198822,True
+Autoencoder + session features,8,forged data packet,1606325554.8341906,False
+Autoencoder + session features,9,single Abort,1606286200.6283152,True
+Autoencoder + session features,10,Request flood,1606294080.9325318,True
+Autoencoder + session features,11,duplicate BAM,1606325554.8341906,False
+Autoencoder + session features,12,single RTS,1606309841.5409646,True
+Autoencoder + session features,13,single RTS,1606317721.8451812,True
+Autoencoder + session features,14,BAM flood,1606325602.1493976,True
+Autoencoder + session features,15,duplicate BAM,1606333784.276654,False
+Autoencoder + session features,16,forged data packet,1606402072.1524901,False
+Autoencoder + session features,17,single RTS,1606349243.062047,True
+Autoencoder + session features,18,single Abort,1606357123.3662634,True
+Autoencoder + session features,19,single Abort,1606365003.67048,True
+Autoencoder + session features,20,forged data packet,1606402072.1524901,False
+Autoencoder + session features,21,Request flood,1606380764.2789128,True
+Autoencoder + session features,22,duplicate BAM,1606402072.1524901,False
+Autoencoder + session features,23,forged data packet,1606402072.1524901,False
+Autoencoder + session features,24,forged data packet,1606404405.4006667,False
+Autoencoder + session features,25,duplicate BAM,1606482709.9504833,True
+Autoencoder + session features,26,duplicate BAM,1606482709.9504833,True
+Autoencoder + session features,27,Request flood,1606428046.1042116,True
+Autoencoder + session features,28,duplicate BAM,1606482709.9504833,True
+Autoencoder + session features,29,single RTS,1606443806.7126446,True
+Autoencoder + session features,30,duplicate BAM,1606482709.9504833,True
+Autoencoder + session features,31,duplicate BAM,1606482709.9504833,True
+Autoencoder + session features,32,BAM flood,1606467447.625294,True
+Autoencoder + session features,33,forged data packet,1606482709.9504833,True
+Autoencoder + session features,34,forged data packet,1606483208.605208,False
+Autoencoder + session features,35,duplicate BAM,1606491088.9502027,False
+Autoencoder + session features,36,forged data packet,1606498969.2827315,False
+LSTM next-frame (DeepLog style),1,single Abort,1606223158.1945834,True
+LSTM next-frame (DeepLog style),2,duplicate BAM,1606231038.9209163,False
+LSTM next-frame (DeepLog style),3,single Abort,1606238918.8030164,True
+LSTM next-frame (DeepLog style),4,forged data packet,1606247069.019263,False
+LSTM next-frame (DeepLog style),5,forged data packet,1606260279.5374677,False
+LSTM next-frame (DeepLog style),6,single RTS,1606262559.7156658,True
+LSTM next-frame (DeepLog style),7,BAM flood,1606270440.0198822,False
+LSTM next-frame (DeepLog style),8,forged data packet,1606325554.8341906,False
+LSTM next-frame (DeepLog style),9,single Abort,1606286200.6283152,True
+LSTM next-frame (DeepLog style),10,Request flood,1606294080.9325318,True
+LSTM next-frame (DeepLog style),11,duplicate BAM,1606325554.8341906,False
+LSTM next-frame (DeepLog style),12,single RTS,1606309841.5409646,True
+LSTM next-frame (DeepLog style),13,single RTS,1606317721.8451812,True
+LSTM next-frame (DeepLog style),14,BAM flood,1606325602.1493976,False
+LSTM next-frame (DeepLog style),15,duplicate BAM,1606333784.276654,False
+LSTM next-frame (DeepLog style),16,forged data packet,1606402072.1524901,False
+LSTM next-frame (DeepLog style),17,single RTS,1606349243.062047,True
+LSTM next-frame (DeepLog style),18,single Abort,1606357123.3662634,True
+LSTM next-frame (DeepLog style),19,single Abort,1606365003.67048,True
+LSTM next-frame (DeepLog style),20,forged data packet,1606402072.1524901,False
+LSTM next-frame (DeepLog style),21,Request flood,1606380764.2789128,True
+LSTM next-frame (DeepLog style),22,duplicate BAM,1606402072.1524901,False
+LSTM next-frame (DeepLog style),23,forged data packet,1606402072.1524901,False
+LSTM next-frame (DeepLog style),24,forged data packet,1606404405.4006667,False
+LSTM next-frame (DeepLog style),25,duplicate BAM,1606482709.9504833,False
+LSTM next-frame (DeepLog style),26,duplicate BAM,1606482709.9504833,False
+LSTM next-frame (DeepLog style),27,Request flood,1606428046.1042116,True
+LSTM next-frame (DeepLog style),28,duplicate BAM,1606482709.9504833,False
+LSTM next-frame (DeepLog style),29,single RTS,1606443806.7126446,True
+LSTM next-frame (DeepLog style),30,duplicate BAM,1606482709.9504833,False
+LSTM next-frame (DeepLog style),31,duplicate BAM,1606482709.9504833,False
+LSTM next-frame (DeepLog style),32,BAM flood,1606467447.625294,False
+LSTM next-frame (DeepLog style),33,forged data packet,1606482709.9504833,False
+LSTM next-frame (DeepLog style),34,forged data packet,1606483208.605208,False
+LSTM next-frame (DeepLog style),35,duplicate BAM,1606491088.9502027,False
+LSTM next-frame (DeepLog style),36,forged data packet,1606498969.2827315,False
+LSTM + session features,1,single Abort,1606223158.1945834,True
+LSTM + session features,2,duplicate BAM,1606231038.9209163,False
+LSTM + session features,3,single Abort,1606238918.8030164,True
+LSTM + session features,4,forged data packet,1606247069.019263,False
+LSTM + session features,5,forged data packet,1606260279.5374677,False
+LSTM + session features,6,single RTS,1606262559.7156658,True
+LSTM + session features,7,BAM flood,1606270440.0198822,False
+LSTM + session features,8,forged data packet,1606325554.8341906,False
+LSTM + session features,9,single Abort,1606286200.6283152,True
+LSTM + session features,10,Request flood,1606294080.9325318,True
+LSTM + session features,11,duplicate BAM,1606325554.8341906,False
+LSTM + session features,12,single RTS,1606309841.5409646,True
+LSTM + session features,13,single RTS,1606317721.8451812,True
+LSTM + session features,14,BAM flood,1606325602.1493976,False
+LSTM + session features,15,duplicate BAM,1606333784.276654,False
+LSTM + session features,16,forged data packet,1606402072.1524901,False
+LSTM + session features,17,single RTS,1606349243.062047,True
+LSTM + session features,18,single Abort,1606357123.3662634,True
+LSTM + session features,19,single Abort,1606365003.67048,True
+LSTM + session features,20,forged data packet,1606402072.1524901,False
+LSTM + session features,21,Request flood,1606380764.2789128,True
+LSTM + session features,22,duplicate BAM,1606402072.1524901,False
+LSTM + session features,23,forged data packet,1606402072.1524901,False
+LSTM + session features,24,forged data packet,1606404405.4006667,False
+LSTM + session features,25,duplicate BAM,1606482709.9504833,False
+LSTM + session features,26,duplicate BAM,1606482709.9504833,False
+LSTM + session features,27,Request flood,1606428046.1042116,True
+LSTM + session features,28,duplicate BAM,1606482709.9504833,False
+LSTM + session features,29,single RTS,1606443806.7126446,True
+LSTM + session features,30,duplicate BAM,1606482709.9504833,False
+LSTM + session features,31,duplicate BAM,1606482709.9504833,False
+LSTM + session features,32,BAM flood,1606467447.625294,False
+LSTM + session features,33,forged data packet,1606482709.9504833,False
+LSTM + session features,34,forged data packet,1606483208.605208,False
+LSTM + session features,35,duplicate BAM,1606491088.9502027,False
+LSTM + session features,36,forged data packet,1606498969.2827315,False
+k-sequence of identifiers,1,single Abort,1606223158.1945834,True
+k-sequence of identifiers,2,duplicate BAM,1606231038.9209163,False
+k-sequence of identifiers,3,single Abort,1606238918.8030164,True
+k-sequence of identifiers,4,forged data packet,1606247069.019263,False
+k-sequence of identifiers,5,forged data packet,1606260279.5374677,False
+k-sequence of identifiers,6,single RTS,1606262559.7156658,True
+k-sequence of identifiers,7,BAM flood,1606270440.0198822,True
+k-sequence of identifiers,8,forged data packet,1606325554.8341906,True
+k-sequence of identifiers,9,single Abort,1606286200.6283152,True
+k-sequence of identifiers,10,Request flood,1606294080.9325318,True
+k-sequence of identifiers,11,duplicate BAM,1606325554.8341906,True
+k-sequence of identifiers,12,single RTS,1606309841.5409646,True
+k-sequence of identifiers,13,single RTS,1606317721.8451812,True
+k-sequence of identifiers,14,BAM flood,1606325602.1493976,True
+k-sequence of identifiers,15,duplicate BAM,1606333784.276654,True
+k-sequence of identifiers,16,forged data packet,1606402072.1524901,True
+k-sequence of identifiers,17,single RTS,1606349243.062047,True
+k-sequence of identifiers,18,single Abort,1606357123.3662634,True
+k-sequence of identifiers,19,single Abort,1606365003.67048,True
+k-sequence of identifiers,20,forged data packet,1606402072.1524901,True
+k-sequence of identifiers,21,Request flood,1606380764.2789128,True
+k-sequence of identifiers,22,duplicate BAM,1606402072.1524901,True
+k-sequence of identifiers,23,forged data packet,1606402072.1524901,True
+k-sequence of identifiers,24,forged data packet,1606404405.4006667,False
+k-sequence of identifiers,25,duplicate BAM,1606482709.9504833,True
+k-sequence of identifiers,26,duplicate BAM,1606482709.9504833,True
+k-sequence of identifiers,27,Request flood,1606428046.1042116,True
+k-sequence of identifiers,28,duplicate BAM,1606482709.9504833,True
+k-sequence of identifiers,29,single RTS,1606443806.7126446,True
+k-sequence of identifiers,30,duplicate BAM,1606482709.9504833,True
+k-sequence of identifiers,31,duplicate BAM,1606482709.9504833,True
+k-sequence of identifiers,32,BAM flood,1606467447.625294,True
+k-sequence of identifiers,33,forged data packet,1606482709.9504833,True
+k-sequence of identifiers,34,forged data packet,1606483208.605208,False
+k-sequence of identifiers,35,duplicate BAM,1606491088.9502027,False
+k-sequence of identifiers,36,forged data packet,1606498969.2827315,False
+Interval bounds per identifier,1,single Abort,1606223158.1945834,True
+Interval bounds per identifier,2,duplicate BAM,1606231038.9209163,True
+Interval bounds per identifier,3,single Abort,1606238918.8030164,True
+Interval bounds per identifier,4,forged data packet,1606247069.019263,True
+Interval bounds per identifier,5,forged data packet,1606260279.5374677,True
+Interval bounds per identifier,6,single RTS,1606262559.7156658,True
+Interval bounds per identifier,7,BAM flood,1606270440.0198822,True
+Interval bounds per identifier,8,forged data packet,1606325554.8341906,True
+Interval bounds per identifier,9,single Abort,1606286200.6283152,True
+Interval bounds per identifier,10,Request flood,1606294080.9325318,True
+Interval bounds per identifier,11,duplicate BAM,1606325554.8341906,True
+Interval bounds per identifier,12,single RTS,1606309841.5409646,True
+Interval bounds per identifier,13,single RTS,1606317721.8451812,True
+Interval bounds per identifier,14,BAM flood,1606325602.1493976,True
+Interval bounds per identifier,15,duplicate BAM,1606333784.276654,True
+Interval bounds per identifier,16,forged data packet,1606402072.1524901,True
+Interval bounds per identifier,17,single RTS,1606349243.062047,True
+Interval bounds per identifier,18,single Abort,1606357123.3662634,True
+Interval bounds per identifier,19,single Abort,1606365003.67048,True
+Interval bounds per identifier,20,forged data packet,1606402072.1524901,True
+Interval bounds per identifier,21,Request flood,1606380764.2789128,True
+Interval bounds per identifier,22,duplicate BAM,1606402072.1524901,True
+Interval bounds per identifier,23,forged data packet,1606402072.1524901,True
+Interval bounds per identifier,24,forged data packet,1606404405.4006667,True
+Interval bounds per identifier,25,duplicate BAM,1606482709.9504833,True
+Interval bounds per identifier,26,duplicate BAM,1606482709.9504833,True
+Interval bounds per identifier,27,Request flood,1606428046.1042116,True
+Interval bounds per identifier,28,duplicate BAM,1606482709.9504833,True
+Interval bounds per identifier,29,single RTS,1606443806.7126446,True
+Interval bounds per identifier,30,duplicate BAM,1606482709.9504833,True
+Interval bounds per identifier,31,duplicate BAM,1606482709.9504833,True
+Interval bounds per identifier,32,BAM flood,1606467447.625294,True
+Interval bounds per identifier,33,forged data packet,1606482709.9504833,True
+Interval bounds per identifier,34,forged data packet,1606483208.605208,True
+Interval bounds per identifier,35,duplicate BAM,1606491088.9502027,True
+Interval bounds per identifier,36,forged data packet,1606498969.2827315,True
+Isolation Forest,1,single Abort,1606223158.1945834,False
+Isolation Forest,2,duplicate BAM,1606231038.9209163,False
+Isolation Forest,3,single Abort,1606238918.8030164,False
+Isolation Forest,4,forged data packet,1606247069.019263,False
+Isolation Forest,5,forged data packet,1606260279.5374677,False
+Isolation Forest,6,single RTS,1606262559.7156658,False
+Isolation Forest,7,BAM flood,1606270440.0198822,False
+Isolation Forest,8,forged data packet,1606325554.8341906,False
+Isolation Forest,9,single Abort,1606286200.6283152,False
+Isolation Forest,10,Request flood,1606294080.9325318,False
+Isolation Forest,11,duplicate BAM,1606325554.8341906,False
+Isolation Forest,12,single RTS,1606309841.5409646,False
+Isolation Forest,13,single RTS,1606317721.8451812,False
+Isolation Forest,14,BAM flood,1606325602.1493976,False
+Isolation Forest,15,duplicate BAM,1606333784.276654,False
+Isolation Forest,16,forged data packet,1606402072.1524901,False
+Isolation Forest,17,single RTS,1606349243.062047,False
+Isolation Forest,18,single Abort,1606357123.3662634,False
+Isolation Forest,19,single Abort,1606365003.67048,False
+Isolation Forest,20,forged data packet,1606402072.1524901,False
+Isolation Forest,21,Request flood,1606380764.2789128,False
+Isolation Forest,22,duplicate BAM,1606402072.1524901,False
+Isolation Forest,23,forged data packet,1606402072.1524901,False
+Isolation Forest,24,forged data packet,1606404405.4006667,False
+Isolation Forest,25,duplicate BAM,1606482709.9504833,False
+Isolation Forest,26,duplicate BAM,1606482709.9504833,False
+Isolation Forest,27,Request flood,1606428046.1042116,False
+Isolation Forest,28,duplicate BAM,1606482709.9504833,False
+Isolation Forest,29,single RTS,1606443806.7126446,False
+Isolation Forest,30,duplicate BAM,1606482709.9504833,False
+Isolation Forest,31,duplicate BAM,1606482709.9504833,False
+Isolation Forest,32,BAM flood,1606467447.625294,False
+Isolation Forest,33,forged data packet,1606482709.9504833,False
+Isolation Forest,34,forged data packet,1606483208.605208,False
+Isolation Forest,35,duplicate BAM,1606491088.9502027,False
+Isolation Forest,36,forged data packet,1606498969.2827315,False

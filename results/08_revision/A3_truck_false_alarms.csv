@@ -1,0 +1,5 @@
+start_h,frames,conditions
+5.596,1,rts_gap below
+33.315,4,"dt_gap_ratio below, dt_gap_ratio above"
+75.654,1,rts_gap below
+78.035,1,rts_gap below

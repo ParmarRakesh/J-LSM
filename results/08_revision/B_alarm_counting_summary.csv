@@ -1,0 +1,15 @@
+setting,detector,alarms,true_paper,false,episodes_alarmed,multi,precision_paper,precision_one_per_episode
+deployable,J-LSM (v3),259,172,87,145,0,0.664,0.625
+deployable,hand-written checker,225,145,80,145,0,0.644,0.644
+deployable,Autoencoder (J1939DB-IDS style),1574,211,1363,125,0,0.134,0.084
+matched,Autoencoder (J1939DB-IDS style),1769,505,1264,117,0,0.285,0.085
+deployable,Autoencoder + session features,1939,190,1749,137,0,0.098,0.073
+matched,Autoencoder + session features,1887,160,1727,137,0,0.085,0.073
+deployable,LSTM next-frame (DeepLog style),69,13,56,13,0,0.188,0.188
+matched,LSTM next-frame (DeepLog style),98,32,66,20,0,0.327,0.233
+deployable,LSTM + session features,297,125,172,125,0,0.421,0.421
+matched,LSTM + session features,294,124,170,124,0,0.422,0.422
+deployable,k-sequence of identifiers,367,308,59,123,0,0.839,0.676
+deployable,Interval bounds per identifier,80,54,26,45,0,0.675,0.634
+deployable,Isolation Forest,256,242,14,59,0,0.945,0.808
+matched,Isolation Forest,349,333,16,85,0,0.954,0.842

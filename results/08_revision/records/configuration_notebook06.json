@@ -1,0 +1,34 @@
+{
+ "train_files": 600,
+ "test_files": 900,
+ "budget_per_hour": 0.2,
+ "outer_folds": 5,
+ "inner_blocks": 5,
+ "slack_grid": [
+  1.0,
+  1.5,
+  2.0,
+  3.0,
+  5.0
+ ],
+ "alarm_gap_s": 1.0,
+ "session_timeout_s": 1.5,
+ "join_gap_s": 5.0,
+ "flood_min_attacks": 100,
+ "event_gap_s": 1.0,
+ "near_attack_s": [
+  0.5,
+  2.0
+ ],
+ "n_forged_dt": 10,
+ "n_dup_bam": 10,
+ "n_single_rts": 5,
+ "n_single_abort": 5,
+ "n_request_flood": 3,
+ "n_bam_flood": 3,
+ "request_flood_hz": 1000,
+ "bam_flood_hz": 500,
+ "flood_seconds": 5.0,
+ "attacker_sa": 249,
+ "random_state": 42
+}

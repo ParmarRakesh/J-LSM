@@ -1,0 +1,6 @@
+fold,training_hours,span_hours_used,allowance,level,kept_envelopes,max_single_condition_rotation_alarms,combined_rotation_alarms,heldout_hours,heldout_false_alarms
+1,0.953,0.953,0,L3,8,0,0,0.238,1
+2,0.954,1.192,0,L3,7,0,0,0.237,0
+3,0.954,1.192,0,L3,7,0,0,0.237,0
+4,0.954,1.192,0,L3,7,0,0,0.237,0
+5,0.953,0.953,0,L3,7,0,0,0.237,2

@@ -1,0 +1,32 @@
+PART A (budget)
+  simulator: held-out benign false alarms 3 in 71.2 min (2.53/h); allowance per fold [0]; combined rotation alarms per fold [0, 0, 0, 0, 0]
+  truck, span 15.7 h (paper), allowance 3: level L3, 10 states, dropped []; combined rotation alarms 2; fresh false alarms 4 (0.05/h); away from attacks 4; caught 36/36
+  truck, recorded 14.9 h, allowance 2: level L3, 10 states, dropped []; combined rotation alarms 2; fresh false alarms 4 (0.05/h); away from attacks 4; caught 36/36
+  truck, zero allowance: level None, 0 states, dropped ['dt_gap_ratio above', 'open_sessions above']; combined rotation alarms 0; fresh false alarms 0 (0.0/h); away from attacks 0; caught 26/36
+PART B (alarm counting, pooled over folds)
+  deployable J-LSM (v3)                         true 172.0/259.0 = 0.664; one per episode 145.0/232.0 = 0.625; alarms on >1 episode 0.0
+  deployable hand-written checker               true 145.0/225.0 = 0.644; one per episode 145.0/225.0 = 0.644; alarms on >1 episode 0.0
+  deployable Autoencoder (J1939DB-IDS style)    true 211.0/1574.0 = 0.134; one per episode 125.0/1488.0 = 0.084; alarms on >1 episode 0.0
+  matched    Autoencoder (J1939DB-IDS style)    true 505.0/1769.0 = 0.285; one per episode 117.0/1381.0 = 0.085; alarms on >1 episode 0.0
+  deployable Autoencoder + session features     true 190.0/1939.0 = 0.098; one per episode 137.0/1886.0 = 0.073; alarms on >1 episode 0.0
+  matched    Autoencoder + session features     true 160.0/1887.0 = 0.085; one per episode 137.0/1864.0 = 0.073; alarms on >1 episode 0.0
+  deployable LSTM next-frame (DeepLog style)    true 13.0/69.0 = 0.188; one per episode 13.0/69.0 = 0.188; alarms on >1 episode 0.0
+  matched    LSTM next-frame (DeepLog style)    true 32.0/98.0 = 0.327; one per episode 20.0/86.0 = 0.233; alarms on >1 episode 0.0
+  deployable LSTM + session features            true 125.0/297.0 = 0.421; one per episode 125.0/297.0 = 0.421; alarms on >1 episode 0.0
+  matched    LSTM + session features            true 124.0/294.0 = 0.422; one per episode 124.0/294.0 = 0.422; alarms on >1 episode 0.0
+  deployable k-sequence of identifiers          true 308.0/367.0 = 0.839; one per episode 123.0/182.0 = 0.676; alarms on >1 episode 0.0
+  deployable Interval bounds per identifier     true 54.0/80.0 = 0.675; one per episode 45.0/71.0 = 0.634; alarms on >1 episode 0.0
+  deployable Isolation Forest                   true 242.0/256.0 = 0.945; one per episode 59.0/73.0 = 0.808; alarms on >1 episode 0.0
+  matched    Isolation Forest                   true 333.0/349.0 = 0.954; one per episode 85.0/101.0 = 0.842; alarms on >1 episode 0.0
+PART C (autoencoder score delay)
+  simulator benign held-out parts (all frames): median 65.12 s, 90th percentile 95.2 s, max 114.76 s; median 148 frames, max 199
+  simulator attack files (all frames): median 0.12 s, 90th percentile 0.19 s, max 114.76 s; median 149 frames, max 199
+  simulator attack episodes (first attack frame): median 54.97 s, 90th percentile 77.01 s, max 103.13 s; median 161 frames, max 195
+  truck benign test files (all frames): median 19.36 s, 90th percentile 25.95 s, max 73882.32 s; median 149 frames, max 199
+PART D (feature selection, unit = held-out scenario, one-sided Wilcoxon against random search)
+  mi_k10: 11 scenarios, mean F1 0.6504, 10.0 features, p = 0.3203, stability 0.834
+  rfe_k10: 11 scenarios, mean F1 0.5983, 10.0 features, p = 0.3711, stability 0.533
+  random_search: 11 scenarios, mean F1 0.6571, 11.2 features, p = nan, stability 0.004
+  bgwo: 11 scenarios, mean F1 0.6156, 19.0 features, p = 0.8438, stability 0.034
+  bhho: 11 scenarios, mean F1 0.4411, 11.0 features, p = 0.8438, stability 0.001
+  bgjo: 11 scenarios, mean F1 0.5693, 16.6 features, p = 0.5312, stability 0.005

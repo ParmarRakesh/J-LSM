@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and the archived release."
+title: "J-LSM: a learned session model for SAE J1939 intrusion detection"
+version: 1.1.0
+date-released: 2026-12-06
+license: MIT
+repository-code: "https://github.com/ParmarRakesh/J-LSM"
+authors:
+  - family-names: Parmar
+    given-names: Rakesh
+    orcid: "https://orcid.org/0009-0001-5508-3726"
+    affiliation: "School of Engineering, R. K. University, Rajkot, India; Lukhdhirji Engineering College, Morbi, India"
+  - family-names: Bhatt
+    given-names: Nirav
+    orcid: "https://orcid.org/0000-0001-6481-7739"
+    affiliation: "School of Engineering, R. K. University, Rajkot, India"
+preferred-citation:
+  type: article
+  title: "Learning the Protocol, Not the Attacks: Session-Level Intrusion Detection for SAE J1939 Heavy-Duty Vehicle Networks"
+  authors:
+    - family-names: Parmar
+      given-names: Rakesh
+    - family-names: Bhatt
+      given-names: Nirav
+  journal: "International Journal of Intelligent Engineering and Systems"
+  year: 2026
+  notes: "Under review"

@@ -1,0 +1,5 @@
+stream,frames,median_s,p90_s,max_s,median_frames,max_frames
+simulator benign held-out parts (all frames),9401,65.12,95.2,114.76,148,199
+simulator attack files (all frames),476900,0.12,0.19,114.76,149,199
+simulator attack episodes (first attack frame),29,54.97,77.01,103.13,161,195
+truck benign test files (all frames),447146,19.36,25.95,73882.32,149,199

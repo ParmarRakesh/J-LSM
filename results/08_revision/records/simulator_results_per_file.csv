@@ -1,0 +1,1121 @@
+fold,detector,setting,file,kind,episodes,caught,threshold,alarms,true_paper,episodes_alarmed,false,multi
+1,J-LSM (v3),deployable,benign held-out part,benign,0,0,0.5,1,0,0,1,0
+1,J-LSM (v3),deployable,attack1,flood,1,1,0.5,2,1,1,1,0
+1,J-LSM (v3),deployable,attack3-1,stealthy,5,5,0.5,13,6,5,7,0
+1,J-LSM (v3),deployable,attack3-2,stealthy,2,2,0.5,5,3,2,2,0
+1,J-LSM (v3),deployable,attack3-3,stealthy,3,3,0.5,7,3,3,4,0
+1,J-LSM (v3),deployable,attack3-4,stealthy,2,2,0.5,5,3,2,2,0
+1,J-LSM (v3),deployable,attack4,flood,1,1,0.5,3,1,1,2,0
+1,J-LSM (v3),deployable,attack5,flood,2,2,0.5,3,2,2,1,0
+1,J-LSM (v3),deployable,attack6,stealthy,4,4,0.5,4,4,4,0,0
+1,J-LSM (v3),deployable,attack7,stealthy,1,1,0.5,1,1,1,0,0
+1,J-LSM (v3),deployable,attack9,flood,1,1,0.5,2,1,1,1,0
+1,J-LSM (v3),deployable,attack10,flood,1,1,0.5,2,1,1,1,0
+1,J-LSM (v3),deployable,attack11,flood,1,1,0.5,6,1,1,5,0
+1,J-LSM (v3),deployable,attack12,flood,1,1,0.5,2,1,1,1,0
+1,J-LSM (v3),deployable,attack13-1,stealthy,3,3,0.5,10,3,3,7,0
+1,J-LSM (v3),deployable,attack13-2,stealthy,1,1,0.5,5,1,1,4,0
+1,hand-written checker,deployable,benign held-out part,benign,0,0,0.5,1,0,0,1,0
+1,hand-written checker,deployable,attack1,flood,1,1,0.5,1,1,1,0,0
+1,hand-written checker,deployable,attack3-1,stealthy,5,5,0.5,12,5,5,7,0
+1,hand-written checker,deployable,attack3-2,stealthy,2,2,0.5,4,2,2,2,0
+1,hand-written checker,deployable,attack3-3,stealthy,3,3,0.5,7,3,3,4,0
+1,hand-written checker,deployable,attack3-4,stealthy,2,2,0.5,4,2,2,2,0
+1,hand-written checker,deployable,attack4,flood,1,1,0.5,3,1,1,2,0
+1,hand-written checker,deployable,attack5,flood,2,2,0.5,3,2,2,1,0
+1,hand-written checker,deployable,attack6,stealthy,4,4,0.5,4,4,4,0,0
+1,hand-written checker,deployable,attack7,stealthy,1,1,0.5,1,1,1,0,0
+1,hand-written checker,deployable,attack9,flood,1,1,0.5,2,1,1,1,0
+1,hand-written checker,deployable,attack10,flood,1,1,0.5,2,1,1,1,0
+1,hand-written checker,deployable,attack11,flood,1,1,0.5,5,1,1,4,0
+1,hand-written checker,deployable,attack12,flood,1,1,0.5,2,1,1,1,0
+1,hand-written checker,deployable,attack13-1,stealthy,3,3,0.5,10,3,3,7,0
+1,hand-written checker,deployable,attack13-2,stealthy,1,1,0.5,5,1,1,4,0
+1,Autoencoder (J1939DB-IDS style),deployable,benign held-out part,benign,0,0,2.9769508838653564,2,0,0,2,0
+1,Autoencoder (J1939DB-IDS style),deployable,attack1,flood,1,1,2.9769508838653564,7,2,1,5,0
+1,Autoencoder (J1939DB-IDS style),deployable,attack3-1,stealthy,5,0,2.9769508838653564,14,5,5,9,0
+1,Autoencoder (J1939DB-IDS style),deployable,attack3-2,stealthy,2,0,2.9769508838653564,8,3,2,5,0
+1,Autoencoder (J1939DB-IDS style),deployable,attack3-3,stealthy,3,0,2.9769508838653564,9,3,3,6,0
+1,Autoencoder (J1939DB-IDS style),deployable,attack3-4,stealthy,2,0,2.9769508838653564,8,3,2,5,0
+1,Autoencoder (J1939DB-IDS style),deployable,attack4,flood,1,1,2.9769508838653564,3,1,1,2,0
+1,Autoencoder (J1939DB-IDS style),deployable,attack5,flood,2,2,2.9769508838653564,42,41,2,1,0
+1,Autoencoder (J1939DB-IDS style),deployable,attack6,stealthy,4,1,2.9769508838653564,3,3,3,0,0
+1,Autoencoder (J1939DB-IDS style),deployable,attack7,stealthy,1,0,2.9769508838653564,1,1,1,0,0
+1,Autoencoder (J1939DB-IDS style),deployable,attack9,flood,1,1,2.9769508838653564,25,24,1,1,0
+1,Autoencoder (J1939DB-IDS style),deployable,attack10,flood,1,1,2.9769508838653564,1,1,1,0,0
+1,Autoencoder (J1939DB-IDS style),deployable,attack11,flood,1,1,2.9769508838653564,1,1,1,0,0
+1,Autoencoder (J1939DB-IDS style),deployable,attack12,flood,1,1,2.9769508838653564,2,1,1,1,0
+1,Autoencoder (J1939DB-IDS style),deployable,attack13-1,stealthy,3,0,2.9769508838653564,13,2,2,11,0
+1,Autoencoder (J1939DB-IDS style),deployable,attack13-2,stealthy,1,0,2.9769508838653564,7,1,1,6,0
+1,Autoencoder (J1939DB-IDS style),matched,benign held-out part,benign,0,0,4.61523962020874,1,0,0,1,0
+1,Autoencoder (J1939DB-IDS style),matched,attack1,flood,1,1,4.61523962020874,2,1,1,1,0
+1,Autoencoder (J1939DB-IDS style),matched,attack3-1,stealthy,5,0,4.61523962020874,5,2,2,3,0
+1,Autoencoder (J1939DB-IDS style),matched,attack3-2,stealthy,2,0,4.61523962020874,6,3,2,3,0
+1,Autoencoder (J1939DB-IDS style),matched,attack3-3,stealthy,3,0,4.61523962020874,4,1,1,3,0
+1,Autoencoder (J1939DB-IDS style),matched,attack3-4,stealthy,2,0,4.61523962020874,6,3,2,3,0
+1,Autoencoder (J1939DB-IDS style),matched,attack4,flood,1,1,4.61523962020874,80,79,1,1,0
+1,Autoencoder (J1939DB-IDS style),matched,attack5,flood,2,0,4.61523962020874,38,37,2,1,0
+1,Autoencoder (J1939DB-IDS style),matched,attack6,stealthy,4,0,4.61523962020874,1,1,1,0,0
+1,Autoencoder (J1939DB-IDS style),matched,attack7,stealthy,1,0,4.61523962020874,1,1,1,0,0
+1,Autoencoder (J1939DB-IDS style),matched,attack9,flood,1,0,4.61523962020874,23,23,1,0,0
+1,Autoencoder (J1939DB-IDS style),matched,attack10,flood,1,1,4.61523962020874,1,1,1,0,0
+1,Autoencoder (J1939DB-IDS style),matched,attack11,flood,1,1,4.61523962020874,1,1,1,0,0
+1,Autoencoder (J1939DB-IDS style),matched,attack12,flood,1,1,4.61523962020874,5,4,1,1,0
+1,Autoencoder (J1939DB-IDS style),matched,attack13-1,stealthy,3,0,4.61523962020874,4,0,0,4,0
+1,Autoencoder (J1939DB-IDS style),matched,attack13-2,stealthy,1,0,4.61523962020874,2,0,0,2,0
+1,Autoencoder + session features,deployable,benign held-out part,benign,0,0,1.9655036926269531,2,0,0,2,0
+1,Autoencoder + session features,deployable,attack1,flood,1,1,1.9655036926269531,6,1,1,5,0
+1,Autoencoder + session features,deployable,attack3-1,stealthy,5,5,1.9655036926269531,140,6,5,134,0
+1,Autoencoder + session features,deployable,attack3-2,stealthy,2,2,1.9655036926269531,47,2,2,45,0
+1,Autoencoder + session features,deployable,attack3-3,stealthy,3,3,1.9655036926269531,82,3,3,79,0
+1,Autoencoder + session features,deployable,attack3-4,stealthy,2,2,1.9655036926269531,36,3,2,33,0
+1,Autoencoder + session features,deployable,attack4,flood,1,1,1.9655036926269531,3,1,1,2,0
+1,Autoencoder + session features,deployable,attack5,flood,2,2,1.9655036926269531,3,2,2,1,0
+1,Autoencoder + session features,deployable,attack6,stealthy,4,4,1.9655036926269531,4,4,4,0,0
+1,Autoencoder + session features,deployable,attack7,stealthy,1,1,1.9655036926269531,1,1,1,0,0
+1,Autoencoder + session features,deployable,attack9,flood,1,1,1.9655036926269531,4,2,1,2,0
+1,Autoencoder + session features,deployable,attack10,flood,1,1,1.9655036926269531,5,1,1,4,0
+1,Autoencoder + session features,deployable,attack11,flood,1,1,1.9655036926269531,4,1,1,3,0
+1,Autoencoder + session features,deployable,attack12,flood,1,1,1.9655036926269531,10,1,1,9,0
+1,Autoencoder + session features,deployable,attack13-1,stealthy,3,0,1.9655036926269531,102,3,3,99,0
+1,Autoencoder + session features,deployable,attack13-2,stealthy,1,0,1.9655036926269531,63,1,1,62,0
+1,Autoencoder + session features,matched,benign held-out part,benign,0,0,2.2953150272369385,1,0,0,1,0
+1,Autoencoder + session features,matched,attack1,flood,1,1,2.2953150272369385,7,2,1,5,0
+1,Autoencoder + session features,matched,attack3-1,stealthy,5,5,2.2953150272369385,140,6,5,134,0
+1,Autoencoder + session features,matched,attack3-2,stealthy,2,2,2.2953150272369385,47,2,2,45,0
+1,Autoencoder + session features,matched,attack3-3,stealthy,3,3,2.2953150272369385,82,3,3,79,0
+1,Autoencoder + session features,matched,attack3-4,stealthy,2,2,2.2953150272369385,36,3,2,33,0
+1,Autoencoder + session features,matched,attack4,flood,1,1,2.2953150272369385,3,1,1,2,0
+1,Autoencoder + session features,matched,attack5,flood,2,2,2.2953150272369385,3,2,2,1,0
+1,Autoencoder + session features,matched,attack6,stealthy,4,4,2.2953150272369385,4,4,4,0,0
+1,Autoencoder + session features,matched,attack7,stealthy,1,1,2.2953150272369385,1,1,1,0,0
+1,Autoencoder + session features,matched,attack9,flood,1,1,2.2953150272369385,4,2,1,2,0
+1,Autoencoder + session features,matched,attack10,flood,1,1,2.2953150272369385,5,1,1,4,0
+1,Autoencoder + session features,matched,attack11,flood,1,1,2.2953150272369385,4,1,1,3,0
+1,Autoencoder + session features,matched,attack12,flood,1,1,2.2953150272369385,10,1,1,9,0
+1,Autoencoder + session features,matched,attack13-1,stealthy,3,0,2.2953150272369385,101,2,2,99,0
+1,Autoencoder + session features,matched,attack13-2,stealthy,1,0,2.2953150272369385,62,0,0,62,0
+1,LSTM next-frame (DeepLog style),deployable,benign held-out part,benign,0,0,16.945199966430664,0,0,0,0,0
+1,LSTM next-frame (DeepLog style),deployable,attack1,flood,1,0,16.945199966430664,0,0,0,0,0
+1,LSTM next-frame (DeepLog style),deployable,attack3-1,stealthy,5,0,16.945199966430664,0,0,0,0,0
+1,LSTM next-frame (DeepLog style),deployable,attack3-2,stealthy,2,0,16.945199966430664,0,0,0,0,0
+1,LSTM next-frame (DeepLog style),deployable,attack3-3,stealthy,3,0,16.945199966430664,0,0,0,0,0
+1,LSTM next-frame (DeepLog style),deployable,attack3-4,stealthy,2,0,16.945199966430664,0,0,0,0,0
+1,LSTM next-frame (DeepLog style),deployable,attack4,flood,1,0,16.945199966430664,1,0,0,1,0
+1,LSTM next-frame (DeepLog style),deployable,attack5,flood,2,0,16.945199966430664,0,0,0,0,0
+1,LSTM next-frame (DeepLog style),deployable,attack6,stealthy,4,0,16.945199966430664,1,1,1,0,0
+1,LSTM next-frame (DeepLog style),deployable,attack7,stealthy,1,0,16.945199966430664,1,1,1,0,0
+1,LSTM next-frame (DeepLog style),deployable,attack9,flood,1,0,16.945199966430664,1,0,0,1,0
+1,LSTM next-frame (DeepLog style),deployable,attack10,flood,1,0,16.945199966430664,0,0,0,0,0
+1,LSTM next-frame (DeepLog style),deployable,attack11,flood,1,0,16.945199966430664,0,0,0,0,0
+1,LSTM next-frame (DeepLog style),deployable,attack12,flood,1,0,16.945199966430664,1,0,0,1,0
+1,LSTM next-frame (DeepLog style),deployable,attack13-1,stealthy,3,0,16.945199966430664,0,0,0,0,0
+1,LSTM next-frame (DeepLog style),deployable,attack13-2,stealthy,1,0,16.945199966430664,1,0,0,1,0
+1,LSTM next-frame (DeepLog style),matched,benign held-out part,benign,0,0,16.134952545166016,1,0,0,1,0
+1,LSTM next-frame (DeepLog style),matched,attack1,flood,1,0,16.134952545166016,0,0,0,0,0
+1,LSTM next-frame (DeepLog style),matched,attack3-1,stealthy,5,0,16.134952545166016,1,0,0,1,0
+1,LSTM next-frame (DeepLog style),matched,attack3-2,stealthy,2,0,16.134952545166016,1,0,0,1,0
+1,LSTM next-frame (DeepLog style),matched,attack3-3,stealthy,3,0,16.134952545166016,1,0,0,1,0
+1,LSTM next-frame (DeepLog style),matched,attack3-4,stealthy,2,0,16.134952545166016,1,0,0,1,0
+1,LSTM next-frame (DeepLog style),matched,attack4,flood,1,0,16.134952545166016,2,0,0,2,0
+1,LSTM next-frame (DeepLog style),matched,attack5,flood,2,0,16.134952545166016,1,0,0,1,0
+1,LSTM next-frame (DeepLog style),matched,attack6,stealthy,4,0,16.134952545166016,2,2,2,0,0
+1,LSTM next-frame (DeepLog style),matched,attack7,stealthy,1,0,16.134952545166016,1,1,1,0,0
+1,LSTM next-frame (DeepLog style),matched,attack9,flood,1,0,16.134952545166016,1,0,0,1,0
+1,LSTM next-frame (DeepLog style),matched,attack10,flood,1,0,16.134952545166016,1,0,0,1,0
+1,LSTM next-frame (DeepLog style),matched,attack11,flood,1,0,16.134952545166016,1,0,0,1,0
+1,LSTM next-frame (DeepLog style),matched,attack12,flood,1,0,16.134952545166016,1,0,0,1,0
+1,LSTM next-frame (DeepLog style),matched,attack13-1,stealthy,3,0,16.134952545166016,0,0,0,0,0
+1,LSTM next-frame (DeepLog style),matched,attack13-2,stealthy,1,0,16.134952545166016,1,0,0,1,0
+1,LSTM + session features,deployable,benign held-out part,benign,0,0,23.86030387878418,4,0,0,4,0
+1,LSTM + session features,deployable,attack1,flood,1,1,23.86030387878418,1,1,1,0,0
+1,LSTM + session features,deployable,attack3-1,stealthy,5,5,23.86030387878418,12,5,5,7,0
+1,LSTM + session features,deployable,attack3-2,stealthy,2,2,23.86030387878418,4,2,2,2,0
+1,LSTM + session features,deployable,attack3-3,stealthy,3,3,23.86030387878418,7,3,3,4,0
+1,LSTM + session features,deployable,attack3-4,stealthy,2,2,23.86030387878418,4,2,2,2,0
+1,LSTM + session features,deployable,attack4,flood,1,1,23.86030387878418,5,1,1,4,0
+1,LSTM + session features,deployable,attack5,flood,2,2,23.86030387878418,3,2,2,1,0
+1,LSTM + session features,deployable,attack6,stealthy,4,4,23.86030387878418,4,4,4,0,0
+1,LSTM + session features,deployable,attack7,stealthy,1,1,23.86030387878418,1,1,1,0,0
+1,LSTM + session features,deployable,attack9,flood,1,1,23.86030387878418,2,1,1,1,0
+1,LSTM + session features,deployable,attack10,flood,1,1,23.86030387878418,3,1,1,2,0
+1,LSTM + session features,deployable,attack11,flood,1,0,23.86030387878418,1,0,0,1,0
+1,LSTM + session features,deployable,attack12,flood,1,1,23.86030387878418,2,1,1,1,0
+1,LSTM + session features,deployable,attack13-1,stealthy,3,0,23.86030387878418,7,1,1,6,0
+1,LSTM + session features,deployable,attack13-2,stealthy,1,0,23.86030387878418,3,0,0,3,0
+1,LSTM + session features,matched,benign held-out part,benign,0,0,23.860576629638672,1,0,0,1,0
+1,LSTM + session features,matched,attack1,flood,1,1,23.860576629638672,1,1,1,0,0
+1,LSTM + session features,matched,attack3-1,stealthy,5,5,23.860576629638672,12,5,5,7,0
+1,LSTM + session features,matched,attack3-2,stealthy,2,2,23.860576629638672,4,2,2,2,0
+1,LSTM + session features,matched,attack3-3,stealthy,3,3,23.860576629638672,7,3,3,4,0
+1,LSTM + session features,matched,attack3-4,stealthy,2,2,23.860576629638672,4,2,2,2,0
+1,LSTM + session features,matched,attack4,flood,1,1,23.860576629638672,3,1,1,2,0
+1,LSTM + session features,matched,attack5,flood,2,2,23.860576629638672,3,2,2,1,0
+1,LSTM + session features,matched,attack6,stealthy,4,4,23.860576629638672,4,4,4,0,0
+1,LSTM + session features,matched,attack7,stealthy,1,1,23.860576629638672,1,1,1,0,0
+1,LSTM + session features,matched,attack9,flood,1,1,23.860576629638672,2,1,1,1,0
+1,LSTM + session features,matched,attack10,flood,1,1,23.860576629638672,3,1,1,2,0
+1,LSTM + session features,matched,attack11,flood,1,0,23.860576629638672,1,0,0,1,0
+1,LSTM + session features,matched,attack12,flood,1,1,23.860576629638672,2,1,1,1,0
+1,LSTM + session features,matched,attack13-1,stealthy,3,0,23.860576629638672,6,0,0,6,0
+1,LSTM + session features,matched,attack13-2,stealthy,1,0,23.860576629638672,3,0,0,3,0
+1,k-sequence of identifiers,deployable,benign held-out part,benign,0,0,0.5,2,0,0,2,0
+1,k-sequence of identifiers,deployable,attack1,flood,1,0,0.5,0,0,0,0,0
+1,k-sequence of identifiers,deployable,attack3-1,stealthy,5,5,0.5,6,6,5,0,0
+1,k-sequence of identifiers,deployable,attack3-2,stealthy,2,1,0.5,4,3,2,1,0
+1,k-sequence of identifiers,deployable,attack3-3,stealthy,3,3,0.5,3,3,3,0,0
+1,k-sequence of identifiers,deployable,attack3-4,stealthy,2,2,0.5,5,4,2,1,0
+1,k-sequence of identifiers,deployable,attack4,flood,1,1,0.5,3,1,1,2,0
+1,k-sequence of identifiers,deployable,attack5,flood,2,2,0.5,33,32,2,1,0
+1,k-sequence of identifiers,deployable,attack6,stealthy,4,2,0.5,6,5,4,1,0
+1,k-sequence of identifiers,deployable,attack7,stealthy,1,1,0.5,3,2,1,1,0
+1,k-sequence of identifiers,deployable,attack9,flood,1,1,0.5,2,1,1,1,0
+1,k-sequence of identifiers,deployable,attack10,flood,1,1,0.5,3,1,1,2,0
+1,k-sequence of identifiers,deployable,attack11,flood,1,1,0.5,1,1,1,0,0
+1,k-sequence of identifiers,deployable,attack12,flood,1,1,0.5,2,1,1,1,0
+1,k-sequence of identifiers,deployable,attack13-1,stealthy,3,0,0.5,4,2,2,2,0
+1,k-sequence of identifiers,deployable,attack13-2,stealthy,1,0,0.5,3,1,1,2,0
+1,Interval bounds per identifier,deployable,benign held-out part,benign,0,0,0.5,1,0,0,1,0
+1,Interval bounds per identifier,deployable,attack1,flood,1,1,0.5,2,2,1,0,0
+1,Interval bounds per identifier,deployable,attack3-1,stealthy,5,5,0.5,8,6,5,2,0
+1,Interval bounds per identifier,deployable,attack3-2,stealthy,2,1,0.5,6,4,2,2,0
+1,Interval bounds per identifier,deployable,attack3-3,stealthy,3,3,0.5,4,3,3,1,0
+1,Interval bounds per identifier,deployable,attack3-4,stealthy,2,2,0.5,5,4,2,1,0
+1,Interval bounds per identifier,deployable,attack4,flood,1,1,0.5,2,1,1,1,0
+1,Interval bounds per identifier,deployable,attack5,flood,2,2,0.5,4,2,2,2,0
+1,Interval bounds per identifier,deployable,attack6,stealthy,4,4,0.5,5,5,4,0,0
+1,Interval bounds per identifier,deployable,attack7,stealthy,1,1,0.5,2,2,1,0,0
+1,Interval bounds per identifier,deployable,attack9,flood,1,1,0.5,2,2,1,0,0
+1,Interval bounds per identifier,deployable,attack10,flood,1,1,0.5,2,1,1,1,0
+1,Interval bounds per identifier,deployable,attack11,flood,1,1,0.5,2,1,1,1,0
+1,Interval bounds per identifier,deployable,attack12,flood,1,1,0.5,2,1,1,1,0
+1,Interval bounds per identifier,deployable,attack13-1,stealthy,3,3,0.5,4,3,3,1,0
+1,Interval bounds per identifier,deployable,attack13-2,stealthy,1,1,0.5,2,1,1,1,0
+1,Isolation Forest,deployable,benign held-out part,benign,0,0,0.7495008414183827,3,0,0,3,0
+1,Isolation Forest,deployable,attack1,flood,1,0,0.7495008414183827,0,0,0,0,0
+1,Isolation Forest,deployable,attack3-1,stealthy,5,0,0.7495008414183827,4,4,4,0,0
+1,Isolation Forest,deployable,attack3-2,stealthy,2,0,0.7495008414183827,1,1,1,0,0
+1,Isolation Forest,deployable,attack3-3,stealthy,3,0,0.7495008414183827,3,3,3,0,0
+1,Isolation Forest,deployable,attack3-4,stealthy,2,0,0.7495008414183827,2,2,2,0,0
+1,Isolation Forest,deployable,attack4,flood,1,1,0.7495008414183827,68,65,1,3,0
+1,Isolation Forest,deployable,attack5,flood,2,2,0.7495008414183827,12,11,2,1,0
+1,Isolation Forest,deployable,attack6,stealthy,4,3,0.7495008414183827,3,3,3,0,0
+1,Isolation Forest,deployable,attack7,stealthy,1,1,0.7495008414183827,1,1,1,0,0
+1,Isolation Forest,deployable,attack9,flood,1,1,0.7495008414183827,1,1,1,0,0
+1,Isolation Forest,deployable,attack10,flood,1,0,0.7495008414183827,0,0,0,0,0
+1,Isolation Forest,deployable,attack11,flood,1,0,0.7495008414183827,0,0,0,0,0
+1,Isolation Forest,deployable,attack12,flood,1,0,0.7495008414183827,1,1,1,0,0
+1,Isolation Forest,deployable,attack13-1,stealthy,3,0,0.7495008414183827,1,1,1,0,0
+1,Isolation Forest,deployable,attack13-2,stealthy,1,0,0.7495008414183827,0,0,0,0,0
+1,Isolation Forest,matched,benign held-out part,benign,0,0,0.7495008707046509,0,0,0,0,0
+1,Isolation Forest,matched,attack1,flood,1,0,0.7495008707046509,0,0,0,0,0
+1,Isolation Forest,matched,attack3-1,stealthy,5,0,0.7495008707046509,4,4,4,0,0
+1,Isolation Forest,matched,attack3-2,stealthy,2,0,0.7495008707046509,1,1,1,0,0
+1,Isolation Forest,matched,attack3-3,stealthy,3,0,0.7495008707046509,3,3,3,0,0
+1,Isolation Forest,matched,attack3-4,stealthy,2,0,0.7495008707046509,2,2,2,0,0
+1,Isolation Forest,matched,attack4,flood,1,1,0.7495008707046509,66,65,1,1,0
+1,Isolation Forest,matched,attack5,flood,2,2,0.7495008707046509,12,11,2,1,0
+1,Isolation Forest,matched,attack6,stealthy,4,3,0.7495008707046509,3,3,3,0,0
+1,Isolation Forest,matched,attack7,stealthy,1,1,0.7495008707046509,1,1,1,0,0
+1,Isolation Forest,matched,attack9,flood,1,1,0.7495008707046509,1,1,1,0,0
+1,Isolation Forest,matched,attack10,flood,1,0,0.7495008707046509,0,0,0,0,0
+1,Isolation Forest,matched,attack11,flood,1,0,0.7495008707046509,0,0,0,0,0
+1,Isolation Forest,matched,attack12,flood,1,0,0.7495008707046509,1,1,1,0,0
+1,Isolation Forest,matched,attack13-1,stealthy,3,0,0.7495008707046509,0,0,0,0,0
+1,Isolation Forest,matched,attack13-2,stealthy,1,0,0.7495008707046509,0,0,0,0,0
+2,J-LSM (v3),deployable,benign held-out part,benign,0,0,0.5,0,0,0,0,0
+2,J-LSM (v3),deployable,attack1,flood,1,1,0.5,2,1,1,1,0
+2,J-LSM (v3),deployable,attack3-1,stealthy,5,5,0.5,6,6,5,0,0
+2,J-LSM (v3),deployable,attack3-2,stealthy,2,2,0.5,4,4,2,0,0
+2,J-LSM (v3),deployable,attack3-3,stealthy,3,3,0.5,3,3,3,0,0
+2,J-LSM (v3),deployable,attack3-4,stealthy,2,2,0.5,4,4,2,0,0
+2,J-LSM (v3),deployable,attack4,flood,1,1,0.5,2,1,1,1,0
+2,J-LSM (v3),deployable,attack5,flood,2,2,0.5,3,2,2,1,0
+2,J-LSM (v3),deployable,attack6,stealthy,4,4,0.5,5,5,4,0,0
+2,J-LSM (v3),deployable,attack7,stealthy,1,1,0.5,2,2,1,0,0
+2,J-LSM (v3),deployable,attack9,flood,1,1,0.5,1,1,1,0,0
+2,J-LSM (v3),deployable,attack10,flood,1,1,0.5,2,1,1,1,0
+2,J-LSM (v3),deployable,attack11,flood,1,1,0.5,6,1,1,5,0
+2,J-LSM (v3),deployable,attack12,flood,1,1,0.5,1,1,1,0,0
+2,J-LSM (v3),deployable,attack13-1,stealthy,3,3,0.5,4,3,3,1,0
+2,J-LSM (v3),deployable,attack13-2,stealthy,1,1,0.5,3,1,1,2,0
+2,hand-written checker,deployable,benign held-out part,benign,0,0,0.5,0,0,0,0,0
+2,hand-written checker,deployable,attack1,flood,1,1,0.5,1,1,1,0,0
+2,hand-written checker,deployable,attack3-1,stealthy,5,5,0.5,5,5,5,0,0
+2,hand-written checker,deployable,attack3-2,stealthy,2,2,0.5,2,2,2,0,0
+2,hand-written checker,deployable,attack3-3,stealthy,3,3,0.5,3,3,3,0,0
+2,hand-written checker,deployable,attack3-4,stealthy,2,2,0.5,2,2,2,0,0
+2,hand-written checker,deployable,attack4,flood,1,1,0.5,2,1,1,1,0
+2,hand-written checker,deployable,attack5,flood,2,2,0.5,3,2,2,1,0
+2,hand-written checker,deployable,attack6,stealthy,4,4,0.5,4,4,4,0,0
+2,hand-written checker,deployable,attack7,stealthy,1,1,0.5,1,1,1,0,0
+2,hand-written checker,deployable,attack9,flood,1,1,0.5,1,1,1,0,0
+2,hand-written checker,deployable,attack10,flood,1,1,0.5,2,1,1,1,0
+2,hand-written checker,deployable,attack11,flood,1,1,0.5,5,1,1,4,0
+2,hand-written checker,deployable,attack12,flood,1,1,0.5,1,1,1,0,0
+2,hand-written checker,deployable,attack13-1,stealthy,3,3,0.5,5,3,3,2,0
+2,hand-written checker,deployable,attack13-2,stealthy,1,1,0.5,3,1,1,2,0
+2,Autoencoder (J1939DB-IDS style),deployable,benign held-out part,benign,0,0,1.552185297012329,3,0,0,3,0
+2,Autoencoder (J1939DB-IDS style),deployable,attack1,flood,1,1,1.552185297012329,7,2,1,5,0
+2,Autoencoder (J1939DB-IDS style),deployable,attack3-1,stealthy,5,0,1.552185297012329,103,5,5,98,0
+2,Autoencoder (J1939DB-IDS style),deployable,attack3-2,stealthy,2,0,1.552185297012329,39,3,2,36,0
+2,Autoencoder (J1939DB-IDS style),deployable,attack3-3,stealthy,3,0,1.552185297012329,61,3,3,58,0
+2,Autoencoder (J1939DB-IDS style),deployable,attack3-4,stealthy,2,0,1.552185297012329,30,4,2,26,0
+2,Autoencoder (J1939DB-IDS style),deployable,attack4,flood,1,1,1.552185297012329,3,1,1,2,0
+2,Autoencoder (J1939DB-IDS style),deployable,attack5,flood,2,2,1.552185297012329,3,2,2,1,0
+2,Autoencoder (J1939DB-IDS style),deployable,attack6,stealthy,4,4,1.552185297012329,5,5,4,0,0
+2,Autoencoder (J1939DB-IDS style),deployable,attack7,stealthy,1,1,1.552185297012329,2,2,1,0,0
+2,Autoencoder (J1939DB-IDS style),deployable,attack9,flood,1,1,1.552185297012329,2,1,1,1,0
+2,Autoencoder (J1939DB-IDS style),deployable,attack10,flood,1,1,1.552185297012329,2,1,1,1,0
+2,Autoencoder (J1939DB-IDS style),deployable,attack11,flood,1,1,1.552185297012329,2,1,1,1,0
+2,Autoencoder (J1939DB-IDS style),deployable,attack12,flood,1,1,1.552185297012329,3,1,1,2,0
+2,Autoencoder (J1939DB-IDS style),deployable,attack13-1,stealthy,3,0,1.552185297012329,88,3,3,85,0
+2,Autoencoder (J1939DB-IDS style),deployable,attack13-2,stealthy,1,0,1.552185297012329,44,1,1,43,0
+2,Autoencoder (J1939DB-IDS style),matched,benign held-out part,benign,0,0,5.5833845138549805,0,0,0,0,0
+2,Autoencoder (J1939DB-IDS style),matched,attack1,flood,1,1,5.5833845138549805,3,2,1,1,0
+2,Autoencoder (J1939DB-IDS style),matched,attack3-1,stealthy,5,0,5.5833845138549805,5,2,2,3,0
+2,Autoencoder (J1939DB-IDS style),matched,attack3-2,stealthy,2,0,5.5833845138549805,4,2,2,2,0
+2,Autoencoder (J1939DB-IDS style),matched,attack3-3,stealthy,3,0,5.5833845138549805,1,1,1,0,0
+2,Autoencoder (J1939DB-IDS style),matched,attack3-4,stealthy,2,0,5.5833845138549805,3,2,2,1,0
+2,Autoencoder (J1939DB-IDS style),matched,attack4,flood,1,1,5.5833845138549805,91,89,1,2,0
+2,Autoencoder (J1939DB-IDS style),matched,attack5,flood,2,1,5.5833845138549805,1,1,1,0,0
+2,Autoencoder (J1939DB-IDS style),matched,attack6,stealthy,4,0,5.5833845138549805,3,2,2,1,0
+2,Autoencoder (J1939DB-IDS style),matched,attack7,stealthy,1,0,5.5833845138549805,2,1,1,1,0
+2,Autoencoder (J1939DB-IDS style),matched,attack9,flood,1,1,5.5833845138549805,6,5,1,1,0
+2,Autoencoder (J1939DB-IDS style),matched,attack10,flood,1,1,5.5833845138549805,1,1,1,0,0
+2,Autoencoder (J1939DB-IDS style),matched,attack11,flood,1,1,5.5833845138549805,37,37,1,0,0
+2,Autoencoder (J1939DB-IDS style),matched,attack12,flood,1,1,5.5833845138549805,2,1,1,1,0
+2,Autoencoder (J1939DB-IDS style),matched,attack13-1,stealthy,3,0,5.5833845138549805,2,0,0,2,0
+2,Autoencoder (J1939DB-IDS style),matched,attack13-2,stealthy,1,0,5.5833845138549805,1,0,0,1,0
+2,Autoencoder + session features,deployable,benign held-out part,benign,0,0,3.3490211963653564,2,0,0,2,0
+2,Autoencoder + session features,deployable,attack1,flood,1,1,3.3490211963653564,7,2,1,5,0
+2,Autoencoder + session features,deployable,attack3-1,stealthy,5,5,3.3490211963653564,129,6,5,123,0
+2,Autoencoder + session features,deployable,attack3-2,stealthy,2,2,3.3490211963653564,44,2,2,42,0
+2,Autoencoder + session features,deployable,attack3-3,stealthy,3,3,3.3490211963653564,79,3,3,76,0
+2,Autoencoder + session features,deployable,attack3-4,stealthy,2,2,3.3490211963653564,31,3,2,28,0
+2,Autoencoder + session features,deployable,attack4,flood,1,1,3.3490211963653564,4,1,1,3,0
+2,Autoencoder + session features,deployable,attack5,flood,2,2,3.3490211963653564,5,2,2,3,0
+2,Autoencoder + session features,deployable,attack6,stealthy,4,4,3.3490211963653564,4,4,4,0,0
+2,Autoencoder + session features,deployable,attack7,stealthy,1,1,3.3490211963653564,1,1,1,0,0
+2,Autoencoder + session features,deployable,attack9,flood,1,1,3.3490211963653564,4,2,1,2,0
+2,Autoencoder + session features,deployable,attack10,flood,1,1,3.3490211963653564,8,1,1,7,0
+2,Autoencoder + session features,deployable,attack11,flood,1,1,3.3490211963653564,4,1,1,3,0
+2,Autoencoder + session features,deployable,attack12,flood,1,1,3.3490211963653564,10,1,1,9,0
+2,Autoencoder + session features,deployable,attack13-1,stealthy,3,0,3.3490211963653564,93,0,0,93,0
+2,Autoencoder + session features,deployable,attack13-2,stealthy,1,0,3.3490211963653564,50,0,0,50,0
+2,Autoencoder + session features,matched,benign held-out part,benign,0,0,8.782866477966309,0,0,0,0,0
+2,Autoencoder + session features,matched,attack1,flood,1,1,8.782866477966309,4,1,1,3,0
+2,Autoencoder + session features,matched,attack3-1,stealthy,5,5,8.782866477966309,6,6,5,0,0
+2,Autoencoder + session features,matched,attack3-2,stealthy,2,2,8.782866477966309,4,4,2,0,0
+2,Autoencoder + session features,matched,attack3-3,stealthy,3,2,8.782866477966309,3,3,3,0,0
+2,Autoencoder + session features,matched,attack3-4,stealthy,2,2,8.782866477966309,4,4,2,0,0
+2,Autoencoder + session features,matched,attack4,flood,1,1,8.782866477966309,2,1,1,1,0
+2,Autoencoder + session features,matched,attack5,flood,2,2,8.782866477966309,3,2,2,1,0
+2,Autoencoder + session features,matched,attack6,stealthy,4,4,8.782866477966309,5,5,4,0,0
+2,Autoencoder + session features,matched,attack7,stealthy,1,1,8.782866477966309,2,2,1,0,0
+2,Autoencoder + session features,matched,attack9,flood,1,1,8.782866477966309,1,1,1,0,0
+2,Autoencoder + session features,matched,attack10,flood,1,1,8.782866477966309,2,1,1,1,0
+2,Autoencoder + session features,matched,attack11,flood,1,1,8.782866477966309,1,1,1,0,0
+2,Autoencoder + session features,matched,attack12,flood,1,1,8.782866477966309,4,1,1,3,0
+2,Autoencoder + session features,matched,attack13-1,stealthy,3,0,8.782866477966309,1,0,0,1,0
+2,Autoencoder + session features,matched,attack13-2,stealthy,1,0,8.782866477966309,2,0,0,2,0
+2,LSTM next-frame (DeepLog style),deployable,benign held-out part,benign,0,0,14.979849815368652,2,0,0,2,0
+2,LSTM next-frame (DeepLog style),deployable,attack1,flood,1,0,14.979849815368652,1,0,0,1,0
+2,LSTM next-frame (DeepLog style),deployable,attack3-1,stealthy,5,0,14.979849815368652,1,0,0,1,0
+2,LSTM next-frame (DeepLog style),deployable,attack3-2,stealthy,2,0,14.979849815368652,1,0,0,1,0
+2,LSTM next-frame (DeepLog style),deployable,attack3-3,stealthy,3,0,14.979849815368652,1,0,0,1,0
+2,LSTM next-frame (DeepLog style),deployable,attack3-4,stealthy,2,0,14.979849815368652,1,0,0,1,0
+2,LSTM next-frame (DeepLog style),deployable,attack4,flood,1,0,14.979849815368652,3,0,0,3,0
+2,LSTM next-frame (DeepLog style),deployable,attack5,flood,2,0,14.979849815368652,1,0,0,1,0
+2,LSTM next-frame (DeepLog style),deployable,attack6,stealthy,4,0,14.979849815368652,1,1,1,0,0
+2,LSTM next-frame (DeepLog style),deployable,attack7,stealthy,1,0,14.979849815368652,1,1,1,0,0
+2,LSTM next-frame (DeepLog style),deployable,attack9,flood,1,0,14.979849815368652,1,0,0,1,0
+2,LSTM next-frame (DeepLog style),deployable,attack10,flood,1,0,14.979849815368652,2,0,0,2,0
+2,LSTM next-frame (DeepLog style),deployable,attack11,flood,1,0,14.979849815368652,2,0,0,2,0
+2,LSTM next-frame (DeepLog style),deployable,attack12,flood,1,0,14.979849815368652,1,0,0,1,0
+2,LSTM next-frame (DeepLog style),deployable,attack13-1,stealthy,3,0,14.979849815368652,1,0,0,1,0
+2,LSTM next-frame (DeepLog style),deployable,attack13-2,stealthy,1,0,14.979849815368652,1,0,0,1,0
+2,LSTM next-frame (DeepLog style),matched,benign held-out part,benign,0,0,15.303431510925293,0,0,0,0,0
+2,LSTM next-frame (DeepLog style),matched,attack1,flood,1,0,15.303431510925293,0,0,0,0,0
+2,LSTM next-frame (DeepLog style),matched,attack3-1,stealthy,5,0,15.303431510925293,1,0,0,1,0
+2,LSTM next-frame (DeepLog style),matched,attack3-2,stealthy,2,0,15.303431510925293,1,0,0,1,0
+2,LSTM next-frame (DeepLog style),matched,attack3-3,stealthy,3,0,15.303431510925293,1,0,0,1,0
+2,LSTM next-frame (DeepLog style),matched,attack3-4,stealthy,2,0,15.303431510925293,1,0,0,1,0
+2,LSTM next-frame (DeepLog style),matched,attack4,flood,1,0,15.303431510925293,2,0,0,2,0
+2,LSTM next-frame (DeepLog style),matched,attack5,flood,2,0,15.303431510925293,1,0,0,1,0
+2,LSTM next-frame (DeepLog style),matched,attack6,stealthy,4,0,15.303431510925293,1,1,1,0,0
+2,LSTM next-frame (DeepLog style),matched,attack7,stealthy,1,0,15.303431510925293,1,1,1,0,0
+2,LSTM next-frame (DeepLog style),matched,attack9,flood,1,0,15.303431510925293,1,0,0,1,0
+2,LSTM next-frame (DeepLog style),matched,attack10,flood,1,0,15.303431510925293,0,0,0,0,0
+2,LSTM next-frame (DeepLog style),matched,attack11,flood,1,0,15.303431510925293,1,0,0,1,0
+2,LSTM next-frame (DeepLog style),matched,attack12,flood,1,0,15.303431510925293,1,0,0,1,0
+2,LSTM next-frame (DeepLog style),matched,attack13-1,stealthy,3,0,15.303431510925293,1,0,0,1,0
+2,LSTM next-frame (DeepLog style),matched,attack13-2,stealthy,1,0,15.303431510925293,1,0,0,1,0
+2,LSTM + session features,deployable,benign held-out part,benign,0,0,25.31584358215332,1,0,0,1,0
+2,LSTM + session features,deployable,attack1,flood,1,1,25.31584358215332,1,1,1,0,0
+2,LSTM + session features,deployable,attack3-1,stealthy,5,5,25.31584358215332,12,5,5,7,0
+2,LSTM + session features,deployable,attack3-2,stealthy,2,1,25.31584358215332,4,2,2,2,0
+2,LSTM + session features,deployable,attack3-3,stealthy,3,0,25.31584358215332,7,3,3,4,0
+2,LSTM + session features,deployable,attack3-4,stealthy,2,0,25.31584358215332,4,2,2,2,0
+2,LSTM + session features,deployable,attack4,flood,1,1,25.31584358215332,3,1,1,2,0
+2,LSTM + session features,deployable,attack5,flood,2,2,25.31584358215332,3,2,2,1,0
+2,LSTM + session features,deployable,attack6,stealthy,4,4,25.31584358215332,4,4,4,0,0
+2,LSTM + session features,deployable,attack7,stealthy,1,1,25.31584358215332,1,1,1,0,0
+2,LSTM + session features,deployable,attack9,flood,1,1,25.31584358215332,2,1,1,1,0
+2,LSTM + session features,deployable,attack10,flood,1,1,25.31584358215332,3,1,1,2,0
+2,LSTM + session features,deployable,attack11,flood,1,0,25.31584358215332,1,0,0,1,0
+2,LSTM + session features,deployable,attack12,flood,1,1,25.31584358215332,2,1,1,1,0
+2,LSTM + session features,deployable,attack13-1,stealthy,3,0,25.31584358215332,6,0,0,6,0
+2,LSTM + session features,deployable,attack13-2,stealthy,1,0,25.31584358215332,3,0,0,3,0
+2,LSTM + session features,matched,benign held-out part,benign,0,0,25.31599998474121,0,0,0,0,0
+2,LSTM + session features,matched,attack1,flood,1,1,25.31599998474121,1,1,1,0,0
+2,LSTM + session features,matched,attack3-1,stealthy,5,5,25.31599998474121,12,5,5,7,0
+2,LSTM + session features,matched,attack3-2,stealthy,2,1,25.31599998474121,4,2,2,2,0
+2,LSTM + session features,matched,attack3-3,stealthy,3,0,25.31599998474121,7,3,3,4,0
+2,LSTM + session features,matched,attack3-4,stealthy,2,0,25.31599998474121,4,2,2,2,0
+2,LSTM + session features,matched,attack4,flood,1,1,25.31599998474121,3,1,1,2,0
+2,LSTM + session features,matched,attack5,flood,2,2,25.31599998474121,3,2,2,1,0
+2,LSTM + session features,matched,attack6,stealthy,4,4,25.31599998474121,4,4,4,0,0
+2,LSTM + session features,matched,attack7,stealthy,1,1,25.31599998474121,1,1,1,0,0
+2,LSTM + session features,matched,attack9,flood,1,1,25.31599998474121,2,1,1,1,0
+2,LSTM + session features,matched,attack10,flood,1,1,25.31599998474121,3,1,1,2,0
+2,LSTM + session features,matched,attack11,flood,1,0,25.31599998474121,1,0,0,1,0
+2,LSTM + session features,matched,attack12,flood,1,1,25.31599998474121,2,1,1,1,0
+2,LSTM + session features,matched,attack13-1,stealthy,3,0,25.31599998474121,6,0,0,6,0
+2,LSTM + session features,matched,attack13-2,stealthy,1,0,25.31599998474121,3,0,0,3,0
+2,k-sequence of identifiers,deployable,benign held-out part,benign,0,0,0.5,0,0,0,0,0
+2,k-sequence of identifiers,deployable,attack1,flood,1,0,0.5,0,0,0,0,0
+2,k-sequence of identifiers,deployable,attack3-1,stealthy,5,5,0.5,6,6,5,0,0
+2,k-sequence of identifiers,deployable,attack3-2,stealthy,2,1,0.5,4,3,2,1,0
+2,k-sequence of identifiers,deployable,attack3-3,stealthy,3,3,0.5,3,3,3,0,0
+2,k-sequence of identifiers,deployable,attack3-4,stealthy,2,2,0.5,5,4,2,1,0
+2,k-sequence of identifiers,deployable,attack4,flood,1,1,0.5,2,1,1,1,0
+2,k-sequence of identifiers,deployable,attack5,flood,2,2,0.5,33,32,2,1,0
+2,k-sequence of identifiers,deployable,attack6,stealthy,4,2,0.5,6,5,4,1,0
+2,k-sequence of identifiers,deployable,attack7,stealthy,1,1,0.5,3,2,1,1,0
+2,k-sequence of identifiers,deployable,attack9,flood,1,1,0.5,1,1,1,0,0
+2,k-sequence of identifiers,deployable,attack10,flood,1,1,0.5,3,1,1,2,0
+2,k-sequence of identifiers,deployable,attack11,flood,1,1,0.5,1,1,1,0,0
+2,k-sequence of identifiers,deployable,attack12,flood,1,1,0.5,1,1,1,0,0
+2,k-sequence of identifiers,deployable,attack13-1,stealthy,3,0,0.5,1,0,0,1,0
+2,k-sequence of identifiers,deployable,attack13-2,stealthy,1,0,0.5,2,0,0,2,0
+2,Interval bounds per identifier,deployable,benign held-out part,benign,0,0,0.5,0,0,0,0,0
+2,Interval bounds per identifier,deployable,attack1,flood,1,0,0.5,0,0,0,0,0
+2,Interval bounds per identifier,deployable,attack3-1,stealthy,5,0,0.5,0,0,0,0,0
+2,Interval bounds per identifier,deployable,attack3-2,stealthy,2,0,0.5,0,0,0,0,0
+2,Interval bounds per identifier,deployable,attack3-3,stealthy,3,0,0.5,0,0,0,0,0
+2,Interval bounds per identifier,deployable,attack3-4,stealthy,2,0,0.5,0,0,0,0,0
+2,Interval bounds per identifier,deployable,attack4,flood,1,0,0.5,1,1,1,0,0
+2,Interval bounds per identifier,deployable,attack5,flood,2,0,0.5,1,1,1,0,0
+2,Interval bounds per identifier,deployable,attack6,stealthy,4,0,0.5,0,0,0,0,0
+2,Interval bounds per identifier,deployable,attack7,stealthy,1,0,0.5,0,0,0,0,0
+2,Interval bounds per identifier,deployable,attack9,flood,1,0,0.5,1,1,1,0,0
+2,Interval bounds per identifier,deployable,attack10,flood,1,0,0.5,2,1,1,1,0
+2,Interval bounds per identifier,deployable,attack11,flood,1,0,0.5,1,0,0,1,0
+2,Interval bounds per identifier,deployable,attack12,flood,1,0,0.5,1,0,0,1,0
+2,Interval bounds per identifier,deployable,attack13-1,stealthy,3,0,0.5,0,0,0,0,0
+2,Interval bounds per identifier,deployable,attack13-2,stealthy,1,0,0.5,0,0,0,0,0
+2,Isolation Forest,deployable,benign held-out part,benign,0,0,0.7519375053130325,1,0,0,1,0
+2,Isolation Forest,deployable,attack1,flood,1,0,0.7519375053130325,0,0,0,0,0
+2,Isolation Forest,deployable,attack3-1,stealthy,5,0,0.7519375053130325,1,1,1,0,0
+2,Isolation Forest,deployable,attack3-2,stealthy,2,0,0.7519375053130325,0,0,0,0,0
+2,Isolation Forest,deployable,attack3-3,stealthy,3,0,0.7519375053130325,1,1,1,0,0
+2,Isolation Forest,deployable,attack3-4,stealthy,2,0,0.7519375053130325,0,0,0,0,0
+2,Isolation Forest,deployable,attack4,flood,1,1,0.7519375053130325,7,4,1,3,0
+2,Isolation Forest,deployable,attack5,flood,2,1,0.7519375053130325,2,1,1,1,0
+2,Isolation Forest,deployable,attack6,stealthy,4,0,0.7519375053130325,1,1,1,0,0
+2,Isolation Forest,deployable,attack7,stealthy,1,0,0.7519375053130325,0,0,0,0,0
+2,Isolation Forest,deployable,attack9,flood,1,1,0.7519375053130325,1,1,1,0,0
+2,Isolation Forest,deployable,attack10,flood,1,0,0.7519375053130325,0,0,0,0,0
+2,Isolation Forest,deployable,attack11,flood,1,0,0.7519375053130325,0,0,0,0,0
+2,Isolation Forest,deployable,attack12,flood,1,1,0.7519375053130325,1,1,1,0,0
+2,Isolation Forest,deployable,attack13-1,stealthy,3,0,0.7519375053130325,1,1,1,0,0
+2,Isolation Forest,deployable,attack13-2,stealthy,1,0,0.7519375053130325,0,0,0,0,0
+2,Isolation Forest,matched,benign held-out part,benign,0,0,0.7519375085830688,0,0,0,0,0
+2,Isolation Forest,matched,attack1,flood,1,0,0.7519375085830688,0,0,0,0,0
+2,Isolation Forest,matched,attack3-1,stealthy,5,0,0.7519375085830688,1,1,1,0,0
+2,Isolation Forest,matched,attack3-2,stealthy,2,0,0.7519375085830688,0,0,0,0,0
+2,Isolation Forest,matched,attack3-3,stealthy,3,0,0.7519375085830688,1,1,1,0,0
+2,Isolation Forest,matched,attack3-4,stealthy,2,0,0.7519375085830688,0,0,0,0,0
+2,Isolation Forest,matched,attack4,flood,1,1,0.7519375085830688,5,4,1,1,0
+2,Isolation Forest,matched,attack5,flood,2,1,0.7519375085830688,2,1,1,1,0
+2,Isolation Forest,matched,attack6,stealthy,4,0,0.7519375085830688,0,0,0,0,0
+2,Isolation Forest,matched,attack7,stealthy,1,0,0.7519375085830688,0,0,0,0,0
+2,Isolation Forest,matched,attack9,flood,1,1,0.7519375085830688,1,1,1,0,0
+2,Isolation Forest,matched,attack10,flood,1,0,0.7519375085830688,0,0,0,0,0
+2,Isolation Forest,matched,attack11,flood,1,0,0.7519375085830688,0,0,0,0,0
+2,Isolation Forest,matched,attack12,flood,1,1,0.7519375085830688,1,1,1,0,0
+2,Isolation Forest,matched,attack13-1,stealthy,3,0,0.7519375085830688,0,0,0,0,0
+2,Isolation Forest,matched,attack13-2,stealthy,1,0,0.7519375085830688,0,0,0,0,0
+3,J-LSM (v3),deployable,benign held-out part,benign,0,0,0.5,0,0,0,0,0
+3,J-LSM (v3),deployable,attack1,flood,1,1,0.5,2,1,1,1,0
+3,J-LSM (v3),deployable,attack3-1,stealthy,5,5,0.5,6,6,5,0,0
+3,J-LSM (v3),deployable,attack3-2,stealthy,2,2,0.5,4,4,2,0,0
+3,J-LSM (v3),deployable,attack3-3,stealthy,3,3,0.5,3,3,3,0,0
+3,J-LSM (v3),deployable,attack3-4,stealthy,2,2,0.5,4,4,2,0,0
+3,J-LSM (v3),deployable,attack4,flood,1,1,0.5,2,1,1,1,0
+3,J-LSM (v3),deployable,attack5,flood,2,2,0.5,3,2,2,1,0
+3,J-LSM (v3),deployable,attack6,stealthy,4,4,0.5,5,5,4,0,0
+3,J-LSM (v3),deployable,attack7,stealthy,1,1,0.5,2,2,1,0,0
+3,J-LSM (v3),deployable,attack9,flood,1,1,0.5,1,1,1,0,0
+3,J-LSM (v3),deployable,attack10,flood,1,1,0.5,2,1,1,1,0
+3,J-LSM (v3),deployable,attack11,flood,1,1,0.5,6,1,1,5,0
+3,J-LSM (v3),deployable,attack12,flood,1,1,0.5,1,1,1,0,0
+3,J-LSM (v3),deployable,attack13-1,stealthy,3,3,0.5,4,3,3,1,0
+3,J-LSM (v3),deployable,attack13-2,stealthy,1,1,0.5,3,1,1,2,0
+3,hand-written checker,deployable,benign held-out part,benign,0,0,0.5,0,0,0,0,0
+3,hand-written checker,deployable,attack1,flood,1,1,0.5,1,1,1,0,0
+3,hand-written checker,deployable,attack3-1,stealthy,5,5,0.5,5,5,5,0,0
+3,hand-written checker,deployable,attack3-2,stealthy,2,2,0.5,2,2,2,0,0
+3,hand-written checker,deployable,attack3-3,stealthy,3,3,0.5,3,3,3,0,0
+3,hand-written checker,deployable,attack3-4,stealthy,2,2,0.5,2,2,2,0,0
+3,hand-written checker,deployable,attack4,flood,1,1,0.5,2,1,1,1,0
+3,hand-written checker,deployable,attack5,flood,2,2,0.5,3,2,2,1,0
+3,hand-written checker,deployable,attack6,stealthy,4,4,0.5,4,4,4,0,0
+3,hand-written checker,deployable,attack7,stealthy,1,1,0.5,1,1,1,0,0
+3,hand-written checker,deployable,attack9,flood,1,1,0.5,1,1,1,0,0
+3,hand-written checker,deployable,attack10,flood,1,1,0.5,2,1,1,1,0
+3,hand-written checker,deployable,attack11,flood,1,1,0.5,5,1,1,4,0
+3,hand-written checker,deployable,attack12,flood,1,1,0.5,1,1,1,0,0
+3,hand-written checker,deployable,attack13-1,stealthy,3,3,0.5,5,3,3,2,0
+3,hand-written checker,deployable,attack13-2,stealthy,1,1,0.5,3,1,1,2,0
+3,Autoencoder (J1939DB-IDS style),deployable,benign held-out part,benign,0,0,7.624688148498535,0,0,0,0,0
+3,Autoencoder (J1939DB-IDS style),deployable,attack1,flood,1,1,7.624688148498535,1,1,1,0,0
+3,Autoencoder (J1939DB-IDS style),deployable,attack3-1,stealthy,5,0,7.624688148498535,1,1,1,0,0
+3,Autoencoder (J1939DB-IDS style),deployable,attack3-2,stealthy,2,0,7.624688148498535,2,2,2,0,0
+3,Autoencoder (J1939DB-IDS style),deployable,attack3-3,stealthy,3,0,7.624688148498535,0,0,0,0,0
+3,Autoencoder (J1939DB-IDS style),deployable,attack3-4,stealthy,2,0,7.624688148498535,2,2,2,0,0
+3,Autoencoder (J1939DB-IDS style),deployable,attack4,flood,1,0,7.624688148498535,1,0,0,1,0
+3,Autoencoder (J1939DB-IDS style),deployable,attack5,flood,2,0,7.624688148498535,0,0,0,0,0
+3,Autoencoder (J1939DB-IDS style),deployable,attack6,stealthy,4,0,7.624688148498535,1,1,1,0,0
+3,Autoencoder (J1939DB-IDS style),deployable,attack7,stealthy,1,0,7.624688148498535,1,1,1,0,0
+3,Autoencoder (J1939DB-IDS style),deployable,attack9,flood,1,0,7.624688148498535,0,0,0,0,0
+3,Autoencoder (J1939DB-IDS style),deployable,attack10,flood,1,1,7.624688148498535,3,3,1,0,0
+3,Autoencoder (J1939DB-IDS style),deployable,attack11,flood,1,1,7.624688148498535,2,2,1,0,0
+3,Autoencoder (J1939DB-IDS style),deployable,attack12,flood,1,1,7.624688148498535,1,1,1,0,0
+3,Autoencoder (J1939DB-IDS style),deployable,attack13-1,stealthy,3,0,7.624688148498535,1,0,0,1,0
+3,Autoencoder (J1939DB-IDS style),deployable,attack13-2,stealthy,1,0,7.624688148498535,0,0,0,0,0
+3,Autoencoder (J1939DB-IDS style),matched,benign held-out part,benign,0,0,3.917205333709717,0,0,0,0,0
+3,Autoencoder (J1939DB-IDS style),matched,attack1,flood,1,1,3.917205333709717,5,2,1,3,0
+3,Autoencoder (J1939DB-IDS style),matched,attack3-1,stealthy,5,0,3.917205333709717,91,4,4,87,0
+3,Autoencoder (J1939DB-IDS style),matched,attack3-2,stealthy,2,0,3.917205333709717,25,3,2,22,0
+3,Autoencoder (J1939DB-IDS style),matched,attack3-3,stealthy,3,0,3.917205333709717,51,3,3,48,0
+3,Autoencoder (J1939DB-IDS style),matched,attack3-4,stealthy,2,0,3.917205333709717,14,3,2,11,0
+3,Autoencoder (J1939DB-IDS style),matched,attack4,flood,1,1,3.917205333709717,3,1,1,2,0
+3,Autoencoder (J1939DB-IDS style),matched,attack5,flood,2,2,3.917205333709717,45,44,2,1,0
+3,Autoencoder (J1939DB-IDS style),matched,attack6,stealthy,4,0,3.917205333709717,3,3,2,0,0
+3,Autoencoder (J1939DB-IDS style),matched,attack7,stealthy,1,0,3.917205333709717,2,2,1,0,0
+3,Autoencoder (J1939DB-IDS style),matched,attack9,flood,1,1,3.917205333709717,14,13,1,1,0
+3,Autoencoder (J1939DB-IDS style),matched,attack10,flood,1,1,3.917205333709717,1,1,1,0,0
+3,Autoencoder (J1939DB-IDS style),matched,attack11,flood,1,1,3.917205333709717,1,1,1,0,0
+3,Autoencoder (J1939DB-IDS style),matched,attack12,flood,1,1,3.917205333709717,2,1,1,1,0
+3,Autoencoder (J1939DB-IDS style),matched,attack13-1,stealthy,3,0,3.917205333709717,57,2,2,55,0
+3,Autoencoder (J1939DB-IDS style),matched,attack13-2,stealthy,1,0,3.917205333709717,54,1,1,53,0
+3,Autoencoder + session features,deployable,benign held-out part,benign,0,0,11.021574974060059,0,0,0,0,0
+3,Autoencoder + session features,deployable,attack1,flood,1,1,11.021574974060059,7,2,1,5,0
+3,Autoencoder + session features,deployable,attack3-1,stealthy,5,5,11.021574974060059,6,6,5,0,0
+3,Autoencoder + session features,deployable,attack3-2,stealthy,2,1,11.021574974060059,3,3,2,0,0
+3,Autoencoder + session features,deployable,attack3-3,stealthy,3,1,11.021574974060059,3,3,3,0,0
+3,Autoencoder + session features,deployable,attack3-4,stealthy,2,0,11.021574974060059,4,4,2,0,0
+3,Autoencoder + session features,deployable,attack4,flood,1,1,11.021574974060059,2,1,1,1,0
+3,Autoencoder + session features,deployable,attack5,flood,2,2,11.021574974060059,3,2,2,1,0
+3,Autoencoder + session features,deployable,attack6,stealthy,4,4,11.021574974060059,5,5,4,0,0
+3,Autoencoder + session features,deployable,attack7,stealthy,1,1,11.021574974060059,2,2,1,0,0
+3,Autoencoder + session features,deployable,attack9,flood,1,1,11.021574974060059,1,1,1,0,0
+3,Autoencoder + session features,deployable,attack10,flood,1,1,11.021574974060059,2,1,1,1,0
+3,Autoencoder + session features,deployable,attack11,flood,1,1,11.021574974060059,33,33,1,0,0
+3,Autoencoder + session features,deployable,attack12,flood,1,1,11.021574974060059,1,1,1,0,0
+3,Autoencoder + session features,deployable,attack13-1,stealthy,3,0,11.021574974060059,1,0,0,1,0
+3,Autoencoder + session features,deployable,attack13-2,stealthy,1,0,11.021574974060059,2,0,0,2,0
+3,Autoencoder + session features,matched,benign held-out part,benign,0,0,3.6282975673675537,0,0,0,0,0
+3,Autoencoder + session features,matched,attack1,flood,1,1,3.6282975673675537,6,1,1,5,0
+3,Autoencoder + session features,matched,attack3-1,stealthy,5,5,3.6282975673675537,134,6,5,128,0
+3,Autoencoder + session features,matched,attack3-2,stealthy,2,2,3.6282975673675537,46,2,2,44,0
+3,Autoencoder + session features,matched,attack3-3,stealthy,3,3,3.6282975673675537,82,3,3,79,0
+3,Autoencoder + session features,matched,attack3-4,stealthy,2,2,3.6282975673675537,36,3,2,33,0
+3,Autoencoder + session features,matched,attack4,flood,1,1,3.6282975673675537,3,1,1,2,0
+3,Autoencoder + session features,matched,attack5,flood,2,2,3.6282975673675537,3,2,2,1,0
+3,Autoencoder + session features,matched,attack6,stealthy,4,4,3.6282975673675537,4,4,4,0,0
+3,Autoencoder + session features,matched,attack7,stealthy,1,1,3.6282975673675537,1,1,1,0,0
+3,Autoencoder + session features,matched,attack9,flood,1,1,3.6282975673675537,2,1,1,1,0
+3,Autoencoder + session features,matched,attack10,flood,1,1,3.6282975673675537,2,1,1,1,0
+3,Autoencoder + session features,matched,attack11,flood,1,1,3.6282975673675537,2,1,1,1,0
+3,Autoencoder + session features,matched,attack12,flood,1,1,3.6282975673675537,2,1,1,1,0
+3,Autoencoder + session features,matched,attack13-1,stealthy,3,0,3.6282975673675537,101,2,2,99,0
+3,Autoencoder + session features,matched,attack13-2,stealthy,1,0,3.6282975673675537,62,1,1,61,0
+3,LSTM next-frame (DeepLog style),deployable,benign held-out part,benign,0,0,16.612150192260742,0,0,0,0,0
+3,LSTM next-frame (DeepLog style),deployable,attack1,flood,1,0,16.612150192260742,0,0,0,0,0
+3,LSTM next-frame (DeepLog style),deployable,attack3-1,stealthy,5,0,16.612150192260742,1,0,0,1,0
+3,LSTM next-frame (DeepLog style),deployable,attack3-2,stealthy,2,0,16.612150192260742,1,0,0,1,0
+3,LSTM next-frame (DeepLog style),deployable,attack3-3,stealthy,3,0,16.612150192260742,1,0,0,1,0
+3,LSTM next-frame (DeepLog style),deployable,attack3-4,stealthy,2,0,16.612150192260742,1,0,0,1,0
+3,LSTM next-frame (DeepLog style),deployable,attack4,flood,1,0,16.612150192260742,2,0,0,2,0
+3,LSTM next-frame (DeepLog style),deployable,attack5,flood,2,0,16.612150192260742,1,0,0,1,0
+3,LSTM next-frame (DeepLog style),deployable,attack6,stealthy,4,0,16.612150192260742,2,2,2,0,0
+3,LSTM next-frame (DeepLog style),deployable,attack7,stealthy,1,0,16.612150192260742,1,1,1,0,0
+3,LSTM next-frame (DeepLog style),deployable,attack9,flood,1,0,16.612150192260742,1,0,0,1,0
+3,LSTM next-frame (DeepLog style),deployable,attack10,flood,1,0,16.612150192260742,0,0,0,0,0
+3,LSTM next-frame (DeepLog style),deployable,attack11,flood,1,0,16.612150192260742,0,0,0,0,0
+3,LSTM next-frame (DeepLog style),deployable,attack12,flood,1,0,16.612150192260742,1,0,0,1,0
+3,LSTM next-frame (DeepLog style),deployable,attack13-1,stealthy,3,0,16.612150192260742,0,0,0,0,0
+3,LSTM next-frame (DeepLog style),deployable,attack13-2,stealthy,1,0,16.612150192260742,1,0,0,1,0
+3,LSTM next-frame (DeepLog style),matched,benign held-out part,benign,0,0,16.53070640563965,0,0,0,0,0
+3,LSTM next-frame (DeepLog style),matched,attack1,flood,1,0,16.53070640563965,0,0,0,0,0
+3,LSTM next-frame (DeepLog style),matched,attack3-1,stealthy,5,0,16.53070640563965,1,0,0,1,0
+3,LSTM next-frame (DeepLog style),matched,attack3-2,stealthy,2,0,16.53070640563965,1,0,0,1,0
+3,LSTM next-frame (DeepLog style),matched,attack3-3,stealthy,3,0,16.53070640563965,1,0,0,1,0
+3,LSTM next-frame (DeepLog style),matched,attack3-4,stealthy,2,0,16.53070640563965,1,0,0,1,0
+3,LSTM next-frame (DeepLog style),matched,attack4,flood,1,0,16.53070640563965,2,0,0,2,0
+3,LSTM next-frame (DeepLog style),matched,attack5,flood,2,0,16.53070640563965,1,0,0,1,0
+3,LSTM next-frame (DeepLog style),matched,attack6,stealthy,4,0,16.53070640563965,2,2,2,0,0
+3,LSTM next-frame (DeepLog style),matched,attack7,stealthy,1,0,16.53070640563965,1,1,1,0,0
+3,LSTM next-frame (DeepLog style),matched,attack9,flood,1,0,16.53070640563965,1,0,0,1,0
+3,LSTM next-frame (DeepLog style),matched,attack10,flood,1,0,16.53070640563965,0,0,0,0,0
+3,LSTM next-frame (DeepLog style),matched,attack11,flood,1,0,16.53070640563965,0,0,0,0,0
+3,LSTM next-frame (DeepLog style),matched,attack12,flood,1,0,16.53070640563965,1,0,0,1,0
+3,LSTM next-frame (DeepLog style),matched,attack13-1,stealthy,3,0,16.53070640563965,0,0,0,0,0
+3,LSTM next-frame (DeepLog style),matched,attack13-2,stealthy,1,0,16.53070640563965,1,0,0,1,0
+3,LSTM + session features,deployable,benign held-out part,benign,0,0,25.084308624267578,0,0,0,0,0
+3,LSTM + session features,deployable,attack1,flood,1,1,25.084308624267578,1,1,1,0,0
+3,LSTM + session features,deployable,attack3-1,stealthy,5,5,25.084308624267578,12,5,5,7,0
+3,LSTM + session features,deployable,attack3-2,stealthy,2,1,25.084308624267578,4,2,2,2,0
+3,LSTM + session features,deployable,attack3-3,stealthy,3,0,25.084308624267578,7,3,3,4,0
+3,LSTM + session features,deployable,attack3-4,stealthy,2,0,25.084308624267578,4,2,2,2,0
+3,LSTM + session features,deployable,attack4,flood,1,1,25.084308624267578,5,1,1,4,0
+3,LSTM + session features,deployable,attack5,flood,2,2,25.084308624267578,3,2,2,1,0
+3,LSTM + session features,deployable,attack6,stealthy,4,4,25.084308624267578,4,4,4,0,0
+3,LSTM + session features,deployable,attack7,stealthy,1,1,25.084308624267578,1,1,1,0,0
+3,LSTM + session features,deployable,attack9,flood,1,1,25.084308624267578,2,1,1,1,0
+3,LSTM + session features,deployable,attack10,flood,1,1,25.084308624267578,3,1,1,2,0
+3,LSTM + session features,deployable,attack11,flood,1,0,25.084308624267578,1,0,0,1,0
+3,LSTM + session features,deployable,attack12,flood,1,1,25.084308624267578,2,1,1,1,0
+3,LSTM + session features,deployable,attack13-1,stealthy,3,0,25.084308624267578,7,1,1,6,0
+3,LSTM + session features,deployable,attack13-2,stealthy,1,0,25.084308624267578,2,0,0,2,0
+3,LSTM + session features,matched,benign held-out part,benign,0,0,24.946468353271484,0,0,0,0,0
+3,LSTM + session features,matched,attack1,flood,1,1,24.946468353271484,1,1,1,0,0
+3,LSTM + session features,matched,attack3-1,stealthy,5,5,24.946468353271484,12,5,5,7,0
+3,LSTM + session features,matched,attack3-2,stealthy,2,1,24.946468353271484,4,2,2,2,0
+3,LSTM + session features,matched,attack3-3,stealthy,3,0,24.946468353271484,7,3,3,4,0
+3,LSTM + session features,matched,attack3-4,stealthy,2,0,24.946468353271484,4,2,2,2,0
+3,LSTM + session features,matched,attack4,flood,1,1,24.946468353271484,6,1,1,5,0
+3,LSTM + session features,matched,attack5,flood,2,2,24.946468353271484,3,2,2,1,0
+3,LSTM + session features,matched,attack6,stealthy,4,4,24.946468353271484,4,4,4,0,0
+3,LSTM + session features,matched,attack7,stealthy,1,1,24.946468353271484,1,1,1,0,0
+3,LSTM + session features,matched,attack9,flood,1,1,24.946468353271484,2,1,1,1,0
+3,LSTM + session features,matched,attack10,flood,1,1,24.946468353271484,3,1,1,2,0
+3,LSTM + session features,matched,attack11,flood,1,0,24.946468353271484,1,0,0,1,0
+3,LSTM + session features,matched,attack12,flood,1,1,24.946468353271484,2,1,1,1,0
+3,LSTM + session features,matched,attack13-1,stealthy,3,0,24.946468353271484,7,1,1,6,0
+3,LSTM + session features,matched,attack13-2,stealthy,1,0,24.946468353271484,2,0,0,2,0
+3,k-sequence of identifiers,deployable,benign held-out part,benign,0,0,0.5,0,0,0,0,0
+3,k-sequence of identifiers,deployable,attack1,flood,1,0,0.5,0,0,0,0,0
+3,k-sequence of identifiers,deployable,attack3-1,stealthy,5,5,0.5,6,6,5,0,0
+3,k-sequence of identifiers,deployable,attack3-2,stealthy,2,1,0.5,4,3,2,1,0
+3,k-sequence of identifiers,deployable,attack3-3,stealthy,3,3,0.5,3,3,3,0,0
+3,k-sequence of identifiers,deployable,attack3-4,stealthy,2,2,0.5,5,4,2,1,0
+3,k-sequence of identifiers,deployable,attack4,flood,1,1,0.5,2,1,1,1,0
+3,k-sequence of identifiers,deployable,attack5,flood,2,2,0.5,33,32,2,1,0
+3,k-sequence of identifiers,deployable,attack6,stealthy,4,2,0.5,6,5,4,1,0
+3,k-sequence of identifiers,deployable,attack7,stealthy,1,1,0.5,3,2,1,1,0
+3,k-sequence of identifiers,deployable,attack9,flood,1,1,0.5,1,1,1,0,0
+3,k-sequence of identifiers,deployable,attack10,flood,1,1,0.5,3,1,1,2,0
+3,k-sequence of identifiers,deployable,attack11,flood,1,1,0.5,1,1,1,0,0
+3,k-sequence of identifiers,deployable,attack12,flood,1,1,0.5,1,1,1,0,0
+3,k-sequence of identifiers,deployable,attack13-1,stealthy,3,0,0.5,1,0,0,1,0
+3,k-sequence of identifiers,deployable,attack13-2,stealthy,1,0,0.5,2,0,0,2,0
+3,Interval bounds per identifier,deployable,benign held-out part,benign,0,0,0.5,0,0,0,0,0
+3,Interval bounds per identifier,deployable,attack1,flood,1,0,0.5,0,0,0,0,0
+3,Interval bounds per identifier,deployable,attack3-1,stealthy,5,0,0.5,0,0,0,0,0
+3,Interval bounds per identifier,deployable,attack3-2,stealthy,2,0,0.5,0,0,0,0,0
+3,Interval bounds per identifier,deployable,attack3-3,stealthy,3,0,0.5,0,0,0,0,0
+3,Interval bounds per identifier,deployable,attack3-4,stealthy,2,0,0.5,0,0,0,0,0
+3,Interval bounds per identifier,deployable,attack4,flood,1,0,0.5,1,1,1,0,0
+3,Interval bounds per identifier,deployable,attack5,flood,2,0,0.5,1,1,1,0,0
+3,Interval bounds per identifier,deployable,attack6,stealthy,4,0,0.5,0,0,0,0,0
+3,Interval bounds per identifier,deployable,attack7,stealthy,1,0,0.5,0,0,0,0,0
+3,Interval bounds per identifier,deployable,attack9,flood,1,0,0.5,1,1,1,0,0
+3,Interval bounds per identifier,deployable,attack10,flood,1,0,0.5,2,1,1,1,0
+3,Interval bounds per identifier,deployable,attack11,flood,1,0,0.5,1,0,0,1,0
+3,Interval bounds per identifier,deployable,attack12,flood,1,0,0.5,1,0,0,1,0
+3,Interval bounds per identifier,deployable,attack13-1,stealthy,3,0,0.5,0,0,0,0,0
+3,Interval bounds per identifier,deployable,attack13-2,stealthy,1,0,0.5,0,0,0,0,0
+3,Isolation Forest,deployable,benign held-out part,benign,0,0,0.753504203547554,0,0,0,0,0
+3,Isolation Forest,deployable,attack1,flood,1,0,0.753504203547554,0,0,0,0,0
+3,Isolation Forest,deployable,attack3-1,stealthy,5,0,0.753504203547554,1,1,1,0,0
+3,Isolation Forest,deployable,attack3-2,stealthy,2,0,0.753504203547554,0,0,0,0,0
+3,Isolation Forest,deployable,attack3-3,stealthy,3,0,0.753504203547554,0,0,0,0,0
+3,Isolation Forest,deployable,attack3-4,stealthy,2,0,0.753504203547554,0,0,0,0,0
+3,Isolation Forest,deployable,attack4,flood,1,1,0.753504203547554,4,4,1,0,0
+3,Isolation Forest,deployable,attack5,flood,2,0,0.753504203547554,0,0,0,0,0
+3,Isolation Forest,deployable,attack6,stealthy,4,0,0.753504203547554,0,0,0,0,0
+3,Isolation Forest,deployable,attack7,stealthy,1,0,0.753504203547554,0,0,0,0,0
+3,Isolation Forest,deployable,attack9,flood,1,1,0.753504203547554,1,1,1,0,0
+3,Isolation Forest,deployable,attack10,flood,1,0,0.753504203547554,0,0,0,0,0
+3,Isolation Forest,deployable,attack11,flood,1,0,0.753504203547554,0,0,0,0,0
+3,Isolation Forest,deployable,attack12,flood,1,1,0.753504203547554,36,36,1,0,0
+3,Isolation Forest,deployable,attack13-1,stealthy,3,0,0.753504203547554,1,1,1,0,0
+3,Isolation Forest,deployable,attack13-2,stealthy,1,0,0.753504203547554,0,0,0,0,0
+3,Isolation Forest,matched,benign held-out part,benign,0,0,0.7324727773666382,0,0,0,0,0
+3,Isolation Forest,matched,attack1,flood,1,0,0.7324727773666382,0,0,0,0,0
+3,Isolation Forest,matched,attack3-1,stealthy,5,1,0.7324727773666382,4,4,4,0,0
+3,Isolation Forest,matched,attack3-2,stealthy,2,0,0.7324727773666382,1,1,1,0,0
+3,Isolation Forest,matched,attack3-3,stealthy,3,1,0.7324727773666382,3,3,3,0,0
+3,Isolation Forest,matched,attack3-4,stealthy,2,0,0.7324727773666382,2,2,2,0,0
+3,Isolation Forest,matched,attack4,flood,1,1,0.7324727773666382,68,65,1,3,0
+3,Isolation Forest,matched,attack5,flood,2,2,0.7324727773666382,12,11,2,1,0
+3,Isolation Forest,matched,attack6,stealthy,4,3,0.7324727773666382,3,3,3,0,0
+3,Isolation Forest,matched,attack7,stealthy,1,1,0.7324727773666382,1,1,1,0,0
+3,Isolation Forest,matched,attack9,flood,1,1,0.7324727773666382,1,1,1,0,0
+3,Isolation Forest,matched,attack10,flood,1,0,0.7324727773666382,0,0,0,0,0
+3,Isolation Forest,matched,attack11,flood,1,0,0.7324727773666382,0,0,0,0,0
+3,Isolation Forest,matched,attack12,flood,1,1,0.7324727773666382,1,1,1,0,0
+3,Isolation Forest,matched,attack13-1,stealthy,3,0,0.7324727773666382,1,1,1,0,0
+3,Isolation Forest,matched,attack13-2,stealthy,1,0,0.7324727773666382,0,0,0,0,0
+4,J-LSM (v3),deployable,benign held-out part,benign,0,0,0.5,0,0,0,0,0
+4,J-LSM (v3),deployable,attack1,flood,1,1,0.5,2,1,1,1,0
+4,J-LSM (v3),deployable,attack3-1,stealthy,5,5,0.5,6,6,5,0,0
+4,J-LSM (v3),deployable,attack3-2,stealthy,2,2,0.5,4,4,2,0,0
+4,J-LSM (v3),deployable,attack3-3,stealthy,3,3,0.5,3,3,3,0,0
+4,J-LSM (v3),deployable,attack3-4,stealthy,2,2,0.5,4,4,2,0,0
+4,J-LSM (v3),deployable,attack4,flood,1,1,0.5,2,1,1,1,0
+4,J-LSM (v3),deployable,attack5,flood,2,2,0.5,3,2,2,1,0
+4,J-LSM (v3),deployable,attack6,stealthy,4,4,0.5,5,5,4,0,0
+4,J-LSM (v3),deployable,attack7,stealthy,1,1,0.5,2,2,1,0,0
+4,J-LSM (v3),deployable,attack9,flood,1,1,0.5,1,1,1,0,0
+4,J-LSM (v3),deployable,attack10,flood,1,1,0.5,2,1,1,1,0
+4,J-LSM (v3),deployable,attack11,flood,1,1,0.5,6,1,1,5,0
+4,J-LSM (v3),deployable,attack12,flood,1,1,0.5,1,1,1,0,0
+4,J-LSM (v3),deployable,attack13-1,stealthy,3,3,0.5,4,3,3,1,0
+4,J-LSM (v3),deployable,attack13-2,stealthy,1,1,0.5,3,1,1,2,0
+4,hand-written checker,deployable,benign held-out part,benign,0,0,0.5,0,0,0,0,0
+4,hand-written checker,deployable,attack1,flood,1,1,0.5,1,1,1,0,0
+4,hand-written checker,deployable,attack3-1,stealthy,5,5,0.5,5,5,5,0,0
+4,hand-written checker,deployable,attack3-2,stealthy,2,2,0.5,2,2,2,0,0
+4,hand-written checker,deployable,attack3-3,stealthy,3,3,0.5,3,3,3,0,0
+4,hand-written checker,deployable,attack3-4,stealthy,2,2,0.5,2,2,2,0,0
+4,hand-written checker,deployable,attack4,flood,1,1,0.5,2,1,1,1,0
+4,hand-written checker,deployable,attack5,flood,2,2,0.5,3,2,2,1,0
+4,hand-written checker,deployable,attack6,stealthy,4,4,0.5,4,4,4,0,0
+4,hand-written checker,deployable,attack7,stealthy,1,1,0.5,1,1,1,0,0
+4,hand-written checker,deployable,attack9,flood,1,1,0.5,1,1,1,0,0
+4,hand-written checker,deployable,attack10,flood,1,1,0.5,2,1,1,1,0
+4,hand-written checker,deployable,attack11,flood,1,1,0.5,5,1,1,4,0
+4,hand-written checker,deployable,attack12,flood,1,1,0.5,1,1,1,0,0
+4,hand-written checker,deployable,attack13-1,stealthy,3,3,0.5,5,3,3,2,0
+4,hand-written checker,deployable,attack13-2,stealthy,1,1,0.5,3,1,1,2,0
+4,Autoencoder (J1939DB-IDS style),deployable,benign held-out part,benign,0,0,0.48873135447502136,6,0,0,6,0
+4,Autoencoder (J1939DB-IDS style),deployable,attack1,flood,1,1,0.48873135447502136,7,2,1,5,0
+4,Autoencoder (J1939DB-IDS style),deployable,attack3-1,stealthy,5,5,0.48873135447502136,140,6,5,134,0
+4,Autoencoder (J1939DB-IDS style),deployable,attack3-2,stealthy,2,2,0.48873135447502136,48,3,2,45,0
+4,Autoencoder (J1939DB-IDS style),deployable,attack3-3,stealthy,3,3,0.48873135447502136,82,3,3,79,0
+4,Autoencoder (J1939DB-IDS style),deployable,attack3-4,stealthy,2,2,0.48873135447502136,37,4,2,33,0
+4,Autoencoder (J1939DB-IDS style),deployable,attack4,flood,1,1,0.48873135447502136,3,1,1,2,0
+4,Autoencoder (J1939DB-IDS style),deployable,attack5,flood,2,2,0.48873135447502136,3,2,2,1,0
+4,Autoencoder (J1939DB-IDS style),deployable,attack6,stealthy,4,4,0.48873135447502136,4,4,4,0,0
+4,Autoencoder (J1939DB-IDS style),deployable,attack7,stealthy,1,1,0.48873135447502136,1,1,1,0,0
+4,Autoencoder (J1939DB-IDS style),deployable,attack9,flood,1,1,0.48873135447502136,4,2,1,2,0
+4,Autoencoder (J1939DB-IDS style),deployable,attack10,flood,1,1,0.48873135447502136,5,1,1,4,0
+4,Autoencoder (J1939DB-IDS style),deployable,attack11,flood,1,1,0.48873135447502136,5,1,1,4,0
+4,Autoencoder (J1939DB-IDS style),deployable,attack12,flood,1,1,0.48873135447502136,5,1,1,4,0
+4,Autoencoder (J1939DB-IDS style),deployable,attack13-1,stealthy,3,0,0.48873135447502136,103,3,3,100,0
+4,Autoencoder (J1939DB-IDS style),deployable,attack13-2,stealthy,1,0,0.48873135447502136,64,1,1,63,0
+4,Autoencoder (J1939DB-IDS style),matched,benign held-out part,benign,0,0,3.382709503173828,0,0,0,0,0
+4,Autoencoder (J1939DB-IDS style),matched,attack1,flood,1,1,3.382709503173828,7,2,1,5,0
+4,Autoencoder (J1939DB-IDS style),matched,attack3-1,stealthy,5,1,3.382709503173828,142,6,5,136,0
+4,Autoencoder (J1939DB-IDS style),matched,attack3-2,stealthy,2,0,3.382709503173828,48,3,2,45,0
+4,Autoencoder (J1939DB-IDS style),matched,attack3-3,stealthy,3,0,3.382709503173828,82,3,3,79,0
+4,Autoencoder (J1939DB-IDS style),matched,attack3-4,stealthy,2,0,3.382709503173828,37,4,2,33,0
+4,Autoencoder (J1939DB-IDS style),matched,attack4,flood,1,1,3.382709503173828,3,1,1,2,0
+4,Autoencoder (J1939DB-IDS style),matched,attack5,flood,2,2,3.382709503173828,50,49,2,1,0
+4,Autoencoder (J1939DB-IDS style),matched,attack6,stealthy,4,2,3.382709503173828,5,5,4,0,0
+4,Autoencoder (J1939DB-IDS style),matched,attack7,stealthy,1,0,3.382709503173828,2,1,1,1,0
+4,Autoencoder (J1939DB-IDS style),matched,attack9,flood,1,1,3.382709503173828,3,2,1,1,0
+4,Autoencoder (J1939DB-IDS style),matched,attack10,flood,1,1,3.382709503173828,1,1,1,0,0
+4,Autoencoder (J1939DB-IDS style),matched,attack11,flood,1,1,3.382709503173828,1,1,1,0,0
+4,Autoencoder (J1939DB-IDS style),matched,attack12,flood,1,1,3.382709503173828,3,1,1,2,0
+4,Autoencoder (J1939DB-IDS style),matched,attack13-1,stealthy,3,0,3.382709503173828,102,3,3,99,0
+4,Autoencoder (J1939DB-IDS style),matched,attack13-2,stealthy,1,0,3.382709503173828,64,1,1,63,0
+4,Autoencoder + session features,deployable,benign held-out part,benign,0,0,2.1078014373779297,6,0,0,6,0
+4,Autoencoder + session features,deployable,attack1,flood,1,1,2.1078014373779297,7,2,1,5,0
+4,Autoencoder + session features,deployable,attack3-1,stealthy,5,5,2.1078014373779297,142,6,5,136,0
+4,Autoencoder + session features,deployable,attack3-2,stealthy,2,2,2.1078014373779297,47,2,2,45,0
+4,Autoencoder + session features,deployable,attack3-3,stealthy,3,3,2.1078014373779297,82,3,3,79,0
+4,Autoencoder + session features,deployable,attack3-4,stealthy,2,2,2.1078014373779297,36,3,2,33,0
+4,Autoencoder + session features,deployable,attack4,flood,1,1,2.1078014373779297,3,1,1,2,0
+4,Autoencoder + session features,deployable,attack5,flood,2,2,2.1078014373779297,3,2,2,1,0
+4,Autoencoder + session features,deployable,attack6,stealthy,4,4,2.1078014373779297,4,4,4,0,0
+4,Autoencoder + session features,deployable,attack7,stealthy,1,1,2.1078014373779297,1,1,1,0,0
+4,Autoencoder + session features,deployable,attack9,flood,1,1,2.1078014373779297,2,1,1,1,0
+4,Autoencoder + session features,deployable,attack10,flood,1,1,2.1078014373779297,4,1,1,3,0
+4,Autoencoder + session features,deployable,attack11,flood,1,1,2.1078014373779297,3,1,1,2,0
+4,Autoencoder + session features,deployable,attack12,flood,1,1,2.1078014373779297,4,1,1,3,0
+4,Autoencoder + session features,deployable,attack13-1,stealthy,3,0,2.1078014373779297,102,3,3,99,0
+4,Autoencoder + session features,deployable,attack13-2,stealthy,1,0,2.1078014373779297,63,1,1,62,0
+4,Autoencoder + session features,matched,benign held-out part,benign,0,0,5.335550785064697,0,0,0,0,0
+4,Autoencoder + session features,matched,attack1,flood,1,1,5.335550785064697,7,2,1,5,0
+4,Autoencoder + session features,matched,attack3-1,stealthy,5,5,5.335550785064697,123,6,5,117,0
+4,Autoencoder + session features,matched,attack3-2,stealthy,2,2,5.335550785064697,47,4,2,43,0
+4,Autoencoder + session features,matched,attack3-3,stealthy,3,3,5.335550785064697,72,3,3,69,0
+4,Autoencoder + session features,matched,attack3-4,stealthy,2,2,5.335550785064697,34,4,2,30,0
+4,Autoencoder + session features,matched,attack4,flood,1,1,5.335550785064697,3,1,1,2,0
+4,Autoencoder + session features,matched,attack5,flood,2,2,5.335550785064697,3,2,2,1,0
+4,Autoencoder + session features,matched,attack6,stealthy,4,4,5.335550785064697,4,4,4,0,0
+4,Autoencoder + session features,matched,attack7,stealthy,1,1,5.335550785064697,1,1,1,0,0
+4,Autoencoder + session features,matched,attack9,flood,1,1,5.335550785064697,2,1,1,1,0
+4,Autoencoder + session features,matched,attack10,flood,1,1,5.335550785064697,3,1,1,2,0
+4,Autoencoder + session features,matched,attack11,flood,1,1,5.335550785064697,2,1,1,1,0
+4,Autoencoder + session features,matched,attack12,flood,1,1,5.335550785064697,2,1,1,1,0
+4,Autoencoder + session features,matched,attack13-1,stealthy,3,0,5.335550785064697,97,2,2,95,0
+4,Autoencoder + session features,matched,attack13-2,stealthy,1,0,5.335550785064697,50,1,1,49,0
+4,LSTM next-frame (DeepLog style),deployable,benign held-out part,benign,0,0,15.29171371459961,2,0,0,2,0
+4,LSTM next-frame (DeepLog style),deployable,attack1,flood,1,0,15.29171371459961,0,0,0,0,0
+4,LSTM next-frame (DeepLog style),deployable,attack3-1,stealthy,5,0,15.29171371459961,1,0,0,1,0
+4,LSTM next-frame (DeepLog style),deployable,attack3-2,stealthy,2,0,15.29171371459961,1,0,0,1,0
+4,LSTM next-frame (DeepLog style),deployable,attack3-3,stealthy,3,0,15.29171371459961,1,0,0,1,0
+4,LSTM next-frame (DeepLog style),deployable,attack3-4,stealthy,2,0,15.29171371459961,1,0,0,1,0
+4,LSTM next-frame (DeepLog style),deployable,attack4,flood,1,0,15.29171371459961,3,0,0,3,0
+4,LSTM next-frame (DeepLog style),deployable,attack5,flood,2,0,15.29171371459961,1,0,0,1,0
+4,LSTM next-frame (DeepLog style),deployable,attack6,stealthy,4,0,15.29171371459961,2,2,2,0,0
+4,LSTM next-frame (DeepLog style),deployable,attack7,stealthy,1,0,15.29171371459961,1,1,1,0,0
+4,LSTM next-frame (DeepLog style),deployable,attack9,flood,1,1,15.29171371459961,2,1,1,1,0
+4,LSTM next-frame (DeepLog style),deployable,attack10,flood,1,0,15.29171371459961,1,0,0,1,0
+4,LSTM next-frame (DeepLog style),deployable,attack11,flood,1,0,15.29171371459961,1,0,0,1,0
+4,LSTM next-frame (DeepLog style),deployable,attack12,flood,1,0,15.29171371459961,1,0,0,1,0
+4,LSTM next-frame (DeepLog style),deployable,attack13-1,stealthy,3,0,15.29171371459961,0,0,0,0,0
+4,LSTM next-frame (DeepLog style),deployable,attack13-2,stealthy,1,0,15.29171371459961,1,0,0,1,0
+4,LSTM next-frame (DeepLog style),matched,benign held-out part,benign,0,0,15.327486038208008,0,0,0,0,0
+4,LSTM next-frame (DeepLog style),matched,attack1,flood,1,0,15.327486038208008,0,0,0,0,0
+4,LSTM next-frame (DeepLog style),matched,attack3-1,stealthy,5,0,15.327486038208008,1,0,0,1,0
+4,LSTM next-frame (DeepLog style),matched,attack3-2,stealthy,2,0,15.327486038208008,1,0,0,1,0
+4,LSTM next-frame (DeepLog style),matched,attack3-3,stealthy,3,0,15.327486038208008,1,0,0,1,0
+4,LSTM next-frame (DeepLog style),matched,attack3-4,stealthy,2,0,15.327486038208008,1,0,0,1,0
+4,LSTM next-frame (DeepLog style),matched,attack4,flood,1,0,15.327486038208008,3,0,0,3,0
+4,LSTM next-frame (DeepLog style),matched,attack5,flood,2,0,15.327486038208008,1,0,0,1,0
+4,LSTM next-frame (DeepLog style),matched,attack6,stealthy,4,0,15.327486038208008,2,2,2,0,0
+4,LSTM next-frame (DeepLog style),matched,attack7,stealthy,1,0,15.327486038208008,1,1,1,0,0
+4,LSTM next-frame (DeepLog style),matched,attack9,flood,1,1,15.327486038208008,2,1,1,1,0
+4,LSTM next-frame (DeepLog style),matched,attack10,flood,1,0,15.327486038208008,1,0,0,1,0
+4,LSTM next-frame (DeepLog style),matched,attack11,flood,1,0,15.327486038208008,1,0,0,1,0
+4,LSTM next-frame (DeepLog style),matched,attack12,flood,1,0,15.327486038208008,1,0,0,1,0
+4,LSTM next-frame (DeepLog style),matched,attack13-1,stealthy,3,0,15.327486038208008,0,0,0,0,0
+4,LSTM next-frame (DeepLog style),matched,attack13-2,stealthy,1,0,15.327486038208008,1,0,0,1,0
+4,LSTM + session features,deployable,benign held-out part,benign,0,0,24.248939514160156,1,0,0,1,0
+4,LSTM + session features,deployable,attack1,flood,1,1,24.248939514160156,1,1,1,0,0
+4,LSTM + session features,deployable,attack3-1,stealthy,5,5,24.248939514160156,12,5,5,7,0
+4,LSTM + session features,deployable,attack3-2,stealthy,2,2,24.248939514160156,4,2,2,2,0
+4,LSTM + session features,deployable,attack3-3,stealthy,3,3,24.248939514160156,7,3,3,4,0
+4,LSTM + session features,deployable,attack3-4,stealthy,2,2,24.248939514160156,4,2,2,2,0
+4,LSTM + session features,deployable,attack4,flood,1,1,24.248939514160156,6,1,1,5,0
+4,LSTM + session features,deployable,attack5,flood,2,2,24.248939514160156,3,2,2,1,0
+4,LSTM + session features,deployable,attack6,stealthy,4,4,24.248939514160156,4,4,4,0,0
+4,LSTM + session features,deployable,attack7,stealthy,1,1,24.248939514160156,1,1,1,0,0
+4,LSTM + session features,deployable,attack9,flood,1,1,24.248939514160156,2,1,1,1,0
+4,LSTM + session features,deployable,attack10,flood,1,1,24.248939514160156,3,1,1,2,0
+4,LSTM + session features,deployable,attack11,flood,1,0,24.248939514160156,1,0,0,1,0
+4,LSTM + session features,deployable,attack12,flood,1,1,24.248939514160156,2,1,1,1,0
+4,LSTM + session features,deployable,attack13-1,stealthy,3,0,24.248939514160156,8,1,1,7,0
+4,LSTM + session features,deployable,attack13-2,stealthy,1,0,24.248939514160156,3,0,0,3,0
+4,LSTM + session features,matched,benign held-out part,benign,0,0,24.24897575378418,0,0,0,0,0
+4,LSTM + session features,matched,attack1,flood,1,1,24.24897575378418,1,1,1,0,0
+4,LSTM + session features,matched,attack3-1,stealthy,5,5,24.24897575378418,12,5,5,7,0
+4,LSTM + session features,matched,attack3-2,stealthy,2,2,24.24897575378418,4,2,2,2,0
+4,LSTM + session features,matched,attack3-3,stealthy,3,3,24.24897575378418,7,3,3,4,0
+4,LSTM + session features,matched,attack3-4,stealthy,2,2,24.24897575378418,4,2,2,2,0
+4,LSTM + session features,matched,attack4,flood,1,1,24.24897575378418,6,1,1,5,0
+4,LSTM + session features,matched,attack5,flood,2,2,24.24897575378418,3,2,2,1,0
+4,LSTM + session features,matched,attack6,stealthy,4,4,24.24897575378418,4,4,4,0,0
+4,LSTM + session features,matched,attack7,stealthy,1,1,24.24897575378418,1,1,1,0,0
+4,LSTM + session features,matched,attack9,flood,1,1,24.24897575378418,2,1,1,1,0
+4,LSTM + session features,matched,attack10,flood,1,1,24.24897575378418,3,1,1,2,0
+4,LSTM + session features,matched,attack11,flood,1,0,24.24897575378418,1,0,0,1,0
+4,LSTM + session features,matched,attack12,flood,1,1,24.24897575378418,2,1,1,1,0
+4,LSTM + session features,matched,attack13-1,stealthy,3,0,24.24897575378418,8,1,1,7,0
+4,LSTM + session features,matched,attack13-2,stealthy,1,0,24.24897575378418,3,0,0,3,0
+4,k-sequence of identifiers,deployable,benign held-out part,benign,0,0,0.5,0,0,0,0,0
+4,k-sequence of identifiers,deployable,attack1,flood,1,0,0.5,0,0,0,0,0
+4,k-sequence of identifiers,deployable,attack3-1,stealthy,5,5,0.5,6,6,5,0,0
+4,k-sequence of identifiers,deployable,attack3-2,stealthy,2,1,0.5,4,3,2,1,0
+4,k-sequence of identifiers,deployable,attack3-3,stealthy,3,3,0.5,3,3,3,0,0
+4,k-sequence of identifiers,deployable,attack3-4,stealthy,2,2,0.5,5,4,2,1,0
+4,k-sequence of identifiers,deployable,attack4,flood,1,1,0.5,2,1,1,1,0
+4,k-sequence of identifiers,deployable,attack5,flood,2,2,0.5,33,32,2,1,0
+4,k-sequence of identifiers,deployable,attack6,stealthy,4,2,0.5,6,5,4,1,0
+4,k-sequence of identifiers,deployable,attack7,stealthy,1,1,0.5,3,2,1,1,0
+4,k-sequence of identifiers,deployable,attack9,flood,1,1,0.5,1,1,1,0,0
+4,k-sequence of identifiers,deployable,attack10,flood,1,1,0.5,3,1,1,2,0
+4,k-sequence of identifiers,deployable,attack11,flood,1,1,0.5,1,1,1,0,0
+4,k-sequence of identifiers,deployable,attack12,flood,1,1,0.5,1,1,1,0,0
+4,k-sequence of identifiers,deployable,attack13-1,stealthy,3,0,0.5,1,0,0,1,0
+4,k-sequence of identifiers,deployable,attack13-2,stealthy,1,0,0.5,2,0,0,2,0
+4,Interval bounds per identifier,deployable,benign held-out part,benign,0,0,0.5,0,0,0,0,0
+4,Interval bounds per identifier,deployable,attack1,flood,1,0,0.5,0,0,0,0,0
+4,Interval bounds per identifier,deployable,attack3-1,stealthy,5,0,0.5,0,0,0,0,0
+4,Interval bounds per identifier,deployable,attack3-2,stealthy,2,0,0.5,0,0,0,0,0
+4,Interval bounds per identifier,deployable,attack3-3,stealthy,3,0,0.5,0,0,0,0,0
+4,Interval bounds per identifier,deployable,attack3-4,stealthy,2,0,0.5,0,0,0,0,0
+4,Interval bounds per identifier,deployable,attack4,flood,1,0,0.5,1,1,1,0,0
+4,Interval bounds per identifier,deployable,attack5,flood,2,0,0.5,1,1,1,0,0
+4,Interval bounds per identifier,deployable,attack6,stealthy,4,0,0.5,0,0,0,0,0
+4,Interval bounds per identifier,deployable,attack7,stealthy,1,0,0.5,0,0,0,0,0
+4,Interval bounds per identifier,deployable,attack9,flood,1,0,0.5,1,1,1,0,0
+4,Interval bounds per identifier,deployable,attack10,flood,1,0,0.5,2,1,1,1,0
+4,Interval bounds per identifier,deployable,attack11,flood,1,0,0.5,1,0,0,1,0
+4,Interval bounds per identifier,deployable,attack12,flood,1,0,0.5,1,0,0,1,0
+4,Interval bounds per identifier,deployable,attack13-1,stealthy,3,0,0.5,0,0,0,0,0
+4,Interval bounds per identifier,deployable,attack13-2,stealthy,1,0,0.5,0,0,0,0,0
+4,Isolation Forest,deployable,benign held-out part,benign,0,0,0.7465869071154492,0,0,0,0,0
+4,Isolation Forest,deployable,attack1,flood,1,0,0.7465869071154492,0,0,0,0,0
+4,Isolation Forest,deployable,attack3-1,stealthy,5,1,0.7465869071154492,1,1,1,0,0
+4,Isolation Forest,deployable,attack3-2,stealthy,2,0,0.7465869071154492,0,0,0,0,0
+4,Isolation Forest,deployable,attack3-3,stealthy,3,0,0.7465869071154492,1,1,1,0,0
+4,Isolation Forest,deployable,attack3-4,stealthy,2,0,0.7465869071154492,0,0,0,0,0
+4,Isolation Forest,deployable,attack4,flood,1,1,0.7465869071154492,7,4,1,3,0
+4,Isolation Forest,deployable,attack5,flood,2,1,0.7465869071154492,2,1,1,1,0
+4,Isolation Forest,deployable,attack6,stealthy,4,0,0.7465869071154492,1,1,1,0,0
+4,Isolation Forest,deployable,attack7,stealthy,1,0,0.7465869071154492,0,0,0,0,0
+4,Isolation Forest,deployable,attack9,flood,1,1,0.7465869071154492,1,1,1,0,0
+4,Isolation Forest,deployable,attack10,flood,1,0,0.7465869071154492,0,0,0,0,0
+4,Isolation Forest,deployable,attack11,flood,1,0,0.7465869071154492,0,0,0,0,0
+4,Isolation Forest,deployable,attack12,flood,1,1,0.7465869071154492,1,1,1,0,0
+4,Isolation Forest,deployable,attack13-1,stealthy,3,0,0.7465869071154492,1,1,1,0,0
+4,Isolation Forest,deployable,attack13-2,stealthy,1,0,0.7465869071154492,0,0,0,0,0
+4,Isolation Forest,matched,benign held-out part,benign,0,0,0.7253627777099609,0,0,0,0,0
+4,Isolation Forest,matched,attack1,flood,1,0,0.7253627777099609,0,0,0,0,0
+4,Isolation Forest,matched,attack3-1,stealthy,5,5,0.7253627777099609,5,5,5,0,0
+4,Isolation Forest,matched,attack3-2,stealthy,2,1,0.7253627777099609,1,1,1,0,0
+4,Isolation Forest,matched,attack3-3,stealthy,3,3,0.7253627777099609,3,3,3,0,0
+4,Isolation Forest,matched,attack3-4,stealthy,2,2,0.7253627777099609,2,2,2,0,0
+4,Isolation Forest,matched,attack4,flood,1,1,0.7253627777099609,4,1,1,3,0
+4,Isolation Forest,matched,attack5,flood,2,2,0.7253627777099609,12,11,2,1,0
+4,Isolation Forest,matched,attack6,stealthy,4,3,0.7253627777099609,3,3,3,0,0
+4,Isolation Forest,matched,attack7,stealthy,1,1,0.7253627777099609,1,1,1,0,0
+4,Isolation Forest,matched,attack9,flood,1,1,0.7253627777099609,25,25,1,0,0
+4,Isolation Forest,matched,attack10,flood,1,0,0.7253627777099609,0,0,0,0,0
+4,Isolation Forest,matched,attack11,flood,1,0,0.7253627777099609,0,0,0,0,0
+4,Isolation Forest,matched,attack12,flood,1,1,0.7253627777099609,1,1,1,0,0
+4,Isolation Forest,matched,attack13-1,stealthy,3,0,0.7253627777099609,1,1,1,0,0
+4,Isolation Forest,matched,attack13-2,stealthy,1,0,0.7253627777099609,0,0,0,0,0
+5,J-LSM (v3),deployable,benign held-out part,benign,0,0,0.5,2,0,0,2,0
+5,J-LSM (v3),deployable,attack1,flood,1,1,0.5,2,1,1,1,0
+5,J-LSM (v3),deployable,attack3-1,stealthy,5,5,0.5,6,6,5,0,0
+5,J-LSM (v3),deployable,attack3-2,stealthy,2,2,0.5,3,3,2,0,0
+5,J-LSM (v3),deployable,attack3-3,stealthy,3,3,0.5,3,3,3,0,0
+5,J-LSM (v3),deployable,attack3-4,stealthy,2,2,0.5,3,3,2,0,0
+5,J-LSM (v3),deployable,attack4,flood,1,1,0.5,2,1,1,1,0
+5,J-LSM (v3),deployable,attack5,flood,2,2,0.5,4,2,2,2,0
+5,J-LSM (v3),deployable,attack6,stealthy,4,4,0.5,4,4,4,0,0
+5,J-LSM (v3),deployable,attack7,stealthy,1,1,0.5,1,1,1,0,0
+5,J-LSM (v3),deployable,attack9,flood,1,1,0.5,1,1,1,0,0
+5,J-LSM (v3),deployable,attack10,flood,1,1,0.5,2,1,1,1,0
+5,J-LSM (v3),deployable,attack11,flood,1,1,0.5,6,1,1,5,0
+5,J-LSM (v3),deployable,attack12,flood,1,1,0.5,1,1,1,0,0
+5,J-LSM (v3),deployable,attack13-1,stealthy,3,3,0.5,4,3,3,1,0
+5,J-LSM (v3),deployable,attack13-2,stealthy,1,1,0.5,3,1,1,2,0
+5,hand-written checker,deployable,benign held-out part,benign,0,0,0.5,0,0,0,0,0
+5,hand-written checker,deployable,attack1,flood,1,1,0.5,1,1,1,0,0
+5,hand-written checker,deployable,attack3-1,stealthy,5,5,0.5,5,5,5,0,0
+5,hand-written checker,deployable,attack3-2,stealthy,2,2,0.5,2,2,2,0,0
+5,hand-written checker,deployable,attack3-3,stealthy,3,3,0.5,3,3,3,0,0
+5,hand-written checker,deployable,attack3-4,stealthy,2,2,0.5,2,2,2,0,0
+5,hand-written checker,deployable,attack4,flood,1,1,0.5,2,1,1,1,0
+5,hand-written checker,deployable,attack5,flood,2,2,0.5,3,2,2,1,0
+5,hand-written checker,deployable,attack6,stealthy,4,4,0.5,4,4,4,0,0
+5,hand-written checker,deployable,attack7,stealthy,1,1,0.5,1,1,1,0,0
+5,hand-written checker,deployable,attack9,flood,1,1,0.5,1,1,1,0,0
+5,hand-written checker,deployable,attack10,flood,1,1,0.5,2,1,1,1,0
+5,hand-written checker,deployable,attack11,flood,1,1,0.5,5,1,1,4,0
+5,hand-written checker,deployable,attack12,flood,1,1,0.5,1,1,1,0,0
+5,hand-written checker,deployable,attack13-1,stealthy,3,3,0.5,5,3,3,2,0
+5,hand-written checker,deployable,attack13-2,stealthy,1,1,0.5,3,1,1,2,0
+5,Autoencoder (J1939DB-IDS style),deployable,benign held-out part,benign,0,0,0.5733863711357117,4,0,0,4,0
+5,Autoencoder (J1939DB-IDS style),deployable,attack1,flood,1,1,0.5733863711357117,7,2,1,5,0
+5,Autoencoder (J1939DB-IDS style),deployable,attack3-1,stealthy,5,5,0.5733863711357117,141,6,5,135,0
+5,Autoencoder (J1939DB-IDS style),deployable,attack3-2,stealthy,2,2,0.5733863711357117,48,3,2,45,0
+5,Autoencoder (J1939DB-IDS style),deployable,attack3-3,stealthy,3,3,0.5733863711357117,82,3,3,79,0
+5,Autoencoder (J1939DB-IDS style),deployable,attack3-4,stealthy,2,2,0.5733863711357117,37,4,2,33,0
+5,Autoencoder (J1939DB-IDS style),deployable,attack4,flood,1,1,0.5733863711357117,3,1,1,2,0
+5,Autoencoder (J1939DB-IDS style),deployable,attack5,flood,2,2,0.5733863711357117,3,2,2,1,0
+5,Autoencoder (J1939DB-IDS style),deployable,attack6,stealthy,4,4,0.5733863711357117,4,4,4,0,0
+5,Autoencoder (J1939DB-IDS style),deployable,attack7,stealthy,1,1,0.5733863711357117,1,1,1,0,0
+5,Autoencoder (J1939DB-IDS style),deployable,attack9,flood,1,1,0.5733863711357117,4,2,1,2,0
+5,Autoencoder (J1939DB-IDS style),deployable,attack10,flood,1,1,0.5733863711357117,4,1,1,3,0
+5,Autoencoder (J1939DB-IDS style),deployable,attack11,flood,1,1,0.5733863711357117,4,1,1,3,0
+5,Autoencoder (J1939DB-IDS style),deployable,attack12,flood,1,1,0.5733863711357117,4,1,1,3,0
+5,Autoencoder (J1939DB-IDS style),deployable,attack13-1,stealthy,3,0,0.5733863711357117,103,3,3,100,0
+5,Autoencoder (J1939DB-IDS style),deployable,attack13-2,stealthy,1,0,0.5733863711357117,64,1,1,63,0
+5,Autoencoder (J1939DB-IDS style),matched,benign held-out part,benign,0,0,0.8888697624206543,2,0,0,2,0
+5,Autoencoder (J1939DB-IDS style),matched,attack1,flood,1,1,0.8888697624206543,7,2,1,5,0
+5,Autoencoder (J1939DB-IDS style),matched,attack3-1,stealthy,5,1,0.8888697624206543,142,6,5,136,0
+5,Autoencoder (J1939DB-IDS style),matched,attack3-2,stealthy,2,1,0.8888697624206543,48,3,2,45,0
+5,Autoencoder (J1939DB-IDS style),matched,attack3-3,stealthy,3,1,0.8888697624206543,82,3,3,79,0
+5,Autoencoder (J1939DB-IDS style),matched,attack3-4,stealthy,2,0,0.8888697624206543,37,4,2,33,0
+5,Autoencoder (J1939DB-IDS style),matched,attack4,flood,1,1,0.8888697624206543,3,1,1,2,0
+5,Autoencoder (J1939DB-IDS style),matched,attack5,flood,2,2,0.8888697624206543,3,2,2,1,0
+5,Autoencoder (J1939DB-IDS style),matched,attack6,stealthy,4,4,0.8888697624206543,4,4,4,0,0
+5,Autoencoder (J1939DB-IDS style),matched,attack7,stealthy,1,1,0.8888697624206543,1,1,1,0,0
+5,Autoencoder (J1939DB-IDS style),matched,attack9,flood,1,1,0.8888697624206543,4,2,1,2,0
+5,Autoencoder (J1939DB-IDS style),matched,attack10,flood,1,1,0.8888697624206543,4,1,1,3,0
+5,Autoencoder (J1939DB-IDS style),matched,attack11,flood,1,1,0.8888697624206543,4,1,1,3,0
+5,Autoencoder (J1939DB-IDS style),matched,attack12,flood,1,1,0.8888697624206543,4,1,1,3,0
+5,Autoencoder (J1939DB-IDS style),matched,attack13-1,stealthy,3,0,0.8888697624206543,103,3,3,100,0
+5,Autoencoder (J1939DB-IDS style),matched,attack13-2,stealthy,1,0,0.8888697624206543,64,1,1,63,0
+5,Autoencoder + session features,deployable,benign held-out part,benign,0,0,2.807191848754883,2,0,0,2,0
+5,Autoencoder + session features,deployable,attack1,flood,1,1,2.807191848754883,7,2,1,5,0
+5,Autoencoder + session features,deployable,attack3-1,stealthy,5,5,2.807191848754883,102,6,5,96,0
+5,Autoencoder + session features,deployable,attack3-2,stealthy,2,2,2.807191848754883,38,2,2,36,0
+5,Autoencoder + session features,deployable,attack3-3,stealthy,3,3,2.807191848754883,59,3,3,56,0
+5,Autoencoder + session features,deployable,attack3-4,stealthy,2,2,2.807191848754883,30,3,2,27,0
+5,Autoencoder + session features,deployable,attack4,flood,1,1,2.807191848754883,3,1,1,2,0
+5,Autoencoder + session features,deployable,attack5,flood,2,2,2.807191848754883,3,2,2,1,0
+5,Autoencoder + session features,deployable,attack6,stealthy,4,4,2.807191848754883,4,4,4,0,0
+5,Autoencoder + session features,deployable,attack7,stealthy,1,1,2.807191848754883,1,1,1,0,0
+5,Autoencoder + session features,deployable,attack9,flood,1,1,2.807191848754883,3,2,1,1,0
+5,Autoencoder + session features,deployable,attack10,flood,1,1,2.807191848754883,4,1,1,3,0
+5,Autoencoder + session features,deployable,attack11,flood,1,1,2.807191848754883,3,1,1,2,0
+5,Autoencoder + session features,deployable,attack12,flood,1,1,2.807191848754883,4,1,1,3,0
+5,Autoencoder + session features,deployable,attack13-1,stealthy,3,0,2.807191848754883,74,3,3,71,0
+5,Autoencoder + session features,deployable,attack13-2,stealthy,1,0,2.807191848754883,43,1,1,42,0
+5,Autoencoder + session features,matched,benign held-out part,benign,0,0,2.750093460083008,2,0,0,2,0
+5,Autoencoder + session features,matched,attack1,flood,1,1,2.750093460083008,7,2,1,5,0
+5,Autoencoder + session features,matched,attack3-1,stealthy,5,5,2.750093460083008,108,6,5,102,0
+5,Autoencoder + session features,matched,attack3-2,stealthy,2,2,2.750093460083008,40,2,2,38,0
+5,Autoencoder + session features,matched,attack3-3,stealthy,3,3,2.750093460083008,64,3,3,61,0
+5,Autoencoder + session features,matched,attack3-4,stealthy,2,2,2.750093460083008,31,3,2,28,0
+5,Autoencoder + session features,matched,attack4,flood,1,1,2.750093460083008,3,1,1,2,0
+5,Autoencoder + session features,matched,attack5,flood,2,2,2.750093460083008,3,2,2,1,0
+5,Autoencoder + session features,matched,attack6,stealthy,4,4,2.750093460083008,4,4,4,0,0
+5,Autoencoder + session features,matched,attack7,stealthy,1,1,2.750093460083008,1,1,1,0,0
+5,Autoencoder + session features,matched,attack9,flood,1,1,2.750093460083008,3,2,1,1,0
+5,Autoencoder + session features,matched,attack10,flood,1,1,2.750093460083008,4,1,1,3,0
+5,Autoencoder + session features,matched,attack11,flood,1,1,2.750093460083008,3,1,1,2,0
+5,Autoencoder + session features,matched,attack12,flood,1,1,2.750093460083008,4,1,1,3,0
+5,Autoencoder + session features,matched,attack13-1,stealthy,3,0,2.750093460083008,80,3,3,77,0
+5,Autoencoder + session features,matched,attack13-2,stealthy,1,0,2.750093460083008,43,1,1,42,0
+5,LSTM next-frame (DeepLog style),deployable,benign held-out part,benign,0,0,15.943964004516602,0,0,0,0,0
+5,LSTM next-frame (DeepLog style),deployable,attack1,flood,1,0,15.943964004516602,0,0,0,0,0
+5,LSTM next-frame (DeepLog style),deployable,attack3-1,stealthy,5,0,15.943964004516602,1,0,0,1,0
+5,LSTM next-frame (DeepLog style),deployable,attack3-2,stealthy,2,0,15.943964004516602,1,0,0,1,0
+5,LSTM next-frame (DeepLog style),deployable,attack3-3,stealthy,3,0,15.943964004516602,1,0,0,1,0
+5,LSTM next-frame (DeepLog style),deployable,attack3-4,stealthy,2,0,15.943964004516602,1,0,0,1,0
+5,LSTM next-frame (DeepLog style),deployable,attack4,flood,1,0,15.943964004516602,2,0,0,2,0
+5,LSTM next-frame (DeepLog style),deployable,attack5,flood,2,0,15.943964004516602,1,0,0,1,0
+5,LSTM next-frame (DeepLog style),deployable,attack6,stealthy,4,0,15.943964004516602,1,1,1,0,0
+5,LSTM next-frame (DeepLog style),deployable,attack7,stealthy,1,0,15.943964004516602,1,1,1,0,0
+5,LSTM next-frame (DeepLog style),deployable,attack9,flood,1,0,15.943964004516602,1,0,0,1,0
+5,LSTM next-frame (DeepLog style),deployable,attack10,flood,1,0,15.943964004516602,1,0,0,1,0
+5,LSTM next-frame (DeepLog style),deployable,attack11,flood,1,0,15.943964004516602,1,0,0,1,0
+5,LSTM next-frame (DeepLog style),deployable,attack12,flood,1,0,15.943964004516602,1,0,0,1,0
+5,LSTM next-frame (DeepLog style),deployable,attack13-1,stealthy,3,0,15.943964004516602,0,0,0,0,0
+5,LSTM next-frame (DeepLog style),deployable,attack13-2,stealthy,1,0,15.943964004516602,1,0,0,1,0
+5,LSTM next-frame (DeepLog style),matched,benign held-out part,benign,0,0,15.703540802001953,2,0,0,2,0
+5,LSTM next-frame (DeepLog style),matched,attack1,flood,1,0,15.703540802001953,1,0,0,1,0
+5,LSTM next-frame (DeepLog style),matched,attack3-1,stealthy,5,0,15.703540802001953,1,0,0,1,0
+5,LSTM next-frame (DeepLog style),matched,attack3-2,stealthy,2,0,15.703540802001953,1,0,0,1,0
+5,LSTM next-frame (DeepLog style),matched,attack3-3,stealthy,3,0,15.703540802001953,1,0,0,1,0
+5,LSTM next-frame (DeepLog style),matched,attack3-4,stealthy,2,0,15.703540802001953,1,0,0,1,0
+5,LSTM next-frame (DeepLog style),matched,attack4,flood,1,0,15.703540802001953,10,5,1,5,0
+5,LSTM next-frame (DeepLog style),matched,attack5,flood,2,0,15.703540802001953,3,2,1,1,0
+5,LSTM next-frame (DeepLog style),matched,attack6,stealthy,4,0,15.703540802001953,2,1,1,1,0
+5,LSTM next-frame (DeepLog style),matched,attack7,stealthy,1,0,15.703540802001953,1,1,1,0,0
+5,LSTM next-frame (DeepLog style),matched,attack9,flood,1,0,15.703540802001953,3,2,1,1,0
+5,LSTM next-frame (DeepLog style),matched,attack10,flood,1,0,15.703540802001953,5,3,1,2,0
+5,LSTM next-frame (DeepLog style),matched,attack11,flood,1,0,15.703540802001953,5,3,1,2,0
+5,LSTM next-frame (DeepLog style),matched,attack12,flood,1,0,15.703540802001953,4,3,1,1,0
+5,LSTM next-frame (DeepLog style),matched,attack13-1,stealthy,3,0,15.703540802001953,0,0,0,0,0
+5,LSTM next-frame (DeepLog style),matched,attack13-2,stealthy,1,0,15.703540802001953,1,0,0,1,0
+5,LSTM + session features,deployable,benign held-out part,benign,0,0,24.04648208618164,4,0,0,4,0
+5,LSTM + session features,deployable,attack1,flood,1,1,24.04648208618164,1,1,1,0,0
+5,LSTM + session features,deployable,attack3-1,stealthy,5,5,24.04648208618164,12,5,5,7,0
+5,LSTM + session features,deployable,attack3-2,stealthy,2,1,24.04648208618164,4,2,2,2,0
+5,LSTM + session features,deployable,attack3-3,stealthy,3,1,24.04648208618164,7,3,3,4,0
+5,LSTM + session features,deployable,attack3-4,stealthy,2,0,24.04648208618164,4,2,2,2,0
+5,LSTM + session features,deployable,attack4,flood,1,1,24.04648208618164,7,1,1,6,0
+5,LSTM + session features,deployable,attack5,flood,2,2,24.04648208618164,3,2,2,1,0
+5,LSTM + session features,deployable,attack6,stealthy,4,4,24.04648208618164,4,4,4,0,0
+5,LSTM + session features,deployable,attack7,stealthy,1,1,24.04648208618164,1,1,1,0,0
+5,LSTM + session features,deployable,attack9,flood,1,1,24.04648208618164,2,1,1,1,0
+5,LSTM + session features,deployable,attack10,flood,1,1,24.04648208618164,3,1,1,2,0
+5,LSTM + session features,deployable,attack11,flood,1,0,24.04648208618164,2,0,0,2,0
+5,LSTM + session features,deployable,attack12,flood,1,1,24.04648208618164,2,1,1,1,0
+5,LSTM + session features,deployable,attack13-1,stealthy,3,0,24.04648208618164,8,2,2,6,0
+5,LSTM + session features,deployable,attack13-2,stealthy,1,0,24.04648208618164,3,0,0,3,0
+5,LSTM + session features,matched,benign held-out part,benign,0,0,24.04651641845703,2,0,0,2,0
+5,LSTM + session features,matched,attack1,flood,1,1,24.04651641845703,1,1,1,0,0
+5,LSTM + session features,matched,attack3-1,stealthy,5,5,24.04651641845703,12,5,5,7,0
+5,LSTM + session features,matched,attack3-2,stealthy,2,1,24.04651641845703,4,2,2,2,0
+5,LSTM + session features,matched,attack3-3,stealthy,3,1,24.04651641845703,7,3,3,4,0
+5,LSTM + session features,matched,attack3-4,stealthy,2,0,24.04651641845703,4,2,2,2,0
+5,LSTM + session features,matched,attack4,flood,1,1,24.04651641845703,7,1,1,6,0
+5,LSTM + session features,matched,attack5,flood,2,2,24.04651641845703,3,2,2,1,0
+5,LSTM + session features,matched,attack6,stealthy,4,4,24.04651641845703,4,4,4,0,0
+5,LSTM + session features,matched,attack7,stealthy,1,1,24.04651641845703,1,1,1,0,0
+5,LSTM + session features,matched,attack9,flood,1,1,24.04651641845703,2,1,1,1,0
+5,LSTM + session features,matched,attack10,flood,1,1,24.04651641845703,3,1,1,2,0
+5,LSTM + session features,matched,attack11,flood,1,0,24.04651641845703,1,0,0,1,0
+5,LSTM + session features,matched,attack12,flood,1,1,24.04651641845703,2,1,1,1,0
+5,LSTM + session features,matched,attack13-1,stealthy,3,0,24.04651641845703,8,2,2,6,0
+5,LSTM + session features,matched,attack13-2,stealthy,1,0,24.04651641845703,3,0,0,3,0
+5,k-sequence of identifiers,deployable,benign held-out part,benign,0,0,0.5,3,0,0,3,0
+5,k-sequence of identifiers,deployable,attack1,flood,1,0,0.5,0,0,0,0,0
+5,k-sequence of identifiers,deployable,attack3-1,stealthy,5,5,0.5,6,6,5,0,0
+5,k-sequence of identifiers,deployable,attack3-2,stealthy,2,1,0.5,4,3,2,1,0
+5,k-sequence of identifiers,deployable,attack3-3,stealthy,3,3,0.5,3,3,3,0,0
+5,k-sequence of identifiers,deployable,attack3-4,stealthy,2,2,0.5,5,4,2,1,0
+5,k-sequence of identifiers,deployable,attack4,flood,1,1,0.5,2,1,1,1,0
+5,k-sequence of identifiers,deployable,attack5,flood,2,2,0.5,38,37,2,1,0
+5,k-sequence of identifiers,deployable,attack6,stealthy,4,2,0.5,6,5,4,1,0
+5,k-sequence of identifiers,deployable,attack7,stealthy,1,1,0.5,3,2,1,1,0
+5,k-sequence of identifiers,deployable,attack9,flood,1,1,0.5,1,1,1,0,0
+5,k-sequence of identifiers,deployable,attack10,flood,1,1,0.5,3,1,1,2,0
+5,k-sequence of identifiers,deployable,attack11,flood,1,1,0.5,1,1,1,0,0
+5,k-sequence of identifiers,deployable,attack12,flood,1,1,0.5,1,1,1,0,0
+5,k-sequence of identifiers,deployable,attack13-1,stealthy,3,0,0.5,1,0,0,1,0
+5,k-sequence of identifiers,deployable,attack13-2,stealthy,1,0,0.5,2,0,0,2,0
+5,Interval bounds per identifier,deployable,benign held-out part,benign,0,0,0.5,0,0,0,0,0
+5,Interval bounds per identifier,deployable,attack1,flood,1,0,0.5,0,0,0,0,0
+5,Interval bounds per identifier,deployable,attack3-1,stealthy,5,0,0.5,0,0,0,0,0
+5,Interval bounds per identifier,deployable,attack3-2,stealthy,2,0,0.5,0,0,0,0,0
+5,Interval bounds per identifier,deployable,attack3-3,stealthy,3,0,0.5,0,0,0,0,0
+5,Interval bounds per identifier,deployable,attack3-4,stealthy,2,0,0.5,0,0,0,0,0
+5,Interval bounds per identifier,deployable,attack4,flood,1,0,0.5,1,1,1,0,0
+5,Interval bounds per identifier,deployable,attack5,flood,2,0,0.5,1,1,1,0,0
+5,Interval bounds per identifier,deployable,attack6,stealthy,4,0,0.5,0,0,0,0,0
+5,Interval bounds per identifier,deployable,attack7,stealthy,1,0,0.5,0,0,0,0,0
+5,Interval bounds per identifier,deployable,attack9,flood,1,0,0.5,1,1,1,0,0
+5,Interval bounds per identifier,deployable,attack10,flood,1,0,0.5,2,1,1,1,0
+5,Interval bounds per identifier,deployable,attack11,flood,1,0,0.5,1,0,0,1,0
+5,Interval bounds per identifier,deployable,attack12,flood,1,0,0.5,1,0,0,1,0
+5,Interval bounds per identifier,deployable,attack13-1,stealthy,3,0,0.5,0,0,0,0,0
+5,Interval bounds per identifier,deployable,attack13-2,stealthy,1,0,0.5,0,0,0,0,0
+5,Isolation Forest,deployable,benign held-out part,benign,0,0,0.7416879110321631,0,0,0,0,0
+5,Isolation Forest,deployable,attack1,flood,1,0,0.7416879110321631,0,0,0,0,0
+5,Isolation Forest,deployable,attack3-1,stealthy,5,1,0.7416879110321631,4,4,4,0,0
+5,Isolation Forest,deployable,attack3-2,stealthy,2,0,0.7416879110321631,1,1,1,0,0
+5,Isolation Forest,deployable,attack3-3,stealthy,3,0,0.7416879110321631,3,3,3,0,0
+5,Isolation Forest,deployable,attack3-4,stealthy,2,0,0.7416879110321631,2,2,2,0,0
+5,Isolation Forest,deployable,attack4,flood,1,1,0.7416879110321631,68,67,1,1,0
+5,Isolation Forest,deployable,attack5,flood,2,1,0.7416879110321631,2,1,1,1,0
+5,Isolation Forest,deployable,attack6,stealthy,4,2,0.7416879110321631,3,3,3,0,0
+5,Isolation Forest,deployable,attack7,stealthy,1,1,0.7416879110321631,1,1,1,0,0
+5,Isolation Forest,deployable,attack9,flood,1,1,0.7416879110321631,1,1,1,0,0
+5,Isolation Forest,deployable,attack10,flood,1,0,0.7416879110321631,0,0,0,0,0
+5,Isolation Forest,deployable,attack11,flood,1,0,0.7416879110321631,0,0,0,0,0
+5,Isolation Forest,deployable,attack12,flood,1,1,0.7416879110321631,1,1,1,0,0
+5,Isolation Forest,deployable,attack13-1,stealthy,3,0,0.7416879110321631,0,0,0,0,0
+5,Isolation Forest,deployable,attack13-2,stealthy,1,0,0.7416879110321631,0,0,0,0,0
+5,Isolation Forest,matched,benign held-out part,benign,0,0,0.7402123808860779,1,0,0,1,0
+5,Isolation Forest,matched,attack1,flood,1,0,0.7402123808860779,0,0,0,0,0
+5,Isolation Forest,matched,attack3-1,stealthy,5,1,0.7402123808860779,4,4,4,0,0
+5,Isolation Forest,matched,attack3-2,stealthy,2,0,0.7402123808860779,1,1,1,0,0
+5,Isolation Forest,matched,attack3-3,stealthy,3,1,0.7402123808860779,3,3,3,0,0
+5,Isolation Forest,matched,attack3-4,stealthy,2,0,0.7402123808860779,2,2,2,0,0
+5,Isolation Forest,matched,attack4,flood,1,1,0.7402123808860779,70,67,1,3,0
+5,Isolation Forest,matched,attack5,flood,2,1,0.7402123808860779,2,1,1,1,0
+5,Isolation Forest,matched,attack6,stealthy,4,2,0.7402123808860779,3,3,3,0,0
+5,Isolation Forest,matched,attack7,stealthy,1,1,0.7402123808860779,1,1,1,0,0
+5,Isolation Forest,matched,attack9,flood,1,1,0.7402123808860779,1,1,1,0,0
+5,Isolation Forest,matched,attack10,flood,1,0,0.7402123808860779,0,0,0,0,0
+5,Isolation Forest,matched,attack11,flood,1,0,0.7402123808860779,0,0,0,0,0
+5,Isolation Forest,matched,attack12,flood,1,1,0.7402123808860779,1,1,1,0,0
+5,Isolation Forest,matched,attack13-1,stealthy,3,0,0.7402123808860779,1,1,1,0,0
+5,Isolation Forest,matched,attack13-2,stealthy,1,0,0.7402123808860779,0,0,0,0,0

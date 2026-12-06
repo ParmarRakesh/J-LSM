@@ -1,0 +1,307 @@
+{
+ "simulator_fold1": {
+  "allowance": 0,
+  "level": "L3",
+  "states": [
+   "REQ, session not open, after NONE, fields 0",
+   "BAM, session not open, after DT, fields 3",
+   "RTS, session not open, after NONE, fields 3",
+   "BAM, session not open, after NONE, fields 3",
+   "CTS, session open, after RTS, fields 12",
+   "EOMA, session open, after DT, fields 30",
+   "DT, session open, after CTS, fields 42",
+   "DT, session open, after BAM, fields 42",
+   "DT, session open, after DT, fields 42"
+  ],
+  "slacks": {
+   "dt_gap_ratio above benign range": 1.5,
+   "dt_gap_ratio below benign range": 1.5,
+   "open_sessions above benign range": 1.0,
+   "pair_same_ctrl_1s above benign range": 2.0,
+   "pair_tpcm_1s above benign range": 2.0,
+   "rts_gap below benign range": 1.5,
+   "sa_request_1s above benign range": 1.0,
+   "sa_same_request_1s above benign range": 1.0
+  },
+  "extremes": {
+   "sa_request_1s | REQ | hi": 3.0,
+   "sa_same_request_1s | REQ | hi": 0.0,
+   "pair_tpcm_1s | RTS | hi": 0.0,
+   "pair_tpcm_1s | CTS | hi": 1.0,
+   "pair_tpcm_1s | EOMA | hi": 2.0,
+   "pair_tpcm_1s | BAM | hi": 2.0,
+   "pair_same_ctrl_1s | RTS | hi": 0.0,
+   "pair_same_ctrl_1s | CTS | hi": 0.0,
+   "pair_same_ctrl_1s | EOMA | hi": 0.0,
+   "pair_same_ctrl_1s | BAM | hi": 2.0,
+   "rts_gap | RTS | lo": 60.944801330566406,
+   "rts_gap | BAM | lo": 0.2306700050830841,
+   "dt_gap_ratio | DT | lo": 0.8342688679695129,
+   "dt_gap_ratio | DT | hi": 1.1923776865005493,
+   "open_sessions | REQ | hi": 1.0,
+   "open_sessions | RTS | hi": 1.0,
+   "open_sessions | CTS | hi": 2.0,
+   "open_sessions | EOMA | hi": 2.0,
+   "open_sessions | BAM | hi": 1.0,
+   "open_sessions | DT | hi": 2.0
+  },
+  "rotation_alarms_per_level": {
+   "allowlist L3": 0,
+   "allowlist L2": 0,
+   "allowlist L1": 0,
+   "allowlist L0": 0
+  }
+ },
+ "simulator_fold2": {
+  "allowance": 0,
+  "level": "L3",
+  "states": [
+   "REQ, session not open, after NONE, fields 0",
+   "BAM, session not open, after DT, fields 3",
+   "RTS, session not open, after NONE, fields 3",
+   "BAM, session not open, after NONE, fields 3",
+   "CTS, session open, after RTS, fields 12",
+   "EOMA, session open, after DT, fields 30",
+   "DT, session open, after CTS, fields 42",
+   "DT, session open, after BAM, fields 42",
+   "DT, session open, after DT, fields 42"
+  ],
+  "slacks": {
+   "dt_gap_ratio above benign range": 1.5,
+   "dt_gap_ratio below benign range": 1.5,
+   "open_sessions above benign range": 1.0,
+   "pair_same_ctrl_1s above benign range": 2.0,
+   "pair_tpcm_1s above benign range": 2.0,
+   "rts_gap below benign range": 1.5,
+   "sa_request_1s above benign range": 2.0
+  },
+  "extremes": {
+   "sa_request_1s | REQ | hi": 5.0,
+   "sa_same_request_1s | REQ | hi": 1.0,
+   "pair_tpcm_1s | RTS | hi": 0.0,
+   "pair_tpcm_1s | CTS | hi": 1.0,
+   "pair_tpcm_1s | EOMA | hi": 2.0,
+   "pair_tpcm_1s | BAM | hi": 2.0,
+   "pair_same_ctrl_1s | RTS | hi": 0.0,
+   "pair_same_ctrl_1s | CTS | hi": 0.0,
+   "pair_same_ctrl_1s | EOMA | hi": 0.0,
+   "pair_same_ctrl_1s | BAM | hi": 2.0,
+   "rts_gap | RTS | lo": 46.11634063720703,
+   "rts_gap | BAM | lo": 0.2306700050830841,
+   "dt_gap_ratio | DT | lo": 0.8342688679695129,
+   "dt_gap_ratio | DT | hi": 1.1923776865005493,
+   "open_sessions | REQ | hi": 1.0,
+   "open_sessions | RTS | hi": 1.0,
+   "open_sessions | CTS | hi": 2.0,
+   "open_sessions | EOMA | hi": 2.0,
+   "open_sessions | BAM | hi": 1.0,
+   "open_sessions | DT | hi": 2.0
+  },
+  "rotation_alarms_per_level": {
+   "allowlist L3": 0,
+   "allowlist L2": 0,
+   "allowlist L1": 0,
+   "allowlist L0": 0
+  }
+ },
+ "simulator_fold3": {
+  "allowance": 0,
+  "level": "L3",
+  "states": [
+   "REQ, session not open, after NONE, fields 0",
+   "BAM, session not open, after DT, fields 3",
+   "RTS, session not open, after NONE, fields 3",
+   "BAM, session not open, after NONE, fields 3",
+   "CTS, session open, after RTS, fields 12",
+   "EOMA, session open, after DT, fields 30",
+   "DT, session open, after CTS, fields 42",
+   "DT, session open, after BAM, fields 42",
+   "DT, session open, after DT, fields 42"
+  ],
+  "slacks": {
+   "dt_gap_ratio above benign range": 1.5,
+   "dt_gap_ratio below benign range": 1.5,
+   "open_sessions above benign range": 1.0,
+   "pair_same_ctrl_1s above benign range": 1.0,
+   "pair_tpcm_1s above benign range": 1.0,
+   "rts_gap below benign range": 1.5,
+   "sa_request_1s above benign range": 2.0
+  },
+  "extremes": {
+   "sa_request_1s | REQ | hi": 5.0,
+   "sa_same_request_1s | REQ | hi": 1.0,
+   "pair_tpcm_1s | RTS | hi": 0.0,
+   "pair_tpcm_1s | CTS | hi": 1.0,
+   "pair_tpcm_1s | EOMA | hi": 2.0,
+   "pair_tpcm_1s | BAM | hi": 2.0,
+   "pair_same_ctrl_1s | RTS | hi": 0.0,
+   "pair_same_ctrl_1s | CTS | hi": 0.0,
+   "pair_same_ctrl_1s | EOMA | hi": 0.0,
+   "pair_same_ctrl_1s | BAM | hi": 2.0,
+   "rts_gap | RTS | lo": 46.11634063720703,
+   "rts_gap | BAM | lo": 0.2354000061750412,
+   "dt_gap_ratio | DT | lo": 0.8342688679695129,
+   "dt_gap_ratio | DT | hi": 1.187153935432434,
+   "open_sessions | REQ | hi": 1.0,
+   "open_sessions | RTS | hi": 1.0,
+   "open_sessions | CTS | hi": 2.0,
+   "open_sessions | EOMA | hi": 2.0,
+   "open_sessions | BAM | hi": 1.0,
+   "open_sessions | DT | hi": 2.0
+  },
+  "rotation_alarms_per_level": {
+   "allowlist L3": 0,
+   "allowlist L2": 0,
+   "allowlist L1": 0,
+   "allowlist L0": 0
+  }
+ },
+ "simulator_fold4": {
+  "allowance": 0,
+  "level": "L3",
+  "states": [
+   "REQ, session not open, after NONE, fields 0",
+   "BAM, session not open, after DT, fields 3",
+   "RTS, session not open, after NONE, fields 3",
+   "BAM, session not open, after NONE, fields 3",
+   "CTS, session open, after RTS, fields 12",
+   "EOMA, session open, after DT, fields 30",
+   "DT, session open, after CTS, fields 42",
+   "DT, session open, after BAM, fields 42",
+   "DT, session open, after DT, fields 42"
+  ],
+  "slacks": {
+   "dt_gap_ratio above benign range": 1.5,
+   "dt_gap_ratio below benign range": 1.5,
+   "open_sessions above benign range": 1.0,
+   "pair_same_ctrl_1s above benign range": 1.0,
+   "pair_tpcm_1s above benign range": 1.0,
+   "rts_gap below benign range": 1.5,
+   "sa_request_1s above benign range": 2.0
+  },
+  "extremes": {
+   "sa_request_1s | REQ | hi": 5.0,
+   "sa_same_request_1s | REQ | hi": 1.0,
+   "pair_tpcm_1s | RTS | hi": 0.0,
+   "pair_tpcm_1s | CTS | hi": 1.0,
+   "pair_tpcm_1s | EOMA | hi": 2.0,
+   "pair_tpcm_1s | BAM | hi": 2.0,
+   "pair_same_ctrl_1s | RTS | hi": 0.0,
+   "pair_same_ctrl_1s | CTS | hi": 0.0,
+   "pair_same_ctrl_1s | EOMA | hi": 0.0,
+   "pair_same_ctrl_1s | BAM | hi": 2.0,
+   "rts_gap | RTS | lo": 46.11634063720703,
+   "rts_gap | BAM | lo": 0.2306700050830841,
+   "dt_gap_ratio | DT | lo": 0.8342688679695129,
+   "dt_gap_ratio | DT | hi": 1.1923776865005493,
+   "open_sessions | REQ | hi": 1.0,
+   "open_sessions | RTS | hi": 1.0,
+   "open_sessions | CTS | hi": 2.0,
+   "open_sessions | EOMA | hi": 2.0,
+   "open_sessions | BAM | hi": 1.0,
+   "open_sessions | DT | hi": 2.0
+  },
+  "rotation_alarms_per_level": {
+   "allowlist L3": 0,
+   "allowlist L2": 0,
+   "allowlist L1": 0,
+   "allowlist L0": 0
+  }
+ },
+ "simulator_fold5": {
+  "allowance": 0,
+  "level": "L3",
+  "states": [
+   "REQ, session not open, after NONE, fields 0",
+   "BAM, session not open, after DT, fields 3",
+   "RTS, session not open, after NONE, fields 3",
+   "BAM, session not open, after NONE, fields 3",
+   "CTS, session open, after RTS, fields 12",
+   "EOMA, session open, after DT, fields 30",
+   "DT, session open, after CTS, fields 42",
+   "DT, session open, after BAM, fields 42",
+   "DT, session open, after DT, fields 42"
+  ],
+  "slacks": {
+   "dt_gap_ratio above benign range": 1.5,
+   "dt_gap_ratio below benign range": 1.5,
+   "open_sessions above benign range": 2.0,
+   "pair_same_ctrl_1s above benign range": 1.0,
+   "pair_tpcm_1s above benign range": 1.0,
+   "rts_gap below benign range": 1.5,
+   "sa_request_1s above benign range": 2.0
+  },
+  "extremes": {
+   "sa_request_1s | REQ | hi": 5.0,
+   "sa_same_request_1s | REQ | hi": 1.0,
+   "pair_tpcm_1s | RTS | hi": 0.0,
+   "pair_tpcm_1s | CTS | hi": 1.0,
+   "pair_tpcm_1s | EOMA | hi": 2.0,
+   "pair_tpcm_1s | BAM | hi": 2.0,
+   "pair_same_ctrl_1s | RTS | hi": 0.0,
+   "pair_same_ctrl_1s | CTS | hi": 0.0,
+   "pair_same_ctrl_1s | EOMA | hi": 0.0,
+   "pair_same_ctrl_1s | BAM | hi": 2.0,
+   "rts_gap | RTS | lo": 46.11634063720703,
+   "rts_gap | BAM | lo": 0.2306700050830841,
+   "dt_gap_ratio | DT | lo": 0.835132360458374,
+   "dt_gap_ratio | DT | hi": 1.1923776865005493,
+   "open_sessions | REQ | hi": 1.0,
+   "open_sessions | RTS | hi": 1.0,
+   "open_sessions | CTS | hi": 2.0,
+   "open_sessions | EOMA | hi": 2.0,
+   "open_sessions | BAM | hi": 0.0,
+   "open_sessions | DT | hi": 2.0
+  },
+  "rotation_alarms_per_level": {
+   "allowlist L3": 0,
+   "allowlist L2": 0,
+   "allowlist L1": 0,
+   "allowlist L0": 0
+  }
+ },
+ "truck": {
+  "allowance": 3,
+  "level": "L3",
+  "states": [
+   "DT, session not open, after DT, fields 0",
+   "REQ, session not open, after NONE, fields 0",
+   "DT, session not open, after NONE, fields 0",
+   "BAM, session not open, after DT, fields 3",
+   "BAM, session open, after DT, fields 3",
+   "BAM, session not open, after NONE, fields 3",
+   "DT, session open, after BAM, fields 40",
+   "DT, session open, after DT, fields 40",
+   "DT, session open, after BAM, fields 42",
+   "DT, session open, after DT, fields 42"
+  ],
+  "slacks": {
+   "dt_gap_ratio above benign range": 1.0,
+   "dt_gap_ratio below benign range": 1.0,
+   "open_sessions above benign range": 1.0,
+   "pair_same_ctrl_1s above benign range": 1.0,
+   "pair_tpcm_1s above benign range": 1.0,
+   "rts_gap below benign range": 1.0,
+   "sa_request_1s above benign range": 1.0,
+   "sa_same_request_1s above benign range": 1.0
+  },
+  "extremes": {
+   "sa_request_1s | REQ | hi": 0.0,
+   "sa_same_request_1s | REQ | hi": 0.0,
+   "pair_tpcm_1s | BAM | hi": 3.0,
+   "pair_same_ctrl_1s | BAM | hi": 3.0,
+   "rts_gap | BAM | lo": 0.15345311164855957,
+   "dt_gap_ratio | DT | lo": 0.34009718894958496,
+   "dt_gap_ratio | DT | hi": 20.393627166748047,
+   "open_sessions | REQ | hi": 1.0,
+   "open_sessions | BAM | hi": 1.0,
+   "open_sessions | DT | hi": 1.0
+  },
+  "rotation_alarms_per_level": {
+   "allowlist L3": 1,
+   "allowlist L2": 1,
+   "allowlist L1": 1,
+   "allowlist L0": 1
+  }
+ }
+}

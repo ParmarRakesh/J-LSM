@@ -1,0 +1,7 @@
+selector,scenarios,mean_f1,mean_features,p_greater_than_random_search,stability_across_scenarios
+mi_k10,11,0.6504,10.0,0.3203,0.834
+rfe_k10,11,0.5983,10.0,0.3711,0.533
+random_search,11,0.6571,11.2,,0.004
+bgwo,11,0.6156,19.0,0.8438,0.034
+bhho,11,0.4411,11.0,0.8438,0.001
+bgjo,11,0.5693,16.6,0.5312,0.005
