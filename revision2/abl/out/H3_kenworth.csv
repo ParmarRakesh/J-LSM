@@ -1,0 +1,7 @@
+detector,benign_false_alarms,episodes,few_frame,floods
+J-LSM (full),2,3,0,3
+Allowlist only,0,0,0,0
+Envelopes only,2,3,0,3
+"J-LSM without calibration (L3, slack 1)",2,6,0,6
+Hand-written checker,6,21,15,6
+Calibrated checker,1,0,0,0

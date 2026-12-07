@@ -1,0 +1,7 @@
+detector,few_frame_worst,few_frame_mean,flood_worst,benign_false_alarms,per_fold,attack_file_false_alarms
+J-LSM (full),21,21.0,8,3,"[1, 0, 0, 0, 2]",87
+Allowlist only,17,17.0,7,0,"[0, 0, 0, 0, 0]",30
+Envelopes only,20,20.0,7,3,"[1, 0, 0, 0, 2]",69
+"J-LSM without calibration (L3, slack 1)",21,21.0,8,9,"[2, 0, 3, 0, 4]",132
+Hand-written checker,21,21.0,8,1,"[1, 0, 0, 0, 0]",80
+Calibrated checker,21,21.0,7,1,"[1, 0, 0, 0, 0]",76

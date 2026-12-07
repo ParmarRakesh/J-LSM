@@ -1,0 +1,5 @@
+model,test,false_alarms
+Turku,Turku (79.7 h),4
+Kenworth,Turku (79.7 h),0
+Kenworth,Kenworth (10.7 h),2
+Turku,Kenworth (10.7 h),5975

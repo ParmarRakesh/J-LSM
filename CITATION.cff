@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper and the archived release."
 title: "J-LSM: a learned session model for SAE J1939 intrusion detection"
-version: 1.1.0
-date-released: 2026-12-06
+version: 1.2.0
+date-released: 2026-12-07
 license: MIT
 repository-code: "https://github.com/ParmarRakesh/J-LSM"
 authors:

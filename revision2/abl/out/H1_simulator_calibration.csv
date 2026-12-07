@@ -1,0 +1,6 @@
+fold,level,allowed,checker_kept,checker_dropped
+1,L3,0,16,['pair_same_ctrl_1s above training maximum']
+2,L3,0,14,"['pair_same_ctrl_1s above training maximum', 'sa_request_1s above training maximum', 'sa_same_request_1s above training maximum']"
+3,L3,0,15,"['sa_request_1s above training maximum', 'sa_same_request_1s above training maximum']"
+4,L3,0,15,"['sa_request_1s above training maximum', 'sa_same_request_1s above training maximum']"
+5,L3,0,15,"['sa_request_1s above training maximum', 'sa_same_request_1s above training maximum']"

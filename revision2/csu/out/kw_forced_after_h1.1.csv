@@ -1,0 +1,5 @@
+level,states,benign_FA,FA_with_attacks,detected,few_frame,BAM flood,Request flood,duplicate BAM,forged data packet,single Abort,single RTS
+L3,10,4,4,19,13,3,3,0,3,5,5
+L2,7,2,2,16,10,3,3,0,0,5,5
+L1,7,4,4,19,13,3,3,0,3,5,5
+L0,5,2,2,16,10,3,3,0,0,5,5

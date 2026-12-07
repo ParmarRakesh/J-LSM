@@ -1,0 +1,10 @@
+setting,few_frame_worst,few_frame_mean,flood_worst,benign_false_alarms,per_fold,attack_file_false_alarms,models
+"paper: beta 0.2, B 5, slacks 1/1.5/2/3/5",21,21.0,8,3,"[1, 0, 0, 0, 2]",87,L3/7env/a0 L3/8env/a0
+B = 3,21,21.0,8,3,"[1, 0, 0, 0, 2]",87,L3/6env/a0 L3/7env/a0
+B = 10,21,21.0,8,3,"[1, 0, 0, 0, 2]",87,L3/7env/a0 L3/8env/a0
+beta = 1.1,21,21.0,8,6,"[1, 0, 1, 0, 4]",94,L3/8env/a1
+beta = 2.0,21,21.0,8,8,"[1, 0, 3, 0, 4]",115,L3/8env/a1 L3/8env/a2
+beta = 5.0,21,21.0,8,9,"[2, 0, 3, 0, 4]",132,L3/8env/a4 L3/8env/a5
+slacks 1,17,17.0,7,1,"[1, 0, 0, 0, 0]",56,L3/1env/a0 L3/2env/a0 L3/3env/a0
+slacks 1/2/5,21,21.0,8,3,"[1, 0, 0, 0, 2]",77,L3/7env/a0 L3/8env/a0
+slacks 1/1.5/2/3/5/10,21,21.0,8,3,"[1, 0, 0, 0, 2]",87,L3/7env/a0 L3/8env/a0

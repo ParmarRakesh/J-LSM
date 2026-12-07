@@ -1,0 +1,529 @@
+[
+ {
+  "file": "candump_kw_drive/candump_kw_drive.txt",
+  "parquet": "candump_kw_drive_candump_kw_drive.txt.parquet",
+  "format": "candump",
+  "frames_all": 137309,
+  "channels_all": {
+   "can1": 137309
+  },
+  "t_first": 1604007042.461135,
+  "t_last": 1604007454.005724,
+  "span_h": 0.11431794140073988,
+  "gaps_over_5s": [],
+  "n_gaps_over_5s": 0,
+  "transport_frames": 1865,
+  "request": 595,
+  "tp_dt": 1026,
+  "tp_cm": 244,
+  "cm_control": {
+   "32": 244
+  },
+  "transport_by_channel": {
+   "can1": 1865
+  }
+ },
+ {
+  "file": "2014_KW_T270_Starting_CSU090B6/2014_KW_T270_Starting_CSU090B6.txt",
+  "parquet": "2014_KW_T270_Starting_CSU090B6_2014_KW_T270_Starting_CSU090B6.txt.parquet",
+  "format": "candump",
+  "frames_all": 169860,
+  "channels_all": {
+   "can1": 169860
+  },
+  "t_first": 1594703731.591373,
+  "t_last": 1594704040.266404,
+  "span_h": 0.08574306415186989,
+  "gaps_over_5s": [],
+  "n_gaps_over_5s": 0,
+  "transport_frames": 1248,
+  "request": 126,
+  "tp_dt": 921,
+  "tp_cm": 201,
+  "cm_control": {
+   "32": 201
+  },
+  "transport_by_channel": {
+   "can1": 1248
+  }
+ },
+ {
+  "file": "2014_KW_T270_Short_CSU090AT/CSU090AT.txt",
+  "parquet": "2014_KW_T270_Short_CSU090AT_CSU090AT.txt.parquet",
+  "format": "candump",
+  "frames_all": 28595,
+  "channels_all": {
+   "can1": 28595
+  },
+  "t_first": 1594702589.999073,
+  "t_last": 1594702669.675093,
+  "span_h": 0.0221322277519438,
+  "gaps_over_5s": [],
+  "n_gaps_over_5s": 0,
+  "transport_frames": 196,
+  "request": 15,
+  "tp_dt": 146,
+  "tp_cm": 35,
+  "cm_control": {
+   "32": 35
+  },
+  "transport_by_channel": {
+   "can1": 196
+  }
+ },
+ {
+  "file": "2014_KW_T270_LongDrive_CSU090BJ/CSU090BJ.txt",
+  "parquet": "2014_KW_T270_LongDrive_CSU090BJ_CSU090BJ.txt.parquet",
+  "format": "candump",
+  "frames_all": 9864154,
+  "channels_all": {
+   "can1": 9864154
+  },
+  "t_first": 1594733966.042936,
+  "t_last": 1594749089.630489,
+  "span_h": 4.200996542506748,
+  "gaps_over_5s": [],
+  "n_gaps_over_5s": 0,
+  "transport_frames": 38127,
+  "request": 6812,
+  "tp_dt": 24999,
+  "tp_cm": 6316,
+  "cm_control": {
+   "32": 6316
+  },
+  "transport_by_channel": {
+   "can1": 38127
+  }
+ },
+ {
+  "file": "2014_KW_T270_cross_country_can_log/2014_KW_T270_cross_country_can_log.txt",
+  "parquet": "2014_KW_T270_cross_country_can_log_2014_KW_T270_cross_country_can_log.txt.parquet",
+  "format": "candump",
+  "frames_all": 37754838,
+  "channels_all": {
+   "can1": 37754838
+  },
+  "t_first": 1594660271.000001,
+  "t_last": 1594749181.335061,
+  "span_h": 24.697315294477676,
+  "gaps_over_5s": [
+   [
+    1594660486.196,
+    1594660491.346
+   ],
+   [
+    1594680954.672,
+    1594681949.999
+   ],
+   [
+    1594682704.91,
+    1594683370.999
+   ],
+   [
+    1594701764.701,
+    1594702589.999
+   ],
+   [
+    1594702669.675,
+    1594702873.999
+   ],
+   [
+    1594704040.285,
+    1594730472.0
+   ],
+   [
+    1594731318.974,
+    1594732036.612
+   ],
+   [
+    1594732717.46,
+    1594733949.999
+   ],
+   [
+    1594749089.63,
+    1594749145.999
+   ]
+  ],
+  "n_gaps_over_5s": 9,
+  "transport_frames": 258839,
+  "request": 27734,
+  "tp_dt": 170540,
+  "tp_cm": 60565,
+  "cm_control": {
+   "32": 60242,
+   "17": 225,
+   "16": 47,
+   "19": 39,
+   "255": 12
+  },
+  "transport_by_channel": {
+   "can1": 258839
+  }
+ },
+ {
+  "file": "Bus Traffic DD15 Tennessee 2014 5-28-2014 crash testing/Bus Traffic 5-28-2014 9-53-21 am.csv",
+  "parquet": "Bus_Traffic_DD15_Tennessee_2014_5-28-2014_crash_testing_Bus_Traffic_5-28-2014_9-53-21_am.csv.parquet",
+  "format": "vehicle spy csv",
+  "frames_all": 7447,
+  "channels_all": {
+   "HS CAN": 7183,
+   "J1708": 264
+  },
+  "t_first": 236.1339664757252,
+  "t_last": 248.065463244915,
+  "span_h": 0.0033143046581082794,
+  "gaps_over_5s": [],
+  "n_gaps_over_5s": 0,
+  "transport_frames": 30,
+  "request": 5,
+  "tp_dt": 21,
+  "tp_cm": 4,
+  "cm_control": {
+   "32": 4
+  },
+  "transport_by_channel": {
+   "HS CAN": 30
+  }
+ },
+ {
+  "file": "Bus Traffic DD15 Tennessee 2014 5-28-2014 crash testing/Bus Traffic DD15 crash event tennessee 2014 5-28-2014 1-13-17 pm.csv",
+  "parquet": "Bus_Traffic_DD15_Tennessee_2014_5-28-2014_crash_testing_Bus_Traffic_DD15_crash_event_tennessee_2014_5-28-2014_1-13-17_pm.csv.parquet",
+  "format": "vehicle spy csv",
+  "frames_all": 71301,
+  "channels_all": {
+   "HS CAN": 68257,
+   "J1708": 3044
+  },
+  "t_first": 4493.936194330454,
+  "t_last": 4638.513515979052,
+  "span_h": 0.04016036712461048,
+  "gaps_over_5s": [],
+  "n_gaps_over_5s": 0,
+  "transport_frames": 310,
+  "request": 62,
+  "tp_dt": 202,
+  "tp_cm": 46,
+  "cm_control": {
+   "32": 40,
+   "16": 2,
+   "17": 2,
+   "19": 2
+  },
+  "transport_by_channel": {
+   "HS CAN": 310
+  }
+ },
+ {
+  "file": "Bus Traffic DD15 Tennessee 2014 5-28-2014 crash testing/Bus Traffic DD15 crash event tennessee 2014 5-28-2014 1-13-57 pm.csv",
+  "parquet": "Bus_Traffic_DD15_Tennessee_2014_5-28-2014_crash_testing_Bus_Traffic_DD15_crash_event_tennessee_2014_5-28-2014_1-13-57_pm.csv.parquet",
+  "format": "vehicle spy csv",
+  "frames_all": 75174,
+  "channels_all": {
+   "HS CAN": 71683,
+   "J1708": 3491
+  },
+  "t_first": 4493.936194330454,
+  "t_last": 4661.952930271626,
+  "span_h": 0.0466713155392146,
+  "gaps_over_5s": [],
+  "n_gaps_over_5s": 0,
+  "transport_frames": 322,
+  "request": 67,
+  "tp_dt": 206,
+  "tp_cm": 49,
+  "cm_control": {
+   "32": 40,
+   "16": 3,
+   "17": 3,
+   "19": 3
+  },
+  "transport_by_channel": {
+   "HS CAN": 322
+  }
+ },
+ {
+  "file": "Bus Traffic DD15 Tennessee 2014 5-28-2014 crash testing/Bus Traffic DD15 DDDL Full Tennessee 2014 5-28-2014 12-15-56 pm.csv",
+  "parquet": "Bus_Traffic_DD15_Tennessee_2014_5-28-2014_crash_testing_Bus_Traffic_DD15_DDDL_Full_Tennessee_2014_5-28-2014_12-15-56_pm.csv.parquet",
+  "format": "vehicle spy csv",
+  "frames_all": 728966,
+  "channels_all": {
+   "HS CAN": 710853,
+   "J1708": 18113
+  },
+  "t_first": 416.242694079876,
+  "t_last": 1198.139747172594,
+  "span_h": 0.21719362585908836,
+  "gaps_over_5s": [],
+  "n_gaps_over_5s": 0,
+  "transport_frames": 8864,
+  "request": 1169,
+  "tp_dt": 6341,
+  "tp_cm": 1354,
+  "cm_control": {
+   "32": 1354
+  },
+  "transport_by_channel": {
+   "HS CAN": 8864
+  }
+ },
+ {
+  "file": "Bus Traffic DD15 Tennessee 2014 5-28-2014 crash testing/Bus Traffic DD15 DDDL Full Tennessee 2014 5-28-2014 12-18-11 pm.csv",
+  "parquet": "Bus_Traffic_DD15_Tennessee_2014_5-28-2014_crash_testing_Bus_Traffic_DD15_DDDL_Full_Tennessee_2014_5-28-2014_12-18-11_pm.csv.parquet",
+  "format": "vehicle spy csv",
+  "frames_all": 734644,
+  "channels_all": {
+   "HS CAN": 716519,
+   "J1708": 18125
+  },
+  "t_first": 416.242694079876,
+  "t_last": 1290.308856755495,
+  "span_h": 0.2427961562987831,
+  "gaps_over_5s": [],
+  "n_gaps_over_5s": 0,
+  "transport_frames": 8975,
+  "request": 1206,
+  "tp_dt": 6397,
+  "tp_cm": 1372,
+  "cm_control": {
+   "32": 1368,
+   "16": 1,
+   "17": 1,
+   "255": 1,
+   "19": 1
+  },
+  "transport_by_channel": {
+   "HS CAN": 8975
+  }
+ },
+ {
+  "file": "Bus Traffic DD15 Tennessee 2014 5-28-2014 crash testing/Bus Traffic DD15 DDDL Parameters from Tennessee 2014 5-28-2014 12-01-39 pm.csv",
+  "parquet": "Bus_Traffic_DD15_Tennessee_2014_5-28-2014_crash_testing_Bus_Traffic_DD15_DDDL_Parameters_from_Tennessee_2014_5-28-2014_12-01-39_pm.csv.parquet",
+  "format": "vehicle spy csv",
+  "frames_all": 208863,
+  "channels_all": {
+   "HS CAN": 203206,
+   "J1708": 5657
+  },
+  "t_first": 96.3735773563385,
+  "t_last": 340.72322255373,
+  "span_h": 0.06787490144371987,
+  "gaps_over_5s": [],
+  "n_gaps_over_5s": 0,
+  "transport_frames": 2555,
+  "request": 462,
+  "tp_dt": 1713,
+  "tp_cm": 380,
+  "cm_control": {
+   "32": 359,
+   "16": 7,
+   "17": 7,
+   "19": 7
+  },
+  "transport_by_channel": {
+   "HS CAN": 2555
+  }
+ },
+ {
+  "file": "Bus Traffic DD15 Tennessee 2014 5-28-2014 crash testing/Bus Traffic DD15 DDEC Reports from Tennessee 2014 5-28-2014 11-57-21 am.csv",
+  "parquet": "Bus_Traffic_DD15_Tennessee_2014_5-28-2014_crash_testing_Bus_Traffic_DD15_DDEC_Reports_from_Tennessee_2014_5-28-2014_11-57-21_am.csv.parquet",
+  "format": "vehicle spy csv",
+  "frames_all": 35631,
+  "channels_all": {
+   "J1708": 1183,
+   "HS CAN": 34448
+  },
+  "t_first": 0.9770000278949738,
+  "t_last": 55.13260293006897,
+  "span_h": 0.015043223028381665,
+  "gaps_over_5s": [],
+  "n_gaps_over_5s": 0,
+  "transport_frames": 140,
+  "request": 27,
+  "tp_dt": 92,
+  "tp_cm": 21,
+  "cm_control": {
+   "32": 21
+  },
+  "transport_by_channel": {
+   "HS CAN": 140
+  }
+ },
+ {
+  "file": "Bus Traffic DD15 Tennessee 2014 5-28-2014 crash testing/Bus Traffic DD15 Key In 5-28-2014 11-42-58 am.csv",
+  "parquet": "Bus_Traffic_DD15_Tennessee_2014_5-28-2014_crash_testing_Bus_Traffic_DD15_Key_In_5-28-2014_11-42-58_am.csv.parquet",
+  "format": "vehicle spy csv",
+  "frames_all": 19896,
+  "channels_all": {
+   "HS CAN": 19336,
+   "J1708": 560
+  },
+  "t_first": 82.49112355709076,
+  "t_last": 288.6040123105049,
+  "span_h": 0.05725358020928171,
+  "gaps_over_5s": [
+   [
+    119.2,
+    236.998
+   ]
+  ],
+  "n_gaps_over_5s": 1,
+  "transport_frames": 233,
+  "request": 42,
+  "tp_dt": 149,
+  "tp_cm": 42,
+  "cm_control": {
+   "32": 18,
+   "16": 8,
+   "17": 8,
+   "19": 8
+  },
+  "transport_by_channel": {
+   "HS CAN": 233
+  }
+ },
+ {
+  "file": "Bus Traffic DD15 Tennessee 2014 5-28-2014 crash testing/Bus Traffic DD15 post crash DDEC Reports and DDDL Tennessee 2014 5-28-2014 1-32-45 pm.csv",
+  "parquet": "Bus_Traffic_DD15_Tennessee_2014_5-28-2014_crash_testing_Bus_Traffic_DD15_post_crash_DDEC_Reports_and_DDDL_Tennessee_2014_5-28-2014_1-32-45_pm.csv.parquet",
+  "format": "vehicle spy csv",
+  "frames_all": 677397,
+  "channels_all": {
+   "HS CAN": 657876,
+   "J1708": 19521
+  },
+  "t_first": 4944.398242086172,
+  "t_last": 5806.938686192036,
+  "span_h": 0.23959456780718433,
+  "gaps_over_5s": [],
+  "n_gaps_over_5s": 0,
+  "transport_frames": 6578,
+  "request": 1086,
+  "tp_dt": 4486,
+  "tp_cm": 1006,
+  "cm_control": {
+   "32": 946,
+   "16": 20,
+   "17": 20,
+   "19": 20
+  },
+  "transport_by_channel": {
+   "HS CAN": 6578
+  }
+ },
+ {
+  "file": "Bus Traffic DD15 Tennessee 2014 5-28-2014 crash testing/Bus Traffic DD15 post crash DDEC Reports and DDDL with time stamp Tennessee 2014 5-28-2014 1-36-06 pm.csv",
+  "parquet": "Bus_Traffic_DD15_Tennessee_2014_5-28-2014_crash_testing_Bus_Traffic_DD15_post_crash_DDEC_Reports_and_DDDL_with_time_stamp_Tennessee_2014_5-28-2014_1-36-06_pm.csv.parquet",
+  "format": "vehicle spy csv",
+  "frames_all": 864151,
+  "channels_all": {
+   "HS CAN": 839946,
+   "J1708": 24205
+  },
+  "t_first": 4944.398242086172,
+  "t_last": 6007.478358566761,
+  "span_h": 0.29530003235571917,
+  "gaps_over_5s": [],
+  "n_gaps_over_5s": 0,
+  "transport_frames": 8876,
+  "request": 1385,
+  "tp_dt": 6133,
+  "tp_cm": 1358,
+  "cm_control": {
+   "32": 1298,
+   "16": 20,
+   "17": 20,
+   "19": 20
+  },
+  "transport_by_channel": {
+   "HS CAN": 8876
+  }
+ },
+ {
+  "file": "Bus Traffic DD15 Tennessee 2014 5-28-2014 crash testing/Bus Traffic DD15 Startup Engine Startup and shutdown 5-28-2014 11-40-27 am.csv",
+  "parquet": "Bus_Traffic_DD15_Tennessee_2014_5-28-2014_crash_testing_Bus_Traffic_DD15_Startup_Engine_Startup_and_shutdown_5-28-2014_11-40-27_am.csv.parquet",
+  "format": "vehicle spy csv",
+  "frames_all": 18956,
+  "channels_all": {
+   "HS CAN": 18396,
+   "J1708": 560
+  },
+  "t_first": 82.49112355709076,
+  "t_last": 119.20031863451,
+  "span_h": 0.010196998632616455,
+  "gaps_over_5s": [],
+  "n_gaps_over_5s": 0,
+  "transport_frames": 224,
+  "request": 33,
+  "tp_dt": 149,
+  "tp_cm": 42,
+  "cm_control": {
+   "32": 18,
+   "16": 8,
+   "17": 8,
+   "19": 8
+  },
+  "transport_by_channel": {
+   "HS CAN": 224
+  }
+ },
+ {
+  "file": "Bus Traffic DD15 Tennessee 2014 5-28-2014 crash testing/Bus Traffic DD15 Startup KOEOFF and shutdown 5-28-2014 11-38-41 am.csv",
+  "parquet": "Bus_Traffic_DD15_Tennessee_2014_5-28-2014_crash_testing_Bus_Traffic_DD15_Startup_KOEOFF_and_shutdown_5-28-2014_11-38-41_am.csv.parquet",
+  "format": "vehicle spy csv",
+  "frames_all": 9049,
+  "channels_all": {
+   "HS CAN": 8779,
+   "J1708": 270
+  },
+  "t_first": 10.108000010252,
+  "t_last": 27.43318834900856,
+  "span_h": 0.004812552316321267,
+  "gaps_over_5s": [],
+  "n_gaps_over_5s": 0,
+  "transport_frames": 153,
+  "request": 22,
+  "tp_dt": 100,
+  "tp_cm": 31,
+  "cm_control": {
+   "32": 10,
+   "16": 7,
+   "17": 7,
+   "19": 7
+  },
+  "transport_by_channel": {
+   "HS CAN": 153
+  }
+ },
+ {
+  "file": "Bus Traffic DD15 Tennessee 2014 5-28-2014 crash testing/Bus Traffic DD15 startup pre crash tennessee 2014 5-28-2014 12-49-52 pm.csv",
+  "parquet": "Bus_Traffic_DD15_Tennessee_2014_5-28-2014_crash_testing_Bus_Traffic_DD15_startup_pre_crash_tennessee_2014_5-28-2014_12-49-52_pm.csv.parquet",
+  "format": "vehicle spy csv",
+  "frames_all": 38516,
+  "channels_all": {
+   "HS CAN": 37181,
+   "J1708": 1335
+  },
+  "t_first": 3007.436818748712,
+  "t_last": 3233.467801332474,
+  "span_h": 0.06278638405104503,
+  "gaps_over_5s": [
+   [
+    3011.272,
+    3157.827
+   ]
+  ],
+  "n_gaps_over_5s": 1,
+  "transport_frames": 369,
+  "request": 67,
+  "tp_dt": 234,
+  "tp_cm": 68,
+  "cm_control": {
+   "32": 32,
+   "16": 12,
+   "17": 12,
+   "19": 12
+  },
+  "transport_by_channel": {
+   "HS CAN": 369
+  }
+ }
+]

@@ -4,7 +4,7 @@ Code, records and results for the paper:
 
 > R. Parmar and N. Bhatt, "Learning the Protocol, Not the Attacks: Session-Level Intrusion Detection for SAE J1939 Heavy-Duty Vehicle Networks", International Journal of Intelligent Engineering and Systems, under review, 2026.
 
-Version 1.1.0 (December 2026) accompanies the revised manuscript. Cite the archived release on Zenodo (see `CITATION.cff`). `CHANGELOG.md` lists what changed since version 1.0.0.
+Version 1.2.0 (December 2026) accompanies the revised manuscript. Cite the archived release on Zenodo (see `CITATION.cff`). `CHANGELOG.md` lists what changed since version 1.0.0.
 
 J-LSM is an intrusion detector for the SAE J1939 transport protocol (Request, TP.CM and TP.DT frames). It learns only from benign traffic of the vehicle it protects:
 
@@ -39,12 +39,14 @@ notebooks/
   06_jlsm_v3_budget_and_truck_attacks.ipynb             J-LSM v3 (false-alarm budget): 900 unseen truck files, 36 inserted attacks
   07_strong_baselines.ipynb                             J-LSM against all benign-only baselines on the simulator and the truck
   08_revision_analyses.ipynb                            analyses added for the revision; re-runs 06 and 07 from their caches
+revision2/                 analyses added for the second review round (second truck, paired results, ablation,
+                           timing detectors, calibration and training-length sensitivity); see revision2/README.md
 results/
   07_strong_baselines/     result tables written by notebook 07 (Tables 1 and 2, Fig. 3)
   08_revision/             result tables written by notebook 08 (revision, supplementary tables)
     records/               fold and file assignments, attack plan, fitted models and configurations, per-file and per-episode results
 figures/
-  make_fig3_curves.py      draws Fig. 3 from figures/data/*.csv
+  make_fig3_curves.py      draws Supplementary Fig. S1 (Fig. 3 of the submitted manuscript) from figures/data/*.csv
   data/                    curve tables written by notebook 07
   diagrams/                TikZ sources of Figs. 1 and 2
 ```
@@ -65,16 +67,22 @@ alarms = jlsm.alarms(T_test.t.to_numpy()[flags])   # flagged frames less than 1 
 
 | Paper result | Source |
 |---|---|
-| Table 1 and Fig. 3(a): the simulator, deployable and matched thresholds | notebook 07; `results/07_strong_baselines/6_simulator_*.csv` |
-| Table 2 and Fig. 3(b): the truck with 36 inserted attacks | notebook 07; `results/07_strong_baselines/7_truck_*.csv` |
+| Table 1 and Supplementary Fig. S1(a): the simulator, deployable and matched thresholds | notebook 07; `results/07_strong_baselines/6_simulator_*.csv` |
+| Table 2 and Supplementary Fig. S1(b): the Turku truck with 36 inserted attacks | notebook 07; `results/07_strong_baselines/7_truck_*.csv` |
 | Truck results with a zero budget; the hand-written checker's 287 false alarms | notebook 06 |
 | Combined-detector alarms in the calibration rotations; truck allowance of 2 versus 3 (Sections 6.1 and 6.3) | notebook 08, part A; `results/08_revision/A*.csv` |
 | Table S1: per-fold results and precision with one true alarm per episode | notebook 08, part B; `results/08_revision/B*.csv` |
 | Tables S5 and S6: matched operating points and curve points | `results/07_strong_baselines/*matched*.csv`, `*curve*.csv` |
 | Table S7: delay of the autoencoder's score | notebook 08, part C; `results/08_revision/C_autoencoder_score_delay.csv` |
 | Table S8 and Section 6.4: feature selectors against random search; stability | notebooks 02 and 08 (part D); `results/08_revision/D*.csv` |
+| Table S9 and Section 4.2: processing cost and size of the parser state | notebook 08, part F; `results/08_revision/F_*.csv` |
 | Components of J-LSM (allowlist only, envelopes only); 7 minutes of simulator training traffic | notebook 03 |
 | Truck training traffic needed (10, 30, 60, 180 minutes); simulator model on the truck; truck model on the simulator | notebook 05 |
+| Section 6.3 and Table S10: the second truck (Kenworth T270) | `revision2/csu/` |
+| Tables S11 to S13: paired results, distinct truck events, criteria | `revision2/paired/`; criteria from notebooks 03, 04, 06, 07 |
+| Section 6.4 and Table S14: components and the calibrated rule set | `revision2/abl/` (`run_sim.py`, `run_truck.py`, `run_kw_abl.py`) |
+| Table S15: timing detectors of Pollicino et al. | `revision2/abl/run_timing.py` |
+| Section 6.5 and Table S16: calibration choices, training length, contiguous periods, transfer | `revision2/abl/run_r25.py`, `run_r25_sim.py` |
 
 The macro-F1 of 0.9984 of the rule "flag every Request or TP.CM frame" on the J1939DB-IDS truck files (Section 5.1) is a diagnostic from an earlier feature-selection study. Its code is not part of this repository.
 
@@ -97,12 +105,13 @@ Notebooks 01 to 06 and 08 are the executed copies, with the outputs of the runs 
 
 ## Data
 
-The evaluation uses two public datasets:
+The evaluation uses three public datasets:
 
 | Dataset | Use | Source |
 |---|---|---|
 | SAE J1939 Attack Dataset (simulator testbed): H. Lee, H. Lee, S. Jun and H. K. Kim, 2025 | Primary evaluation (simulator) | IEEE DataPort, doi: 10.21227/jj6f-dh66 |
 | CAN bus dataset collected from a heavy-duty truck (Renault T520): University of Turku, 2021 | Primary evaluation (truck) | Fairdata, doi: 10.23729/3160254e-85e9-4268-a636-5b3e54091706 |
+| Heavy Vehicle CAN Data (2014 Kenworth T270 cross-country log): J. Daily, Colorado State University | Second truck (Section 6.3); downloaded by `revision2/csu/csu_extract.ipynb` | https://www.engr.colostate.edu/~jdaily/J1939/candata.html |
 | J1939DB-IDS Dataset (SAE J1939-Decoded Commercial Vehicle Signals for Intrusion Detection): H. Lee and H. K. Kim, 2025 | Only the diagnostic in Section 5.1; not used to evaluate J-LSM | IEEE DataPort, doi: 10.21227/sd9k-ct72 |
 
 The notebooks expect this layout under one base folder:
@@ -127,6 +136,7 @@ Run the notebooks in numerical order. Each one reads caches written by the ones 
 - Notebooks 04 to 07 need the parsed simulator states written by 03.
 - Notebook 05 caches the truck files, and notebooks 06 and 07 read that cache.
 - Notebook 08 needs the caches of 06 and 07.
+- The scripts in `revision2/` need the caches of 03, 05 and 07 and the extracted CSU logs (see `revision2/README.md`).
 
 The runs used Google Colab. Notebook 07 trains the deep baselines with PyTorch and was run on a T4 GPU. The other notebooks run on a CPU; notebook 08 takes about three minutes once the caches exist.
 

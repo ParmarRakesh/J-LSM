@@ -1,0 +1,5 @@
+data,detector,benign_false_alarms,per_hour,detected,few_frame,floods,BAM flood,Request flood,duplicate BAM,forged data packet,single Abort,single RTS
+Turku,Gmiden16/Song16,951,11.93,23,20,3,3,0,10,10,0,0
+Turku,Moore17,0,0.0,0,0,0,0,0,0,0,0,0
+Kenworth,Gmiden16/Song16,10953,1022.96,26,20,6,3,3,10,10,0,0
+Kenworth,Moore17,4,0.37,7,7,0,0,0,0,0,3,4
