@@ -4,7 +4,7 @@ Code, records and results for the paper:
 
 > R. Parmar and N. Bhatt, "Learning the Protocol, Not the Attacks: Session-Level Intrusion Detection for SAE J1939 Heavy-Duty Vehicle Networks", International Journal of Intelligent Engineering and Systems, under review, 2026.
 
-Version 1.3.0 (December 2026) accompanies the revised manuscript. The Supplementary Material of the paper is `paper/J-LSM_IJIES_supplementary.pdf`. Cite the archived release on Zenodo (see `CITATION.cff`). `CHANGELOG.md` lists what changed since version 1.0.0.
+Version 1.3.1 (December 2026) accompanies the revised manuscript. The Supplementary Material of the paper is `paper/J-LSM_IJIES_supplementary.pdf`. Cite the archived release on Zenodo (see `CITATION.cff`). `CHANGELOG.md` lists what changed since version 1.0.0.
 
 J-LSM is an intrusion detector for the SAE J1939 transport protocol (Request, TP.CM and TP.DT frames). It learns only from benign traffic of the vehicle it protects:
 

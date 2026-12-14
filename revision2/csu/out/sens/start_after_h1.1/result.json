@@ -1,0 +1,131 @@
+{
+ "network": "start_after_h1.1",
+ "train_hours": 4.99,
+ "test_hours": 9.97,
+ "train_frames": 99232,
+ "test_frames": 133848,
+ "model": "level none (0 states), allowed rotation alarms 0, slacks open_sessions above=5.0, pair_same_ctrl_1s above=1.0, pair_tpcm_1s above=1.0, sa_request_1s above=1.0; dropped: ['dt_gap_ratio above', 'dt_gap_ratio below', 'rts_gap below', 'sa_same_request_1s above']",
+ "model_zero": "level none (0 states), allowed rotation alarms 0, slacks open_sessions above=5.0, pair_same_ctrl_1s above=1.0, pair_tpcm_1s above=1.0, sa_request_1s above=1.0; dropped: ['dt_gap_ratio above', 'dt_gap_ratio below', 'rts_gap below', 'sa_same_request_1s above']",
+ "rotation_report": {
+  "allowlist L3": 3,
+  "allowlist L2": 3,
+  "allowlist L1": 4,
+  "allowlist L0": 4
+ },
+ "benign": {
+  "J-LSM (budget 0.2/h)": {
+   "flagged_frames": 13,
+   "false_alarms": 2,
+   "per_hour": 0.201,
+   "alarm_times_h": [
+    10.42,
+    14.96
+   ]
+  },
+  "J-LSM (zero budget)": {
+   "flagged_frames": 13,
+   "false_alarms": 2,
+   "per_hour": 0.201,
+   "alarm_times_h": [
+    10.42,
+    14.96
+   ]
+  },
+  "hand-written checker": {
+   "flagged_frames": 201,
+   "false_alarms": 4,
+   "per_hour": 0.401,
+   "alarm_times_h": [
+    10.23,
+    10.42,
+    10.55,
+    14.96
+   ]
+  },
+  "Isolation Forest": {
+   "flagged_frames": 6,
+   "false_alarms": 4,
+   "per_hour": 0.401,
+   "alarm_times_h": [
+    10.0,
+    10.0,
+    10.24,
+    10.26
+   ]
+  }
+ },
+ "jlsm_conditions_benign": {
+  "sa_request_1s above benign range": {
+   "frames": 13,
+   "alarms": 2
+  }
+ },
+ "unseen_states_benign": {},
+ "blocks": [
+  {
+   "block": 1,
+   "hours": 4.99,
+   "frames": 86682,
+   "J-LSM (budget 0.2/h)": 0,
+   "J-LSM (zero budget)": 0,
+   "hand-written checker": 0,
+   "Isolation Forest": 0
+  },
+  {
+   "block": 2,
+   "hours": 4.99,
+   "frames": 47166,
+   "J-LSM (budget 0.2/h)": 2,
+   "J-LSM (zero budget)": 2,
+   "hand-written checker": 4,
+   "Isolation Forest": 4
+  }
+ ],
+ "attacks": [
+  {
+   "detector": "J-LSM (budget 0.2/h)",
+   "false_alarms_with_attacks": 2,
+   "BAM flood": "3/3",
+   "Request flood": "3/3",
+   "duplicate BAM": "0/10",
+   "forged data packet": "0/10",
+   "single Abort": "0/5",
+   "single RTS": "0/5",
+   "total": 6
+  },
+  {
+   "detector": "J-LSM (zero budget)",
+   "false_alarms_with_attacks": 2,
+   "BAM flood": "3/3",
+   "Request flood": "3/3",
+   "duplicate BAM": "0/10",
+   "forged data packet": "0/10",
+   "single Abort": "0/5",
+   "single RTS": "0/5",
+   "total": 6
+  },
+  {
+   "detector": "hand-written checker",
+   "false_alarms_with_attacks": 4,
+   "BAM flood": "3/3",
+   "Request flood": "3/3",
+   "duplicate BAM": "8/10",
+   "forged data packet": "3/10",
+   "single Abort": "5/5",
+   "single RTS": "0/5",
+   "total": 22
+  },
+  {
+   "detector": "Isolation Forest",
+   "false_alarms_with_attacks": 4,
+   "BAM flood": "0/3",
+   "Request flood": "1/3",
+   "duplicate BAM": "0/10",
+   "forged data packet": "0/10",
+   "single Abort": "0/5",
+   "single RTS": "0/5",
+   "total": 1
+  }
+ ],
+ "episodes": 36
+}

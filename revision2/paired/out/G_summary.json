@@ -1,0 +1,82 @@
+{
+ "simulator_cp": {
+  "episodes_21": [
+   0.8389023847809204,
+   1.0
+  ],
+  "files_8": [
+   0.6305833524471807,
+   1.0
+  ],
+  "families_3": [
+   0.2924017738212866,
+   1.0
+  ]
+ },
+ "truck_cp": {
+  "episodes_36": [
+   0.902606244085508,
+   1.0
+  ],
+  "events_27": [
+   0.8722971323845676,
+   1.0
+  ],
+  "isolated": [
+   0.8575264022774743,
+   1.0
+  ]
+ },
+ "n_events": 27,
+ "n_shared_episodes": 12,
+ "shared_events": [
+  {
+   "event": 12,
+   "start_h": 30.63248439543777,
+   "episodes": [
+    8,
+    11
+   ],
+   "types": [
+    "forged data packet",
+    "duplicate BAM"
+   ]
+  },
+  {
+   "event": 19,
+   "start_h": 51.88729503419664,
+   "episodes": [
+    16,
+    20,
+    22,
+    23
+   ],
+   "types": [
+    "forged data packet",
+    "forged data packet",
+    "duplicate BAM",
+    "forged data packet"
+   ]
+  },
+  {
+   "event": 24,
+   "start_h": 74.2866833656364,
+   "episodes": [
+    25,
+    28,
+    26,
+    30,
+    31,
+    33
+   ],
+   "types": [
+    "duplicate BAM",
+    "duplicate BAM",
+    "duplicate BAM",
+    "duplicate BAM",
+    "duplicate BAM",
+    "forged data packet"
+   ]
+  }
+ ]
+}

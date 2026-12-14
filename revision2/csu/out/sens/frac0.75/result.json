@@ -1,0 +1,101 @@
+{
+ "network": "frac0.75",
+ "train_hours": 12.05,
+ "test_hours": 4.02,
+ "train_frames": 222430,
+ "test_frames": 36409,
+ "model": "level none (0 states), allowed rotation alarms 2, slacks dt_gap_ratio above=3.0, open_sessions above=1.5, pair_same_ctrl_1s above=1.5, pair_tpcm_1s above=1.5, rts_gap below=5.0, sa_request_1s above=3.0, sa_same_request_1s above=5.0; dropped: ['dt_gap_ratio below']",
+ "model_zero": "level none (0 states), allowed rotation alarms 0, slacks dt_gap_ratio above=5.0, open_sessions above=2.0; dropped: ['dt_gap_ratio below', 'pair_same_ctrl_1s above', 'pair_tpcm_1s above', 'rts_gap below', 'sa_request_1s above', 'sa_same_request_1s above']",
+ "rotation_report": {
+  "allowlist L3": 44,
+  "allowlist L2": 31,
+  "allowlist L1": 35,
+  "allowlist L0": 26
+ },
+ "benign": {
+  "J-LSM (budget 0.2/h)": {
+   "flagged_frames": 0,
+   "false_alarms": 0,
+   "per_hour": 0.0,
+   "alarm_times_h": []
+  },
+  "J-LSM (zero budget)": {
+   "flagged_frames": 0,
+   "false_alarms": 0,
+   "per_hour": 0.0,
+   "alarm_times_h": []
+  },
+  "hand-written checker": {
+   "flagged_frames": 0,
+   "false_alarms": 0,
+   "per_hour": 0.0,
+   "alarm_times_h": []
+  },
+  "Isolation Forest": {
+   "flagged_frames": 0,
+   "false_alarms": 0,
+   "per_hour": 0.0,
+   "alarm_times_h": []
+  }
+ },
+ "jlsm_conditions_benign": {},
+ "unseen_states_benign": {},
+ "blocks": [
+  {
+   "block": 1,
+   "hours": 4.02,
+   "frames": 36409,
+   "J-LSM (budget 0.2/h)": 0,
+   "J-LSM (zero budget)": 0,
+   "hand-written checker": 0,
+   "Isolation Forest": 0
+  }
+ ],
+ "attacks": [
+  {
+   "detector": "J-LSM (budget 0.2/h)",
+   "false_alarms_with_attacks": 0,
+   "BAM flood": "3/3",
+   "Request flood": "3/3",
+   "duplicate BAM": "0/10",
+   "forged data packet": "0/10",
+   "single Abort": "0/5",
+   "single RTS": "0/5",
+   "total": 6
+  },
+  {
+   "detector": "J-LSM (zero budget)",
+   "false_alarms_with_attacks": 0,
+   "BAM flood": "0/3",
+   "Request flood": "0/3",
+   "duplicate BAM": "0/10",
+   "forged data packet": "0/10",
+   "single Abort": "0/5",
+   "single RTS": "0/5",
+   "total": 0
+  },
+  {
+   "detector": "hand-written checker",
+   "false_alarms_with_attacks": 0,
+   "BAM flood": "3/3",
+   "Request flood": "3/3",
+   "duplicate BAM": "10/10",
+   "forged data packet": "0/10",
+   "single Abort": "5/5",
+   "single RTS": "0/5",
+   "total": 21
+  },
+  {
+   "detector": "Isolation Forest",
+   "false_alarms_with_attacks": 0,
+   "BAM flood": "0/3",
+   "Request flood": "0/3",
+   "duplicate BAM": "0/10",
+   "forged data packet": "0/10",
+   "single Abort": "0/5",
+   "single RTS": "0/5",
+   "total": 0
+  }
+ ],
+ "episodes": 36
+}

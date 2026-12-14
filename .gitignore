@@ -1,0 +1,30 @@
+# Datasets and caches (download the data from the publishers; see README)
+*.zip
+*.tar
+*.tar.gz
+*.csv
+!figures/data/*.csv
+!results/**/*.csv
+!revision2/**/*.csv
+!revision3/**/*.csv
+*.parquet
+*.npz
+_learned/
+_experiment/
+_inspection/
+_baselines/
+_lsm/
+_lsm_v3/
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.venv/
+
+# LaTeX build files
+*.aux
+*.log
+*.pdf
+!paper/*.pdf

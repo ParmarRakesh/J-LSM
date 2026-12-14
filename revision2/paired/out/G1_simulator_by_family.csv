@@ -1,0 +1,127 @@
+setting,detector,family,kind,files,episodes,mean_caught,worst_fold
+deployable,J-LSM,Request flood,flood,1,1,1.0,1
+deployable,J-LSM,duplicate RTS,stealthy,4,12,12.0,12
+deployable,J-LSM,CTS flood,flood,2,3,3.0,3
+deployable,J-LSM,CTS out of range,stealthy,2,5,5.0,5
+deployable,J-LSM,EndOfMsgAck flood,flood,1,1,1.0,1
+deployable,J-LSM,Abort flood,flood,1,1,1.0,1
+deployable,J-LSM,BAM flood,flood,1,1,1.0,1
+deployable,J-LSM,RTS flood,flood,1,1,1.0,1
+deployable,J-LSM,forged TP.DT,stealthy,2,4,4.0,4
+deployable,Checker,Request flood,flood,1,1,1.0,1
+deployable,Checker,duplicate RTS,stealthy,4,12,12.0,12
+deployable,Checker,CTS flood,flood,2,3,3.0,3
+deployable,Checker,CTS out of range,stealthy,2,5,5.0,5
+deployable,Checker,EndOfMsgAck flood,flood,1,1,1.0,1
+deployable,Checker,Abort flood,flood,1,1,1.0,1
+deployable,Checker,BAM flood,flood,1,1,1.0,1
+deployable,Checker,RTS flood,flood,1,1,1.0,1
+deployable,Checker,forged TP.DT,stealthy,2,4,4.0,4
+deployable,Autoencoder,Request flood,flood,1,1,1.0,1
+deployable,Autoencoder,duplicate RTS,stealthy,4,12,4.8,0
+deployable,Autoencoder,CTS flood,flood,2,3,2.4,0
+deployable,Autoencoder,CTS out of range,stealthy,2,5,3.2,0
+deployable,Autoencoder,EndOfMsgAck flood,flood,1,1,0.8,0
+deployable,Autoencoder,Abort flood,flood,1,1,1.0,1
+deployable,Autoencoder,BAM flood,flood,1,1,1.0,1
+deployable,Autoencoder,RTS flood,flood,1,1,1.0,1
+deployable,Autoencoder,forged TP.DT,stealthy,2,4,0.0,0
+deployable,Autoencoder + s,Request flood,flood,1,1,1.0,1
+deployable,Autoencoder + s,duplicate RTS,stealthy,4,12,11.0,7
+deployable,Autoencoder + s,CTS flood,flood,2,3,3.0,3
+deployable,Autoencoder + s,CTS out of range,stealthy,2,5,5.0,5
+deployable,Autoencoder + s,EndOfMsgAck flood,flood,1,1,1.0,1
+deployable,Autoencoder + s,Abort flood,flood,1,1,1.0,1
+deployable,Autoencoder + s,BAM flood,flood,1,1,1.0,1
+deployable,Autoencoder + s,RTS flood,flood,1,1,1.0,1
+deployable,Autoencoder + s,forged TP.DT,stealthy,2,4,0.0,0
+deployable,LSTM,Request flood,flood,1,1,0.0,0
+deployable,LSTM,duplicate RTS,stealthy,4,12,0.0,0
+deployable,LSTM,CTS flood,flood,2,3,0.0,0
+deployable,LSTM,CTS out of range,stealthy,2,5,0.0,0
+deployable,LSTM,EndOfMsgAck flood,flood,1,1,0.2,0
+deployable,LSTM,Abort flood,flood,1,1,0.0,0
+deployable,LSTM,BAM flood,flood,1,1,0.0,0
+deployable,LSTM,RTS flood,flood,1,1,0.0,0
+deployable,LSTM,forged TP.DT,stealthy,2,4,0.0,0
+deployable,LSTM + s,Request flood,flood,1,1,1.0,1
+deployable,LSTM + s,duplicate RTS,stealthy,4,12,8.6,6
+deployable,LSTM + s,CTS flood,flood,2,3,3.0,3
+deployable,LSTM + s,CTS out of range,stealthy,2,5,5.0,5
+deployable,LSTM + s,EndOfMsgAck flood,flood,1,1,1.0,1
+deployable,LSTM + s,Abort flood,flood,1,1,1.0,1
+deployable,LSTM + s,BAM flood,flood,1,1,0.0,0
+deployable,LSTM + s,RTS flood,flood,1,1,1.0,1
+deployable,LSTM + s,forged TP.DT,stealthy,2,4,0.0,0
+deployable,k-sequence,Request flood,flood,1,1,0.0,0
+deployable,k-sequence,duplicate RTS,stealthy,4,12,11.0,11
+deployable,k-sequence,CTS flood,flood,2,3,3.0,3
+deployable,k-sequence,CTS out of range,stealthy,2,5,3.0,3
+deployable,k-sequence,EndOfMsgAck flood,flood,1,1,1.0,1
+deployable,k-sequence,Abort flood,flood,1,1,1.0,1
+deployable,k-sequence,BAM flood,flood,1,1,1.0,1
+deployable,k-sequence,RTS flood,flood,1,1,1.0,1
+deployable,k-sequence,forged TP.DT,stealthy,2,4,0.0,0
+deployable,Interval bounds,Request flood,flood,1,1,0.2,0
+deployable,Interval bounds,duplicate RTS,stealthy,4,12,2.2,0
+deployable,Interval bounds,CTS flood,flood,2,3,0.6,0
+deployable,Interval bounds,CTS out of range,stealthy,2,5,1.0,0
+deployable,Interval bounds,EndOfMsgAck flood,flood,1,1,0.2,0
+deployable,Interval bounds,Abort flood,flood,1,1,0.2,0
+deployable,Interval bounds,BAM flood,flood,1,1,0.2,0
+deployable,Interval bounds,RTS flood,flood,1,1,0.2,0
+deployable,Interval bounds,forged TP.DT,stealthy,2,4,0.8,0
+deployable,Isolation Forest,Request flood,flood,1,1,0.0,0
+deployable,Isolation Forest,duplicate RTS,stealthy,4,12,0.4,0
+deployable,Isolation Forest,CTS flood,flood,2,3,2.0,1
+deployable,Isolation Forest,CTS out of range,stealthy,2,5,1.4,0
+deployable,Isolation Forest,EndOfMsgAck flood,flood,1,1,1.0,1
+deployable,Isolation Forest,Abort flood,flood,1,1,0.0,0
+deployable,Isolation Forest,BAM flood,flood,1,1,0.0,0
+deployable,Isolation Forest,RTS flood,flood,1,1,0.8,0
+deployable,Isolation Forest,forged TP.DT,stealthy,2,4,0.0,0
+matched,Autoencoder,Request flood,flood,1,1,1.0,1
+matched,Autoencoder,duplicate RTS,stealthy,4,12,0.8,0
+matched,Autoencoder,CTS flood,flood,2,3,2.4,1
+matched,Autoencoder,CTS out of range,stealthy,2,5,1.4,0
+matched,Autoencoder,EndOfMsgAck flood,flood,1,1,0.8,0
+matched,Autoencoder,Abort flood,flood,1,1,1.0,1
+matched,Autoencoder,BAM flood,flood,1,1,1.0,1
+matched,Autoencoder,RTS flood,flood,1,1,1.0,1
+matched,Autoencoder,forged TP.DT,stealthy,2,4,0.0,0
+matched,Autoencoder + s,Request flood,flood,1,1,1.0,1
+matched,Autoencoder + s,duplicate RTS,stealthy,4,12,11.8,11
+matched,Autoencoder + s,CTS flood,flood,2,3,3.0,3
+matched,Autoencoder + s,CTS out of range,stealthy,2,5,5.0,5
+matched,Autoencoder + s,EndOfMsgAck flood,flood,1,1,1.0,1
+matched,Autoencoder + s,Abort flood,flood,1,1,1.0,1
+matched,Autoencoder + s,BAM flood,flood,1,1,1.0,1
+matched,Autoencoder + s,RTS flood,flood,1,1,1.0,1
+matched,Autoencoder + s,forged TP.DT,stealthy,2,4,0.0,0
+matched,LSTM,Request flood,flood,1,1,0.0,0
+matched,LSTM,duplicate RTS,stealthy,4,12,0.0,0
+matched,LSTM,CTS flood,flood,2,3,0.0,0
+matched,LSTM,CTS out of range,stealthy,2,5,0.0,0
+matched,LSTM,EndOfMsgAck flood,flood,1,1,0.2,0
+matched,LSTM,Abort flood,flood,1,1,0.0,0
+matched,LSTM,BAM flood,flood,1,1,0.0,0
+matched,LSTM,RTS flood,flood,1,1,0.0,0
+matched,LSTM,forged TP.DT,stealthy,2,4,0.0,0
+matched,LSTM + s,Request flood,flood,1,1,1.0,1
+matched,LSTM + s,duplicate RTS,stealthy,4,12,8.6,6
+matched,LSTM + s,CTS flood,flood,2,3,3.0,3
+matched,LSTM + s,CTS out of range,stealthy,2,5,5.0,5
+matched,LSTM + s,EndOfMsgAck flood,flood,1,1,1.0,1
+matched,LSTM + s,Abort flood,flood,1,1,1.0,1
+matched,LSTM + s,BAM flood,flood,1,1,0.0,0
+matched,LSTM + s,RTS flood,flood,1,1,1.0,1
+matched,LSTM + s,forged TP.DT,stealthy,2,4,0.0,0
+matched,Isolation Forest,Request flood,flood,1,1,0.0,0
+matched,Isolation Forest,duplicate RTS,stealthy,4,12,3.0,0
+matched,Isolation Forest,CTS flood,flood,2,3,2.6,2
+matched,Isolation Forest,CTS out of range,stealthy,2,5,3.0,0
+matched,Isolation Forest,EndOfMsgAck flood,flood,1,1,1.0,1
+matched,Isolation Forest,Abort flood,flood,1,1,0.0,0
+matched,Isolation Forest,BAM flood,flood,1,1,0.0,0
+matched,Isolation Forest,RTS flood,flood,1,1,0.8,0
+matched,Isolation Forest,forged TP.DT,stealthy,2,4,0.0,0

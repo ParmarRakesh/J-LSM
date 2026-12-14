@@ -5,15 +5,15 @@
     episodes and distinct events caught, for J-LSM, the hand-written checker and the calibrated checker.
 Inputs: the caches listed in revision2/paths.py. Outputs: revision3/out/."""
 import os, sys
-HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, '..', 'revision2'))
+R3 = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(R3, '..', 'revision2'))
 from paths import *            # noqa: E402  (src/, revision2/csu and revision2/abl on the path; cache locations)
 import numpy as np, pandas as pd
 from collections import Counter
 from jlsm import parse_states, LSM, alarms, hand_limits, hand_flag, KINDS
 import csu_eval as E
 from ablation import CalibratedChecker
-OUT = os.path.join(HERE, 'out'); os.makedirs(OUT, exist_ok=True)
+OUT = os.path.join(R3, 'out'); os.makedirs(OUT, exist_ok=True)   # set after 'from paths import *', which defines HERE
 
 # (a)
 R = pd.read_csv(f'{REC}/simulator_results_per_file.csv')

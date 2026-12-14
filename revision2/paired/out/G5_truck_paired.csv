@@ -1,0 +1,9 @@
+detector,jlsm_only,other_only,p_mcnemar,diff,diff_ci_lo,diff_ci_hi
+Checker,5,0,0.03125,0.185,0.042,0.321
+Autoencoder,9,0,0.00195,0.333,0.12,0.536
+Autoencoder + s,10,0,0.00098,0.37,0.182,0.548
+LSTM,14,0,6e-05,0.519,0.292,0.719
+LSTM + s,14,0,6e-05,0.519,0.292,0.724
+k-sequence,7,0,0.00781,0.259,0.064,0.452
+Interval bounds,0,0,1.0,0.0,0.0,0.0
+Isolation Forest,27,0,0.0,1.0,1.0,1.0

@@ -1,0 +1,16 @@
+setting,detector,caught_mean,episodes,rate,rate_ci_lo,rate_ci_hi,diff_vs_jlsm,diff_ci_lo,diff_ci_hi,files_jlsm_better,files_equal,files_worse,p_signflip
+deployable,J-LSM,21.0,21,1.0,1.0,1.0,,,,0,8,0,
+deployable,Checker,21.0,21,1.0,1.0,1.0,0.0,0.0,0.0,0,8,0,1.0
+deployable,Autoencoder,8.0,21,0.381,0.21,0.52,0.619,0.48,0.79,8,0,0,0.0039
+deployable,Autoencoder + s,16.0,21,0.762,0.426,0.958,0.238,0.042,0.574,5,3,0,0.0312
+deployable,LSTM,0.0,21,0.0,0.0,0.0,1.0,1.0,1.0,8,0,0,0.0039
+deployable,LSTM + s,13.6,21,0.648,0.305,0.892,0.352,0.108,0.695,5,3,0,0.0312
+deployable,k-sequence,14.0,21,0.667,0.353,0.917,0.333,0.083,0.647,4,4,0,0.0625
+deployable,Interval bounds,4.0,21,0.19,0.167,0.2,0.81,0.8,0.833,8,0,0,0.0039
+deployable,Isolation Forest,1.8,21,0.086,0.017,0.173,0.914,0.827,0.983,8,0,0,0.0039
+matched,J-LSM,21.0,21,1.0,1.0,1.0,,,,0,8,0,
+matched,Autoencoder,2.2,21,0.105,0.033,0.19,0.895,0.81,0.967,8,0,0,0.0039
+matched,Autoencoder + s,16.8,21,0.8,0.462,0.994,0.2,0.006,0.538,3,5,0,0.125
+matched,LSTM,0.0,21,0.0,0.0,0.0,1.0,1.0,1.0,8,0,0,0.0039
+matched,LSTM + s,13.6,21,0.648,0.305,0.896,0.352,0.104,0.695,5,3,0,0.0312
+matched,Isolation Forest,6.0,21,0.286,0.133,0.429,0.714,0.571,0.867,8,0,0,0.0039

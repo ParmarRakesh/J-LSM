@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.1 (December 2026): complete upload
+
+- Release 1.3.0 (and 1.2.0) on GitHub lacked files that a web upload had not transferred: `paper/J-LSM_IJIES_supplementary.pdf`, `revision2/paths.py`, `revision2/README.md`, `revision2/paired/` (script and outputs), `revision2/csu/run_kw.py`, `revision2/csu/sens_kw.py`, three folders of `revision2/csu/out/sens/`, and `.gitignore` and `.zenodo.json`. Release 1.3.1 contains them; its file list was checked against the package.
+- `revision3/alarm_accounting.py` now writes its outputs to `revision3/out/` (in 1.3.0 a variable imported from `revision2/paths.py` sent them to `revision2/out/`). The numbers are unchanged.
+- The supplement's source notes now name release 1.3.1.
+
 ## 1.3.0 (December 2026): third review round
 
 - Added `paper/J-LSM_IJIES_supplementary.pdf`, the Supplementary Material of the revised manuscript.
