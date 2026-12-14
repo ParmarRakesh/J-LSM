@@ -4,7 +4,7 @@ Code, records and results for the paper:
 
 > R. Parmar and N. Bhatt, "Learning the Protocol, Not the Attacks: Session-Level Intrusion Detection for SAE J1939 Heavy-Duty Vehicle Networks", International Journal of Intelligent Engineering and Systems, under review, 2026.
 
-Version 1.2.0 (December 2026) accompanies the revised manuscript. Cite the archived release on Zenodo (see `CITATION.cff`). `CHANGELOG.md` lists what changed since version 1.0.0.
+Version 1.3.0 (December 2026) accompanies the revised manuscript. The Supplementary Material of the paper is `paper/J-LSM_IJIES_supplementary.pdf`. Cite the archived release on Zenodo (see `CITATION.cff`). `CHANGELOG.md` lists what changed since version 1.0.0.
 
 J-LSM is an intrusion detector for the SAE J1939 transport protocol (Request, TP.CM and TP.DT frames). It learns only from benign traffic of the vehicle it protects:
 
@@ -39,6 +39,9 @@ notebooks/
   06_jlsm_v3_budget_and_truck_attacks.ipynb             J-LSM v3 (false-alarm budget): 900 unseen truck files, 36 inserted attacks
   07_strong_baselines.ipynb                             J-LSM against all benign-only baselines on the simulator and the truck
   08_revision_analyses.ipynb                            analyses added for the revision; re-runs 06 and 07 from their caches
+paper/                     J-LSM_IJIES_supplementary.pdf, the Supplementary Material of the revised paper
+revision3/                 alarm-level accounting and the reconciliation of the feature-selection values (third review round);
+                           see revision3/README.md
 revision2/                 analyses added for the second review round (second truck, paired results, ablation,
                            timing detectors, calibration and training-length sensitivity); see revision2/README.md
 results/
@@ -83,6 +86,8 @@ alarms = jlsm.alarms(T_test.t.to_numpy()[flags])   # flagged frames less than 1 
 | Section 6.4 and Table S14: components and the calibrated rule set | `revision2/abl/` (`run_sim.py`, `run_truck.py`, `run_kw_abl.py`) |
 | Table S15: timing detectors of Pollicino et al. | `revision2/abl/run_timing.py` |
 | Section 6.5 and Table S16: calibration choices, training length, contiguous periods, transfer | `revision2/abl/run_r25.py`, `run_r25_sim.py` |
+| Section 5.3, Supplementary S1 and Table S12b: alarm-level accounting (several true alarms per episode; alarms over several truck episodes) | `revision3/alarm_accounting.py` |
+| Supplementary Table S8b: values of the submitted manuscript and their sources | `revision3/reconciliation/` |
 
 The macro-F1 of 0.9984 of the rule "flag every Request or TP.CM frame" on the J1939DB-IDS truck files (Section 5.1) is a diagnostic from an earlier feature-selection study. Its code is not part of this repository.
 

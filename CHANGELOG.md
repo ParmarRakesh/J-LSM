@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.0 (December 2026): third review round
+
+- Added `paper/J-LSM_IJIES_supplementary.pdf`, the Supplementary Material of the revised manuscript.
+- Added `revision3/alarm_accounting.py` and its outputs: true alarms per episode on the simulator (the extra true alarms are Aborts of the attacked node 1.25 to 1.44 s after a forged RTS or CTS) and alarm-level accounting on the truck (31 alarms of J-LSM: 27 true, one per distinct event, 3 of them over several episodes, 4 false).
+- Added `revision3/reconciliation/`: the recorded outputs from which the feature-selection values of the submitted manuscript (p = 0.50, stability 0.36) were taken, with a table of submitted and revised values and their sources.
+- No change to the code or results of notebooks 01 to 08 or of `revision2/`.
+
 ## 1.2.0 (December 2026): second review round
 
 - Added `revision2/` (scripts and outputs) for the analyses of the second review round:

@@ -1,0 +1,5 @@
+algorithm,shift_aware_mean,original_mean,gain_from_shift_term,p_shift_vs_original,p_vs_transport_only,p_vs_rfe_k10,p_vs_random_search
+random_search,0.9842,0.9521,0.0321,0.0625,0.0312,0.9688,
+bgwo,0.9616,0.9616,0.0000,0.5000,0.0312,1.0000,0.9524
+bhho,0.9060,0.9447,-0.0387,1.0000,0.3125,1.0000,0.9921
+bgjo,0.9075,0.8443,0.0632,0.0625,0.2188,1.0000,0.9921

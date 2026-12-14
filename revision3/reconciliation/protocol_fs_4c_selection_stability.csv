@@ -1,0 +1,9 @@
+truck,algorithm,seeds,mean_features,nogueira_phi
+kenworth,random_search,5,4.2,-0.005
+kenworth,bgwo,5,4.4,0.191
+kenworth,bhho,5,2.2,0.222
+kenworth,bgjo,5,2.6,0.209
+freightliner,random_search,5,9.0,0.033
+freightliner,bgwo,5,7.8,-0.015
+freightliner,bhho,5,7.0,0.083
+freightliner,bgjo,5,5.8,0.189

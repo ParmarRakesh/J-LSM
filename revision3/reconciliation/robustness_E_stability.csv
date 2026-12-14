@@ -1,0 +1,9 @@
+truck,algorithm,fitness_original,fitness_shift_aware
+freightliner,bgjo,0.189,0.305
+freightliner,bgwo,-0.015,0.122
+freightliner,bhho,0.083,0.051
+freightliner,random_search,0.033,0.030
+kenworth,bgjo,0.209,0.361
+kenworth,bgwo,0.191,0.226
+kenworth,bhho,0.222,0.060
+kenworth,random_search,-0.005,0.102
